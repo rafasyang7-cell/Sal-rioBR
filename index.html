@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalárioBR | Inteligência de Dados</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/media-style.css">
+    <link rel="stylesheet" href="css/media-header.css">
+    <link rel="stylesheet" href="css/media-home.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1><i class="fa-solid fa-magnifying-glass-chart"></i> SalárioBR</h1>
+        <span>Consulta de Médias Salariais de Mercado</span>
+    </header>
+
+    <main class="container">
+        <h2 class="title">Painel de Busca Salarial</h2>
+
+        <section class="filtros">
+
+            <div class="campo-busca">
+                <label><i class="fa-solid fa-briefcase"></i> Profissão</label>
+                <input type="text" id="input-profissao" name="profissao" list="lista-profissoes"
+                    placeholder="Digite a profissão..." autocomplete="off">
+                <datalist id="lista-profissoes"></datalist>
+            </div>
+
+            <div class="campo-busca">
+                <label><i class="fa-solid fa-map"></i> Região</label>
+                <select id="select-regiao" name="regiao">
+                    <option value="">Selecione...</option>
+                </select>
+            </div>
+
+            <div class="campo-busca">
+                <label><i class="fa-solid fa-location-dot"></i> Cidade</label>
+                <input type="text" id="input-cidade" name="cidade" list="lista-cidades"
+                    placeholder="Escolha a região..." autocomplete="off" disabled>
+                <datalist id="lista-cidades"></datalist>
+            </div>
+
+        </section>
+
+        <section class="cards-grid">
+
+            <div class="card">
+                <h3><i class="fa-solid fa-caret-down"></i> Piso</h3>
+                <span id="piso" class="valor">R$ ---</span>
+            </div>
+
+            <div class="card card-destaque">
+                <h3><i class="fa-solid fa-coins"></i> Média Mercado</h3>
+                <span id="media" class="valor">R$ ---</span>
+                <p id="label-media" class="info">Aguardando dados de busca...</p>
+            </div>
+
+            <div class="card">
+                <h3><i class="fa-solid fa-caret-up"></i> Teto</h3>
+                <span id="teto" class="valor">R$ ---</span>
+            </div>
+
+        </section>
+
+        <article class="texto-informativo">
+            <p>
+                Este site foi desenvolvido para facilitar a busca salarial e prover transparência sobre as médias
+                praticadas no mercado brasileiro, auxiliando profissionais em suas negociações e planejamentos de
+                carreira.
+            </p>
+        </article>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="redes-sociais">
+                <a href="https://www.linkedin.com/in/rafaela-syang-80185b272/" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+
+                <a href="https://github.com/rafasyang7-cell" target="_blank">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+
+                <a href="mailto:rafasyang7@gmail.com">
+                    <i class="fa-solid fa-envelope"></i> Email
+                </a>
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Rafaela Syang - Desenvolvedora
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/media-script.js"></script>
+
+</body>
+
+</html>

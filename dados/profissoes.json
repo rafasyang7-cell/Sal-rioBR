@@ -1,0 +1,11426 @@
+[
+  {
+    "nome": "Administrador",
+    "peso": 1.4
+  },
+  {
+    "nome": "Administrador Hospitalar",
+    "peso": 1.5
+  },
+  {
+    "nome": "Administrador de Banco de Dados",
+    "peso": 2.2
+  },
+  {
+    "nome": "Administrador de Empresas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Advogado",
+    "peso": 1.8
+  },
+  {
+    "nome": "Advogado Trabalhista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Advogado Penalista",
+    "peso": 2.0
+  },
+  {
+    "nome": "Advogado Tributário",
+    "peso": 2.2
+  },
+  {
+    "nome": "Ajudante de Carga e Descarga",
+    "peso": 0.85
+  },
+  {
+    "nome": "Alfaiate",
+    "peso": 1.2
+  },
+  {
+    "nome": "Alpinista Industrial",
+    "peso": 1.9
+  },
+  {
+    "nome": "Agrônomo",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista Administrativo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Analista Comercial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista Contábil",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de BI",
+    "peso": 2.3
+  },
+  {
+    "nome": "Analista de Banco de Dados",
+    "peso": 2.1
+  },
+  {
+    "nome": "Analista de Dados",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de E-commerce",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Marketing",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Mídias Sociais",
+    "peso": 1.3
+  },
+  {
+    "nome": "Analista de Recursos Humanos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Redes",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Segurança da Informação",
+    "peso": 2.6
+  },
+  {
+    "nome": "Analista de Sistemas",
+    "peso": 2.3
+  },
+  {
+    "nome": "Analista Financeiro",
+    "peso": 1.7
+  },
+  {
+    "nome": "Analista Jurídico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Analista Tributário",
+    "peso": 1.8
+  },
+  {
+    "nome": "Arqueólogo",
+    "peso": 2.1
+  },
+  {
+    "nome": "Arquiteto",
+    "peso": 1.7
+  },
+  {
+    "nome": "Arquiteto de Software",
+    "peso": 3.0
+  },
+  {
+    "nome": "Arquiteto Urbanista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Arquivista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Artesão",
+    "peso": 0.9
+  },
+  {
+    "nome": "Ascensorista",
+    "peso": 0.8
+  },
+  {
+    "nome": "Assessor de Imprensa",
+    "peso": 1.5
+  },
+  {
+    "nome": "Assistente Administrativo",
+    "peso": 1.0
+  },
+  {
+    "nome": "Assistente Comercial",
+    "peso": 1.0
+  },
+  {
+    "nome": "Assistente Contábil",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Palco",
+    "peso": 0.9
+  },
+  {
+    "nome": "Assistente de Ti",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente Financeiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente Social",
+    "peso": 1.3
+  },
+  {
+    "nome": "Atendente",
+    "peso": 0.8
+  },
+  {
+    "nome": "Atendente de Farmácia",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendimento ao Cliente",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auditor",
+    "peso": 2.0
+  },
+  {
+    "nome": "Auditor Fiscal",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auxiliar Administrativo",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar Contábil",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Almoxarifado",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Biblioteca",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Cozinha",
+    "peso": 0.7
+  },
+  {
+    "nome": "Auxiliar de Enfermagem",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Farmácia",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Laboratório",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Logística",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Produção",
+    "peso": 0.8
+  },
+  {
+    "nome": "Auxiliar de Serviços Gerais",
+    "peso": 0.7
+  },
+  {
+    "nome": "Auxiliar de Veterinária",
+    "peso": 1.0
+  },
+  {
+    "nome": "Acompanhante Terapêutico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Açougueiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Adestrador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Viagens",
+    "peso": 1.2
+  },
+  {
+    "nome": "Almoxarife",
+    "peso": 1.0
+  },
+  {
+    "nome": "Analista de Compliance",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Logística",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Qualidade",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Suporte Técnico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Tesouraria",
+    "peso": 1.8
+  },
+  {
+    "nome": "Animador 2D/3D",
+    "peso": 1.8
+  },
+  {
+    "nome": "Antropólogo",
+    "peso": 1.7
+  },
+  {
+    "nome": "Astrônomo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Atleta Profissional",
+    "peso": 2.0
+  },
+  {
+    "nome": "Atuário",
+    "peso": 2.4
+  },
+  {
+    "nome": "Babá",
+    "peso": 0.9
+  },
+  {
+    "nome": "Barman",
+    "peso": 0.9
+  },
+  {
+    "nome": "Barbeiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Bibliotecário",
+    "peso": 1.3
+  },
+  {
+    "nome": "Biólogo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Biomédico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Biomédico Esteta",
+    "peso": 1.8
+  },
+  {
+    "nome": "Bioquímico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Borracheiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Cabeleireiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Carpinteiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Cenógrafo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Cientista de Dados",
+    "peso": 3.0
+  },
+  {
+    "nome": "Cinegrafista",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cobrador",
+    "peso": 0.8
+  },
+  {
+    "nome": "Comissário de Bordo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Comprador",
+    "peso": 1.3
+  },
+  {
+    "nome": "Consultor de Vendas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Contador",
+    "peso": 1.6
+  },
+  {
+    "nome": "Controller",
+    "peso": 2.2
+  },
+  {
+    "nome": "Coordenador Pedagógico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Corretor de Imóveis",
+    "peso": 1.3
+  },
+  {
+    "nome": "Corretor de Seguros",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cozinheiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Cronoanalista",
+    "peso": 1.7
+  },
+  {
+    "nome": "Curador de Arte",
+    "peso": 1.9
+  },
+  {
+    "nome": "Data Scientist",
+    "peso": 3.0
+  },
+  {
+    "nome": "Degustador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Dentista",
+    "peso": 2.4
+  },
+  {
+    "nome": "Desenhista Industrial",
+    "peso": 1.5
+  },
+  {
+    "nome": "Designer de Interiores",
+    "peso": 1.6
+  },
+  {
+    "nome": "Designer de Moda",
+    "peso": 1.5
+  },
+  {
+    "nome": "Designer de Produto",
+    "peso": 1.8
+  },
+  {
+    "nome": "Designer Gráfico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Designer UX",
+    "peso": 2.1
+  },
+  {
+    "nome": "Desenvolvedor Front-end",
+    "peso": 2.2
+  },
+  {
+    "nome": "Desenvolvedor Back-end",
+    "peso": 2.4
+  },
+  {
+    "nome": "Desenvolvedor Full Stack",
+    "peso": 2.5
+  },
+  {
+    "nome": "Desenvolvedor Mobile",
+    "peso": 2.4
+  },
+  {
+    "nome": "Desenvolvedor de Software",
+    "peso": 2.5
+  },
+  {
+    "nome": "Despachante",
+    "peso": 1.1
+  },
+  {
+    "nome": "Diagramador",
+    "peso": 1.3
+  },
+  {
+    "nome": "Diretor de Arte",
+    "peso": 2.4
+  },
+  {
+    "nome": "Diretor de Cinema",
+    "peso": 2.8
+  },
+  {
+    "nome": "Doutrinador Jurídico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Ecólogo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Economista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Editor de Vídeo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Educador Físico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Eletricista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Eletricista de Autos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Embaixador",
+    "peso": 4.5
+  },
+  {
+    "nome": "Encanador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Enfermeiro",
+    "peso": 1.4
+  },
+  {
+    "nome": "Engenheiro Aeroespacial",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro Agrônomo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro Ambiental",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro Civil",
+    "peso": 2.3
+  },
+  {
+    "nome": "Engenheiro de Alimentos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Engenheiro de Dados",
+    "peso": 3.1
+  },
+  {
+    "nome": "Engenheiro de Minas",
+    "peso": 2.6
+  },
+  {
+    "nome": "Engenheiro de Petróleo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Produção",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro de Software",
+    "peso": 3.0
+  },
+  {
+    "nome": "Engenheiro de Telecomunicações",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro Elétrico",
+    "peso": 2.3
+  },
+  {
+    "nome": "Engenheiro Florestal",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro Mecânico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro Naval",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro Químico",
+    "peso": 2.3
+  },
+  {
+    "nome": "Escritor",
+    "peso": 1.4
+  },
+  {
+    "nome": "Escultor",
+    "peso": 1.2
+  },
+  {
+    "nome": "Estatístico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Esteticista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Estofador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Farmacêutico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Faturista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Figurante",
+    "peso": 0.8
+  },
+  {
+    "nome": "Figurinista",
+    "peso": 1.6
+  },
+  {
+    "nome": "Filósofo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Físico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Fisioterapeuta",
+    "peso": 1.5
+  },
+  {
+    "nome": "Florista",
+    "peso": 0.9
+  },
+  {
+    "nome": "Fonoaudiólogo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Fotógrafo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Funileiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Garçom",
+    "peso": 0.9
+  },
+  {
+    "nome": "Geógrafo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Geólogo",
+    "peso": 2.3
+  },
+  {
+    "nome": "Gerente Administrativo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Gerente Comercial",
+    "peso": 2.4
+  },
+  {
+    "nome": "Gerente de Loja",
+    "peso": 1.8
+  },
+  {
+    "nome": "Gerente de Marketing",
+    "peso": 2.3
+  },
+  {
+    "nome": "Gerente de Projetos",
+    "peso": 2.6
+  },
+  {
+    "nome": "Gerente de RH",
+    "peso": 2.4
+  },
+  {
+    "nome": "Gerente Financeiro",
+    "peso": 2.4
+  },
+  {
+    "nome": "Gesseiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Historiador",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ilustrador",
+    "peso": 1.4
+  },
+  {
+    "nome": "Instrumentador Cirúrgico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Intérprete de Libras",
+    "peso": 1.4
+  },
+  {
+    "nome": "Investigador Particular",
+    "peso": 1.6
+  },
+  {
+    "nome": "Jardineiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Joalheiro",
+    "peso": 1.5
+  },
+  {
+    "nome": "Jornalista",
+    "peso": 1.5
+  },
+  {
+    "nome": "Juiz de Direito",
+    "peso": 5.0
+  },
+  {
+    "nome": "Locutor",
+    "peso": 1.3
+  },
+  {
+    "nome": "Logístico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Maquiador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Marceneiro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Marinheiro",
+    "peso": 1.3
+  },
+  {
+    "nome": "Massoterapeuta",
+    "peso": 1.1
+  },
+  {
+    "nome": "Mestre de Obras",
+    "peso": 1.7
+  },
+  {
+    "nome": "Meteorologista",
+    "peso": 2.1
+  },
+  {
+    "nome": "Médico",
+    "peso": 3.5
+  },
+  {
+    "nome": "Médico Veterinário",
+    "peso": 1.9
+  },
+  {
+    "nome": "Modista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Monitor de Recreação",
+    "peso": 0.9
+  },
+  {
+    "nome": "Motorista",
+    "peso": 0.9
+  },
+  {
+    "nome": "Motorista de Caminhão",
+    "peso": 1.2
+  },
+  {
+    "nome": "Museólogo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Musicoterapeuta",
+    "peso": 1.4
+  },
+  {
+    "nome": "Músico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Nutricionista",
+    "peso": 1.5
+  },
+  {
+    "nome": "Oceanógrafo",
+    "peso": 2.0
+  },
+  {
+    "nome": "Office Boy",
+    "peso": 0.75
+  },
+  {
+    "nome": "Operador de Caixa",
+    "peso": 0.8
+  },
+  {
+    "nome": "Operador de Empilhadeira",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Máquinas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ourives",
+    "peso": 1.4
+  },
+  {
+    "nome": "Padeiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Paisagista",
+    "peso": 1.6
+  },
+  {
+    "nome": "Paleontólogo",
+    "peso": 2.3
+  },
+  {
+    "nome": "Paramédico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Pedagogo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Pedreiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Pescador Profissional",
+    "peso": 1.0
+  },
+  {
+    "nome": "Piloto de Avião",
+    "peso": 4.0
+  },
+  {
+    "nome": "Piloto de Helicóptero",
+    "peso": 3.8
+  },
+  {
+    "nome": "Pintor",
+    "peso": 1.0
+  },
+  {
+    "nome": "Podólogo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Policial Civil",
+    "peso": 1.8
+  },
+  {
+    "nome": "Policial Militar",
+    "peso": 1.6
+  },
+  {
+    "nome": "Porteiro",
+    "peso": 0.85
+  },
+  {
+    "nome": "Professor",
+    "peso": 1.2
+  },
+  {
+    "nome": "Professor Universitário",
+    "peso": 2.5
+  },
+  {
+    "nome": "Programador",
+    "peso": 2.2
+  },
+  {
+    "nome": "Psicólogo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Psiquiatra",
+    "peso": 3.8
+  },
+  {
+    "nome": "Publicitário",
+    "peso": 1.6
+  },
+  {
+    "nome": "Químico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Radialista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Recepcionista",
+    "peso": 0.9
+  },
+  {
+    "nome": "Redator",
+    "peso": 1.4
+  },
+  {
+    "nome": "Relojoeiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Repórter",
+    "peso": 1.4
+  },
+  {
+    "nome": "Roteirista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Secretária",
+    "peso": 1.0
+  },
+  {
+    "nome": "Segurança",
+    "peso": 0.9
+  },
+  {
+    "nome": "Serralheiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Soldador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Sommelier",
+    "peso": 1.6
+  },
+  {
+    "nome": "Supervisor de Produção",
+    "peso": 1.8
+  },
+  {
+    "nome": "Tatuador",
+    "peso": 1.3
+  },
+  {
+    "nome": "Tecnólogo em Radiologia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Terapeuta Ocupacional",
+    "peso": 1.6
+  },
+  {
+    "nome": "Topógrafo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Tradutor",
+    "peso": 1.6
+  },
+  {
+    "nome": "Turismólogo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico Agrícola",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico de Enfermagem",
+    "peso": 1.1
+  },
+  {
+    "nome": "Técnico de Informática",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico de Segurança do Trabalho",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Som",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Edificações",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Radiologia",
+    "peso": 1.3
+  },
+  {
+    "nome": "Vendedor",
+    "peso": 1.0
+  },
+  {
+    "nome": "Vigilante",
+    "peso": 1.0
+  },
+  {
+    "nome": "Web Designer",
+    "peso": 1.7
+  },
+  {
+    "nome": "Zelador",
+    "peso": 0.8
+  },
+  {
+    "nome": "Zootecnista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Acuponcturista",
+    "peso": 1.4
+  },
+  {
+    "nome": "Adegueiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Aderecista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Afofador de Algodão",
+    "peso": 0.8
+  },
+  {
+    "nome": "Agente Comunitário de Saúde",
+    "peso": 1.0
+  },
+  {
+    "nome": "Agente de Defesa Civil",
+    "peso": 1.3
+  },
+  {
+    "nome": "Agente de Portaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Agente de Trânsito",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agente Penitenciário",
+    "peso": 1.6
+  },
+  {
+    "nome": "Alfaiate",
+    "peso": 1.2
+  },
+  {
+    "nome": "Alinhador de Pneus",
+    "peso": 1.0
+  },
+  {
+    "nome": "Amolador de Ferramentas",
+    "peso": 0.9
+  },
+  {
+    "nome": "Analista de Atuária",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Exportação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Importação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Inventário",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Patentes",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de Processos",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Sustentabilidade",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Testes (QA)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Treinamento",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de UX Writing",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Vendas Internas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Apicultor",
+    "peso": 1.1
+  },
+  {
+    "nome": "Apresentador de TV",
+    "peso": 2.5
+  },
+  {
+    "nome": "Armador de Ferragens",
+    "peso": 1.1
+  },
+  {
+    "nome": "Armeiro",
+    "peso": 1.5
+  },
+  {
+    "nome": "Arquiteto de Soluções",
+    "peso": 3.2
+  },
+  {
+    "nome": "Arrumadeira",
+    "peso": 0.8
+  },
+  {
+    "nome": "Asfaltador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Assessor de Investimentos",
+    "peso": 2.1
+  },
+  {
+    "nome": "Assistente de Arte",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Fotografia",
+    "peso": 1.0
+  },
+  {
+    "nome": "Ator",
+    "peso": 1.5
+  },
+  {
+    "nome": "Atuário de Seguros",
+    "peso": 2.6
+  },
+  {
+    "nome": "Auditor Interno",
+    "peso": 2.2
+  },
+  {
+    "nome": "Auxiliar de Almoxarife",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Arquivo",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Creche",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Dentista",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Jardinagem",
+    "peso": 0.85
+  },
+  {
+    "nome": "Auxiliar de Manutenção",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Topografia",
+    "peso": 1.0
+  },
+  {
+    "nome": "Avaliador de Imóveis",
+    "peso": 1.6
+  },
+  {
+    "nome": "Azulejista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Bacteriologista",
+    "peso": 2.1
+  },
+  {
+    "nome": "Balanceador de Rodas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Balconista de Laticínios",
+    "peso": 0.85
+  },
+  {
+    "nome": "Banhista de Pets",
+    "peso": 0.9
+  },
+  {
+    "nome": "Bioestatístico",
+    "peso": 2.4
+  },
+  {
+    "nome": "Biogeneticista",
+    "peso": 3.0
+  },
+  {
+    "nome": "Bioinformata",
+    "peso": 2.8
+  },
+  {
+    "nome": "Biomédico Citologista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Bombeiro Civil",
+    "peso": 1.3
+  },
+  {
+    "nome": "Bombeiro Hidráulico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Bonequeiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Bordador",
+    "peso": 0.9
+  },
+  {
+    "nome": "Calculista Estrutural",
+    "peso": 2.8
+  },
+  {
+    "nome": "Cambista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Camareira",
+    "peso": 0.85
+  },
+  {
+    "nome": "Canteiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Capataz",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cargas e Descargas",
+    "peso": 0.9
+  },
+  {
+    "nome": "Cartógrafo",
+    "peso": 2.0
+  },
+  {
+    "nome": "Caseiro",
+    "peso": 0.8
+  },
+  {
+    "nome": "Cenotécnico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Chapeiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Chaveiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Cientista Político",
+    "peso": 2.2
+  },
+  {
+    "nome": "Coadjuvante de Direção",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cobrador de Coletivo",
+    "peso": 0.85
+  },
+  {
+    "nome": "Colocador de Pisos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Colorista de Cabelo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Comprador Internacional",
+    "peso": 2.0
+  },
+  {
+    "nome": "Condutor de Veículos de Emergência",
+    "peso": 1.3
+  },
+  {
+    "nome": "Confeiteiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Conferente",
+    "peso": 1.1
+  },
+  {
+    "nome": "Conselheiro Tutelar",
+    "peso": 1.2
+  },
+  {
+    "nome": "Consultor de ERP",
+    "peso": 2.5
+  },
+  {
+    "nome": "Consultor de Moda",
+    "peso": 1.6
+  },
+  {
+    "nome": "Contramestre",
+    "peso": 1.6
+  },
+  {
+    "nome": "Controlador de Acesso",
+    "peso": 1.0
+  },
+  {
+    "nome": "Controlador de Pragas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Controlador de Tráfego Aéreo",
+    "peso": 3.2
+  },
+  {
+    "nome": "Copeiro",
+    "peso": 0.85
+  },
+  {
+    "nome": "Coreógrafo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Costureira",
+    "peso": 1.0
+  },
+  {
+    "nome": "Coureiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Cozinheiro Industrial",
+    "peso": 1.2
+  },
+  {
+    "nome": "Crítico de Arte",
+    "peso": 1.8
+  },
+  {
+    "nome": "Cronoanalista Industrial",
+    "peso": 1.9
+  },
+  {
+    "nome": "Cuidador de Idosos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Dançarino",
+    "peso": 1.2
+  },
+  {
+    "nome": "Datiloscopista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Decorador",
+    "peso": 1.4
+  },
+  {
+    "nome": "Defensor Público",
+    "peso": 4.5
+  },
+  {
+    "nome": "Delegado de Polícia",
+    "peso": 4.2
+  },
+  {
+    "nome": "Demonstrador de Produtos",
+    "peso": 0.9
+  },
+  {
+    "nome": "Depiladora",
+    "peso": 1.0
+  },
+  {
+    "nome": "Desenvolvedor Unity",
+    "peso": 2.4
+  },
+  {
+    "nome": "Despachante Aduaneiro",
+    "peso": 1.7
+  },
+  {
+    "nome": "Diagramador de Jornal",
+    "peso": 1.3
+  },
+  {
+    "nome": "Digitador",
+    "peso": 0.9
+  },
+  {
+    "nome": "Doleiro",
+    "peso": 2.5
+  },
+  {
+    "nome": "Domador de Cavalos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Dublador",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ecografista",
+    "peso": 2.4
+  },
+  {
+    "nome": "Editor de Áudio",
+    "peso": 1.4
+  },
+  {
+    "nome": "Editor de Livros",
+    "peso": 1.6
+  },
+  {
+    "nome": "Educador Social",
+    "peso": 1.1
+  },
+  {
+    "nome": "Eletricista de Alta Tensão",
+    "peso": 2.0
+  },
+  {
+    "nome": "Eletricista Predial",
+    "peso": 1.2
+  },
+  {
+    "nome": "Eletromecânico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Embalador",
+    "peso": 0.85
+  },
+  {
+    "nome": "Embalsamador",
+    "peso": 1.6
+  },
+  {
+    "nome": "Empregado Doméstico",
+    "peso": 0.85
+  },
+  {
+    "nome": "Encadernador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Encarregado de Obras",
+    "peso": 1.6
+  },
+  {
+    "nome": "Encarregado de Produção",
+    "peso": 1.7
+  },
+  {
+    "nome": "Endocrinologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro Acústico",
+    "peso": 2.3
+  },
+  {
+    "nome": "Engenheiro Biomédico",
+    "peso": 2.6
+  },
+  {
+    "nome": "Engenheiro de Controle e Automação",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Materiais",
+    "peso": 2.3
+  },
+  {
+    "nome": "Engenheiro de Pesca",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro de Segurança",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro de Transportes",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro Metalúrgico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Engenheiro Sanitarista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro Têxtil",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engraxate",
+    "peso": 0.7
+  },
+  {
+    "nome": "Enólogo",
+    "peso": 1.9
+  },
+  {
+    "nome": "Entalhador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Entregador de Aplicativo",
+    "peso": 0.8
+  },
+  {
+    "nome": "Entrevistador de Pesquisa",
+    "peso": 1.0
+  },
+  {
+    "nome": "Ergonometrista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Escavador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Escrevente Técnico Judiciário",
+    "peso": 1.9
+  },
+  {
+    "nome": "Escriturário",
+    "peso": 1.1
+  },
+  {
+    "nome": "Especialista em SEO",
+    "peso": 1.7
+  },
+  {
+    "nome": "Estofador de Móveis",
+    "peso": 1.1
+  },
+  {
+    "nome": "Estoquista",
+    "peso": 0.95
+  },
+  {
+    "nome": "Estilista de Calçados",
+    "peso": 1.5
+  },
+  {
+    "nome": "Etiquetador",
+    "peso": 0.8
+  },
+  {
+    "nome": "Extrator de Minerais",
+    "peso": 1.2
+  },
+  {
+    "nome": "Fabricante de Instrumentos Musicais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Faqueiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Farmacêutico Industrial",
+    "peso": 2.2
+  },
+  {
+    "nome": "Faxineiro",
+    "peso": 0.8
+  },
+  {
+    "nome": "Feirante",
+    "peso": 1.0
+  },
+  {
+    "nome": "Ferreiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ferroviário",
+    "peso": 1.4
+  },
+  {
+    "nome": "Fibrador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Figurinista de Teatro",
+    "peso": 1.5
+  },
+  {
+    "nome": "Filósofo Clínico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Fiscal de Caixa",
+    "peso": 1.1
+  },
+  {
+    "nome": "Fiscal de Loja",
+    "peso": 1.0
+  },
+  {
+    "nome": "Fiscal de Obras",
+    "peso": 1.4
+  },
+  {
+    "nome": "Fiscal de Transportes",
+    "peso": 1.2
+  },
+  {
+    "nome": "Fiscal de Tributos",
+    "peso": 3.2
+  },
+  {
+    "nome": "Fisiculturista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Físico Médico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Folheador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Forneiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Fotógrafo Publicitário",
+    "peso": 1.8
+  },
+  {
+    "nome": "Frentista",
+    "peso": 0.9
+  },
+  {
+    "nome": "Fresador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Fruticultor",
+    "peso": 1.1
+  },
+  {
+    "nome": "Fundidor",
+    "peso": 1.2
+  },
+  {
+    "nome": "Funileiro Industrial",
+    "peso": 1.3
+  },
+  {
+    "nome": "Galvanizador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Gari",
+    "peso": 0.9
+  },
+  {
+    "nome": "Garimpeiro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Gastroenterologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Gemólogo",
+    "peso": 2.2
+  },
+  {
+    "nome": "General de Divisão",
+    "peso": 4.8
+  },
+  {
+    "nome": "Geneticista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Geofísico",
+    "peso": 2.6
+  },
+  {
+    "nome": "Geometrista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Gerente de Atendimento",
+    "peso": 1.8
+  },
+  {
+    "nome": "Gerente de E-commerce",
+    "peso": 2.3
+  },
+  {
+    "nome": "Gerente de Logística",
+    "peso": 2.2
+  },
+  {
+    "nome": "Gerente de Produção",
+    "peso": 2.1
+  },
+  {
+    "nome": "Gerente de Riscos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Geriatra",
+    "peso": 3.8
+  },
+  {
+    "nome": "Ginecologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Governanta",
+    "peso": 1.3
+  },
+  {
+    "nome": "Guarda-Costas",
+    "peso": 1.7
+  },
+  {
+    "nome": "Guarda Municipal",
+    "peso": 1.5
+  },
+  {
+    "nome": "Guarda Rodoviário",
+    "peso": 1.6
+  },
+  {
+    "nome": "Guia de Turismo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Guinchista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Halterofilista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Hematologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Homeopata",
+    "peso": 2.4
+  },
+  {
+    "nome": "Hostess",
+    "peso": 1.1
+  },
+  {
+    "nome": "Iconógrafo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ictiologista",
+    "peso": 2.0
+  },
+  {
+    "nome": "Implantodontista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Impressores de Ofsete",
+    "peso": 1.2
+  },
+  {
+    "nome": "Inseminador Artificial",
+    "peso": 1.3
+  },
+  {
+    "nome": "Inspetor de Alunos",
+    "peso": 1.0
+  },
+  {
+    "nome": "Inspetor de Qualidade Industrial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Inspetor de Riscos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Instalador de Ar Condicionado",
+    "peso": 1.3
+  },
+  {
+    "nome": "Instalador de Som",
+    "peso": 1.1
+  },
+  {
+    "nome": "Instrutor de Autoescola",
+    "peso": 1.2
+  },
+  {
+    "nome": "Instrutor de Yoga",
+    "peso": 1.4
+  },
+  {
+    "nome": "Intérprete",
+    "peso": 1.6
+  },
+  {
+    "nome": "Inventariante",
+    "peso": 2.0
+  },
+  {
+    "nome": "Investigador de Polícia",
+    "peso": 2.0
+  },
+  {
+    "nome": "Isolador Térmico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Jatista de Areia",
+    "peso": 1.1
+  },
+  {
+    "nome": "Joalheiro de Bijuterias",
+    "peso": 1.0
+  },
+  {
+    "nome": "Jóquei",
+    "peso": 1.5
+  },
+  {
+    "nome": "Juiz de Futebol",
+    "peso": 1.8
+  },
+  {
+    "nome": "Juiz de Paz",
+    "peso": 2.2
+  },
+  {
+    "nome": "Laboratorista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Lactarista",
+    "peso": 1.0
+  },
+  {
+    "nome": "Lancheiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Lapidador de Pedras",
+    "peso": 1.4
+  },
+  {
+    "nome": "Lariano",
+    "peso": 1.1
+  },
+  {
+    "nome": "Lavador de Carros",
+    "peso": 0.8
+  },
+  {
+    "nome": "Lavadeiro",
+    "peso": 0.85
+  },
+  {
+    "nome": "Leiloeiro",
+    "peso": 2.4
+  },
+  {
+    "nome": "Leiturista",
+    "peso": 1.0
+  },
+  {
+    "nome": "Letrista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Líder de Produção",
+    "peso": 1.5
+  },
+  {
+    "nome": "Limpador de Vidros",
+    "peso": 1.0
+  },
+  {
+    "nome": "Linotipista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Lixador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Lojista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Lubrificador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Lustrador de Móveis",
+    "peso": 1.1
+  },
+  {
+    "nome": "Luthier",
+    "peso": 1.6
+  },
+  {
+    "nome": "Madraceiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Mãe Social",
+    "peso": 1.1
+  },
+  {
+    "nome": "Maestro",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mágico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Marmorista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Marinheiro de Convés",
+    "peso": 1.4
+  },
+  {
+    "nome": "Massagista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Matemático",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mecânico de Aeronaves",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mecânico de Bicicletas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Mecânico de Refrigeração",
+    "peso": 1.3
+  },
+  {
+    "nome": "Mecânico de Trator",
+    "peso": 1.4
+  },
+  {
+    "nome": "Mestre de Cerimônias",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mestre-Cervejeiro",
+    "peso": 2.0
+  },
+  {
+    "nome": "Mestre de Cabotagem",
+    "peso": 2.4
+  },
+  {
+    "nome": "Micropigmentador",
+    "peso": 1.5
+  },
+  {
+    "nome": "Militar do Exército",
+    "peso": 1.5
+  },
+  {
+    "nome": "Militar da Marinha",
+    "peso": 1.6
+  },
+  {
+    "nome": "Militar da Aeronáutica",
+    "peso": 1.6
+  },
+  {
+    "nome": "Modelista de Roupas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Modelo de Passarela",
+    "peso": 1.8
+  },
+  {
+    "nome": "Monitor de Campismo",
+    "peso": 0.9
+  },
+  {
+    "nome": "Montador de Estruturas Metálicas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Montador de Móveis",
+    "peso": 1.1
+  },
+  {
+    "nome": "Montador de Veículos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Mordomo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Motorista de Ambulância",
+    "peso": 1.2
+  },
+  {
+    "nome": "Motorista de Ônibus Escolar",
+    "peso": 1.1
+  },
+  {
+    "nome": "Motorista de Táxi",
+    "peso": 1.0
+  },
+  {
+    "nome": "Musicólogo",
+    "peso": 2.0
+  },
+  {
+    "nome": "Navegador de Rally",
+    "peso": 1.8
+  },
+  {
+    "nome": "Nefrologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Neurocirurgião",
+    "peso": 5.2
+  },
+  {
+    "nome": "Neurologista",
+    "peso": 4.0
+  },
+  {
+    "nome": "Office-girl",
+    "peso": 0.75
+  },
+  {
+    "nome": "Oficial de Justiça",
+    "peso": 2.5
+  },
+  {
+    "nome": "Oficial de Náutica",
+    "peso": 2.8
+  },
+  {
+    "nome": "Oleiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Oncologista",
+    "peso": 4.2
+  },
+  {
+    "nome": "Operador de Áudio",
+    "peso": 1.2
+  },
+  {
+    "nome": "Operador de Britador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Caldeira",
+    "peso": 1.3
+  },
+  {
+    "nome": "Operador de Câmera",
+    "peso": 1.5
+  },
+  {
+    "nome": "Operador de Escavadeira",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Estação de Tratamento",
+    "peso": 1.3
+  },
+  {
+    "nome": "Operador de Guincho",
+    "peso": 1.2
+  },
+  {
+    "nome": "Operador de Motoniveladora",
+    "peso": 1.5
+  },
+  {
+    "nome": "Operador de Telemarketing",
+    "peso": 0.8
+  },
+  {
+    "nome": "Organizador de Eventos",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ortodontista",
+    "peso": 2.6
+  },
+  {
+    "nome": "Ortopedista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Otorrinolaringologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Paginador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Palhaço Profissional",
+    "peso": 1.0
+  },
+  {
+    "nome": "Panfleteiro",
+    "peso": 0.75
+  },
+  {
+    "nome": "Papiloscopista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Paraquedista Profissional",
+    "peso": 2.0
+  },
+  {
+    "nome": "Passadeira",
+    "peso": 0.85
+  },
+  {
+    "nome": "Pastelador",
+    "peso": 0.9
+  },
+  {
+    "nome": "Patologista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Patrulheiro Rodoviário",
+    "peso": 1.6
+  },
+  {
+    "nome": "Pediatra",
+    "peso": 3.6
+  },
+  {
+    "nome": "Pedicuro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Peão de Rodeio",
+    "peso": 1.2
+  },
+  {
+    "nome": "Perfumista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Perito Criminal",
+    "peso": 2.8
+  },
+  {
+    "nome": "Perito Judicial",
+    "peso": 2.5
+  },
+  {
+    "nome": "Pescador de Alto Mar",
+    "peso": 1.4
+  },
+  {
+    "nome": "Pesquisador Científico",
+    "peso": 2.4
+  },
+  {
+    "nome": "Petroquímico",
+    "peso": 2.3
+  },
+  {
+    "nome": "Piloto de Drone",
+    "peso": 1.5
+  },
+  {
+    "nome": "Piloto de Testes",
+    "peso": 3.5
+  },
+  {
+    "nome": "Pizzaiolo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Plastificador",
+    "peso": 0.9
+  },
+  {
+    "nome": "Platô de Cinema",
+    "peso": 1.3
+  },
+  {
+    "nome": "Pneumologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Poceiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Polidor de Automóveis",
+    "peso": 1.0
+  },
+  {
+    "nome": "Polidor de Metais",
+    "peso": 1.0
+  },
+  {
+    "nome": "Policial Federal",
+    "peso": 3.2
+  },
+  {
+    "nome": "Policial Rodoviário Federal",
+    "peso": 2.8
+  },
+  {
+    "nome": "Prensista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Preparador de Máquinas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Preparador Físico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Preposto Judiciário",
+    "peso": 1.4
+  },
+  {
+    "nome": "Presidente de Empresa (CEO)",
+    "peso": 8.0
+  },
+  {
+    "nome": "Prensista Hidráulico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Procurador da República",
+    "peso": 5.5
+  },
+  {
+    "nome": "Procurador do Estado",
+    "peso": 5.2
+  },
+  {
+    "nome": "Produtor de Casting",
+    "peso": 1.6
+  },
+  {
+    "nome": "Produtor de Conteúdo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Produtor de Eventos",
+    "peso": 1.7
+  },
+  {
+    "nome": "Produtor de Moda",
+    "peso": 1.6
+  },
+  {
+    "nome": "Produtor Musical",
+    "peso": 2.1
+  },
+  {
+    "nome": "Produtor Rural",
+    "peso": 1.8
+  },
+  {
+    "nome": "Professor de Educação Infantil",
+    "peso": 1.1
+  },
+  {
+    "nome": "Professor de Idiomas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Professor de Música",
+    "peso": 1.2
+  },
+  {
+    "nome": "Professor de Pós-Graduação",
+    "peso": 2.8
+  },
+  {
+    "nome": "Professor de Teatro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Professor de Tênis",
+    "peso": 1.5
+  },
+  {
+    "nome": "Programador CNC",
+    "peso": 1.8
+  },
+  {
+    "nome": "Programador de CLP",
+    "peso": 2.2
+  },
+  {
+    "nome": "Programador de Jogos",
+    "peso": 2.3
+  },
+  {
+    "nome": "Projetista de Estruturas",
+    "peso": 2.2
+  },
+  {
+    "nome": "Projetista Elétrico",
+    "peso": 2.1
+  },
+  {
+    "nome": "Projetista Mecânico",
+    "peso": 2.1
+  },
+  {
+    "nome": "Promotor de Justiça",
+    "peso": 5.0
+  },
+  {
+    "nome": "Promotor de Vendas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Protético Dentário",
+    "peso": 1.6
+  },
+  {
+    "nome": "Psicanalista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Psicopedagogo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Publicitário de Mídia",
+    "peso": 1.7
+  },
+  {
+    "nome": "Puericultor",
+    "peso": 1.4
+  },
+  {
+    "nome": "Químico Industrial",
+    "peso": 2.2
+  },
+  {
+    "nome": "Quiropraxista",
+    "peso": 1.7
+  },
+  {
+    "nome": "Radialista Programador",
+    "peso": 1.4
+  },
+  {
+    "nome": "Radiologista Médico",
+    "peso": 4.0
+  },
+  {
+    "nome": "Rastreador de Satélite",
+    "peso": 2.2
+  },
+  {
+    "nome": "Rebarbador de Metais",
+    "peso": 1.0
+  },
+  {
+    "nome": "Rebobinador de Motores",
+    "peso": 1.2
+  },
+  {
+    "nome": "Recauchutador de Pneus",
+    "peso": 1.1
+  },
+  {
+    "nome": "Recepcionista Bilíngue",
+    "peso": 1.2
+  },
+  {
+    "nome": "Recepcionista de Hotel",
+    "peso": 1.0
+  },
+  {
+    "nome": "Recreador Infantil",
+    "peso": 0.9
+  },
+  {
+    "nome": "Recrutador (Tech Recruiter)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Redator de SEO",
+    "peso": 1.5
+  },
+  {
+    "nome": "Redator Publicitário",
+    "peso": 1.7
+  },
+  {
+    "nome": "Reflexologista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Regente de Coro",
+    "peso": 1.8
+  },
+  {
+    "nome": "Registrador Civil",
+    "peso": 2.4
+  },
+  {
+    "nome": "Relator de Processos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Relações Públicas (RP)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Relojoeiro Artesanal",
+    "peso": 1.4
+  },
+  {
+    "nome": "Reparador de Instrumentos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Repórter Cinematográfico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Repórter Fotográfico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Representante Comercial",
+    "peso": 1.5
+  },
+  {
+    "nome": "Reprepositor de Mercadorias",
+    "peso": 0.9
+  },
+  {
+    "nome": "Resgatista",
+    "peso": 1.4
+  },
+  {
+    "nome": "Restaurador de Obras de Arte",
+    "peso": 2.0
+  },
+  {
+    "nome": "Retificador",
+    "peso": 1.2
+  },
+  {
+    "nome": "Revisor de Textos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Reumatologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Rigger (Sinaleiro)",
+    "peso": 1.4
+  },
+  {
+    "nome": "Roteirista de Games",
+    "peso": 2.0
+  },
+  {
+    "nome": "Salgadeiro",
+    "peso": 0.95
+  },
+  {
+    "nome": "Salva-Vidas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Sapateiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Scrum Master",
+    "peso": 2.6
+  },
+  {
+    "nome": "Secretário Executivo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Segurança Cibernética",
+    "peso": 2.8
+  },
+  {
+    "nome": "Segurança de Eventos",
+    "peso": 1.0
+  },
+  {
+    "nome": "Segurança Patrimonial",
+    "peso": 1.1
+  },
+  {
+    "nome": "Seletor de Pessoal",
+    "peso": 1.4
+  },
+  {
+    "nome": "Seringueiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Serralheiro de Alumínio",
+    "peso": 1.2
+  },
+  {
+    "nome": "Servente de Pedreiro",
+    "peso": 0.8
+  },
+  {
+    "nome": "Sinaleiro de Guindaste",
+    "peso": 1.2
+  },
+  {
+    "nome": "Sindico Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Sócio-Diretor",
+    "peso": 5.0
+  },
+  {
+    "nome": "Sociólogo",
+    "peso": 1.7
+  },
+  {
+    "nome": "Socorrista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Soldador TIG/MIG",
+    "peso": 1.5
+  },
+  {
+    "nome": "Sondador de Geotecnia",
+    "peso": 1.6
+  },
+  {
+    "nome": "Sonoplasta",
+    "peso": 1.4
+  },
+  {
+    "nome": "Sorteador de Grãos",
+    "peso": 1.0
+  },
+  {
+    "nome": "Steward",
+    "peso": 1.0
+  },
+  {
+    "nome": "Suboficial",
+    "peso": 2.0
+  },
+  {
+    "nome": "Subtenente",
+    "peso": 2.1
+  },
+  {
+    "nome": "Supervisor Administrativo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Supervisor Comercial",
+    "peso": 2.0
+  },
+  {
+    "nome": "Supervisor de Almoxarifado",
+    "peso": 1.5
+  },
+  {
+    "nome": "Supervisor de Atendimento",
+    "peso": 1.5
+  },
+  {
+    "nome": "Supervisor de Manutenção",
+    "peso": 1.8
+  },
+  {
+    "nome": "Supervisor de Operações",
+    "peso": 1.9
+  },
+  {
+    "nome": "Supervisor de Vendas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Suporte Nível 1",
+    "peso": 1.1
+  },
+  {
+    "nome": "Suporte Nível 2",
+    "peso": 1.4
+  },
+  {
+    "nome": "Suporte Nível 3",
+    "peso": 1.8
+  },
+  {
+    "nome": "Sushiman",
+    "peso": 1.3
+  },
+  {
+    "nome": "Taberneiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Taifeiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tapeceiro de Autos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tatuador Artístico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Taxidermista",
+    "peso": 1.6
+  },
+  {
+    "nome": "Tecelão",
+    "peso": 1.0
+  },
+  {
+    "nome": "Técnico Agrícola de Campo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico de Áudio e Som",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico de Edificações",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico de Laboratório Industrial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico de Luz",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico de Manutenção de Celular",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico de Redes",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Refrigeração Industrial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Telecom",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico de Vendas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Agropecuária",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Agrimensura",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico em Alimentos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Automação",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico em Biocombustíveis",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Contabilidade",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Eletrônica",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Eletrotécnica",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Estradas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Farmácia",
+    "peso": 1.1
+  },
+  {
+    "nome": "Técnico em Geologia",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico em Guia de Turismo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Hemoterapia",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Hidráulica",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Logística",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Meio Ambiente",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Metalurgia",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Mineração",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico em Nutrição",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Óptica",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Paisagismo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Plásticos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Portos",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico em Qualidade",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Química",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Saneamento",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Secretariado",
+    "peso": 1.1
+  },
+  {
+    "nome": "Técnico em Transações Imobiliárias",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico em Zootecnia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico Florestal",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico Judiciário",
+    "peso": 2.2
+  },
+  {
+    "nome": "Técnico Mecatrônico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico Têxtil",
+    "peso": 1.4
+  },
+  {
+    "nome": "Telefonista",
+    "peso": 0.85
+  },
+  {
+    "nome": "Telegrafista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Telhadista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Tenente-Coronel",
+    "peso": 4.5
+  },
+  {
+    "nome": "Tenente de Marinha",
+    "peso": 2.6
+  },
+  {
+    "nome": "Teólogo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Terapeuta de Casal",
+    "peso": 1.8
+  },
+  {
+    "nome": "Terapeuta Holístico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Terapeuta Multidimensional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Terapeuta Reiki",
+    "peso": 1.2
+  },
+  {
+    "nome": "Terapeuta Sexual",
+    "peso": 1.8
+  },
+  {
+    "nome": "Terapeuta Somático",
+    "peso": 1.7
+  },
+  {
+    "nome": "Tesoureiro",
+    "peso": 1.8
+  },
+  {
+    "nome": "Timoneiro",
+    "peso": 1.4
+  },
+  {
+    "nome": "Tintureiro",
+    "peso": 0.95
+  },
+  {
+    "nome": "Tipógrafo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tirador de Chapa",
+    "peso": 1.0
+  },
+  {
+    "nome": "Tirador de Leite",
+    "peso": 0.9
+  },
+  {
+    "nome": "Tornador de Vidro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Torneiro Mecânico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Torreiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tosador de Pets",
+    "peso": 1.0
+  },
+  {
+    "nome": "Trader de Energia",
+    "peso": 3.0
+  },
+  {
+    "nome": "Trader Esportivo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Trader Financeiro",
+    "peso": 3.5
+  },
+  {
+    "nome": "Tradutor de Espanhol",
+    "peso": 1.6
+  },
+  {
+    "nome": "Tradutor de Inglês",
+    "peso": 1.7
+  },
+  {
+    "nome": "Tradutor de Japonês",
+    "peso": 2.2
+  },
+  {
+    "nome": "Tradutor de Mandarim",
+    "peso": 2.5
+  },
+  {
+    "nome": "Trabalhador Rural",
+    "peso": 0.85
+  },
+  {
+    "nome": "Traumatologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Treinador de Animais",
+    "peso": 1.2
+  },
+  {
+    "nome": "Treinador de Cavalos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Treinador de Futebol",
+    "peso": 2.5
+  },
+  {
+    "nome": "Trefilador de Metais",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tricologista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Tratorista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Trocador de Ônibus",
+    "peso": 0.85
+  },
+  {
+    "nome": "Turbineiro",
+    "peso": 1.6
+  },
+  {
+    "nome": "Turismólogo Executivo",
+    "peso": 1.7
+  },
+  {
+    "nome": "Ufólogo Pesquisador",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ultrassonografista",
+    "peso": 3.2
+  },
+  {
+    "nome": "Urbanista Planejador",
+    "peso": 2.0
+  },
+  {
+    "nome": "Urologista",
+    "peso": 4.0
+  },
+  {
+    "nome": "Vaqueiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Vassoureiro",
+    "peso": 0.8
+  },
+  {
+    "nome": "Velejador Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Vendedor Ambulante",
+    "peso": 0.85
+  },
+  {
+    "nome": "Vendedor de Automóveis",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vendedor de Seguros",
+    "peso": 1.3
+  },
+  {
+    "nome": "Vendedor Externo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Vendedor Interno",
+    "peso": 1.0
+  },
+  {
+    "nome": "Vendedor Porta a Porta",
+    "peso": 0.9
+  },
+  {
+    "nome": "Vendedor Técnico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Veneador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ventríloquo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Vera-Vera",
+    "peso": 0.9
+  },
+  {
+    "nome": "Verificador de Pesos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Veterinário de Grandes Animais",
+    "peso": 2.0
+  },
+  {
+    "nome": "Veterinário de Pets",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vidraceiro de Fachada",
+    "peso": 1.3
+  },
+  {
+    "nome": "Vidraceiro Residencial",
+    "peso": 1.1
+  },
+  {
+    "nome": "Videomaker",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vigia Noturno",
+    "peso": 1.0
+  },
+  {
+    "nome": "Vigilante Bancário",
+    "peso": 1.1
+  },
+  {
+    "nome": "Vigilante Escolta Armada",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vinicultor",
+    "peso": 1.8
+  },
+  {
+    "nome": "Violonista Profissional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vistoriador de Imóveis",
+    "peso": 1.3
+  },
+  {
+    "nome": "Vistoriador de Veículos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Vitrinista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Vocalista de Banda",
+    "peso": 1.5
+  },
+  {
+    "nome": "Vovó Social",
+    "peso": 1.1
+  },
+  {
+    "nome": "Vulcãozista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Web Analista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Web Developer",
+    "peso": 2.2
+  },
+  {
+    "nome": "Web Master",
+    "peso": 2.0
+  },
+  {
+    "nome": "Web Writer",
+    "peso": 1.5
+  },
+  {
+    "nome": "Webmaster de Conteúdo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Windsurfista Profissional",
+    "peso": 1.7
+  },
+  {
+    "nome": "Xamanista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Xerife de Polícia",
+    "peso": 2.5
+  },
+  {
+    "nome": "Xilógrafo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Yoga Terapeuta",
+    "peso": 1.4
+  },
+  {
+    "nome": "Youtuber",
+    "peso": 2.0
+  },
+  {
+    "nome": "Zabumbeiro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Zarcador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Zelador de Condomínio",
+    "peso": 0.9
+  },
+  {
+    "nome": "Zelador de Escola",
+    "peso": 0.85
+  },
+  {
+    "nome": "Zincador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Zinógrafo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Zootecnista de Produção",
+    "peso": 1.7
+  },
+  {
+    "nome": "Zootecnista de Nutrição",
+    "peso": 1.8
+  },
+  {
+    "nome": "Zureta",
+    "peso": 0.9
+  },
+  {
+    "nome": "Zelador de Clube",
+    "peso": 0.9
+  },
+  {
+    "nome": "Acupunturista",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agente de Aeroporto",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente de Correios",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Saúde Ambiental",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente de Segurança Metroviária",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agente de Turismo Receptivo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ajudante de Cargas",
+    "peso": 0.85
+  },
+  {
+    "nome": "Ajudante de Eletricista",
+    "peso": 0.9
+  },
+  {
+    "nome": "Ajudante de Estamparia",
+    "peso": 0.85
+  },
+  {
+    "nome": "Ajudante de Serralheiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Almoxarife de Peças",
+    "peso": 1.1
+  },
+  {
+    "nome": "Analista de Atendimento Júnior",
+    "peso": 1.1
+  },
+  {
+    "nome": "Analista de Atendimento Sênior",
+    "peso": 1.7
+  },
+  {
+    "nome": "Analista de Controle de Qualidade",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Custos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Crédito e Cobrança",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Estoque",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Infraestrutura",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Pós-Venda",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Remuneração",
+    "peso": 1.8
+  },
+  {
+    "nome": "Aparador de Papel",
+    "peso": 0.9
+  },
+  {
+    "nome": "Armador de Estruturas de Concreto",
+    "peso": 1.2
+  },
+  {
+    "nome": "Arquitetos Paisagistas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Arrematador de Roupas",
+    "peso": 0.9
+  },
+  {
+    "nome": "Arrumador de Carga Transatlântica",
+    "peso": 1.6
+  },
+  {
+    "nome": "Assistente de Auditoria",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Compras",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Comércio Exterior",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Departamento Pessoal",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Importação",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Licitação",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Marketing Digital",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Qualidade",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Redação",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Recursos Humanos Júnior",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Trade Marketing",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Treinamento e Desenvolvimento",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente Editorial",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente Jurídico Júnior",
+    "peso": 1.3
+  },
+  {
+    "nome": "Atendente de Call Center",
+    "peso": 0.85
+  },
+  {
+    "nome": "Alergologista",
+    "peso": 3.6
+  },
+  {
+    "nome": "Angiologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Anestesiologista",
+    "peso": 4.5
+  },
+  {
+    "nome": "Auxiliar de Esterilização",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Necropsia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Auxiliar de Prótese Dentária",
+    "peso": 1.1
+  },
+  {
+    "nome": "Banho e Tosa Especialista",
+    "peso": 1.1
+  },
+  {
+    "nome": "Bioeticista",
+    "peso": 2.5
+  },
+  {
+    "nome": "Biomédico Geneticista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Biomédico Perito",
+    "peso": 2.1
+  },
+  {
+    "nome": "Cardiologista Infantil",
+    "peso": 4.2
+  },
+  {
+    "nome": "Cirurgião Bucomaxilofacial",
+    "peso": 3.5
+  },
+  {
+    "nome": "Cirurgião de Cabeça e Pescoço",
+    "peso": 4.8
+  },
+  {
+    "nome": "Cirurgião de Mão",
+    "peso": 4.6
+  },
+  {
+    "nome": "Cirurgião de Tórax",
+    "peso": 4.8
+  },
+  {
+    "nome": "Cirurgião Geral",
+    "peso": 4.0
+  },
+  {
+    "nome": "Cirurgião Oncológico",
+    "peso": 5.0
+  },
+  {
+    "nome": "Cirurgião Pediatricista",
+    "peso": 4.5
+  },
+  {
+    "nome": "Cirurgião Plástico",
+    "peso": 5.5
+  },
+  {
+    "nome": "Cirurgião Vascular",
+    "peso": 4.7
+  },
+  {
+    "nome": "Citopatologista",
+    "peso": 2.5
+  },
+  {
+    "nome": "Clínico Geral",
+    "peso": 3.0
+  },
+  {
+    "nome": "Conselheiro de Dependência Química",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cuidador de Animais Silvestres",
+    "peso": 1.3
+  },
+  {
+    "nome": "Dermatologista Estético",
+    "peso": 4.0
+  },
+  {
+    "nome": "Diretor Médico",
+    "peso": 6.0
+  },
+  {
+    "nome": "Doula",
+    "peso": 1.2
+  },
+  {
+    "nome": "Ecocardiografista",
+    "peso": 3.4
+  },
+  {
+    "nome": "Eletroencefalografista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Embriologista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Enfermeiro Auditor",
+    "peso": 2.2
+  },
+  {
+    "nome": "Enfermeiro de Centro Cirúrgico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Enfermeiro de Estomaterapia",
+    "peso": 1.9
+  },
+  {
+    "nome": "Enfermeiro de UTI",
+    "peso": 2.0
+  },
+  {
+    "nome": "Enfermeiro do Trabalho",
+    "peso": 1.7
+  },
+  {
+    "nome": "Enfermeiro Neonatologista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Enfermeiro Obstetra",
+    "peso": 1.9
+  },
+  {
+    "nome": "Enfermeiro Psiquiátrico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Epidemiologista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Ergoterapeuta",
+    "peso": 1.7
+  },
+  {
+    "nome": "Escovador de Cavalos",
+    "peso": 0.9
+  },
+  {
+    "nome": "Especialista em Medicina do Sono",
+    "peso": 3.5
+  },
+  {
+    "nome": "Especialista em Reprodução Humana",
+    "peso": 4.5
+  },
+  {
+    "nome": "Esteticista Facial",
+    "peso": 1.2
+  },
+  {
+    "nome": "Farmacêutico Clínico",
+    "peso": 2.1
+  },
+  {
+    "nome": "Farmacêutico de Manipulação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Farmacêutico Homeopata",
+    "peso": 1.9
+  },
+  {
+    "nome": "Farmacologista",
+    "peso": 2.5
+  },
+  {
+    "nome": "Fisioterapeuta Desportivo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fisioterapeuta Neurofuncional",
+    "peso": 1.7
+  },
+  {
+    "nome": "Fisioterapeuta Osteopata",
+    "peso": 2.0
+  },
+  {
+    "nome": "Fisioterapeuta Pélvico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Fisioterapeuta Quiropraxista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Fisioterapeuta Respiratório",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fonoaudiólogo Educacional",
+    "peso": 1.5
+  },
+  {
+    "nome": "Fonoaudiólogo Neurofuncional",
+    "peso": 1.7
+  },
+  {
+    "nome": "Forense Digital",
+    "peso": 2.6
+  },
+  {
+    "nome": "Gerente de Enfermagem",
+    "peso": 2.8
+  },
+  {
+    "nome": "Gerente de Farmácia",
+    "peso": 2.4
+  },
+  {
+    "nome": "Gerontólogo",
+    "peso": 1.7
+  },
+  {
+    "nome": "Gestor Hospitalar",
+    "peso": 3.0
+  },
+  {
+    "nome": "Hanseniologista",
+    "peso": 3.2
+  },
+  {
+    "nome": "Hemoterapeuta",
+    "peso": 3.5
+  },
+  {
+    "nome": "Hepatologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Higienista Bucal",
+    "peso": 1.1
+  },
+  {
+    "nome": "Higienista Ocupacional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Hipnoterapeuta",
+    "peso": 1.6
+  },
+  {
+    "nome": "Histopatologista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Infectologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Instrumentador de Ortopedia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Intensivista",
+    "peso": 4.2
+  },
+  {
+    "nome": "Iridólogo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Ludoterapeuta",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mastologista",
+    "peso": 3.8
+  },
+  {
+    "nome": "Médico Aeroespacial",
+    "peso": 4.0
+  },
+  {
+    "nome": "Médico Antroposófico",
+    "peso": 2.8
+  },
+  {
+    "nome": "Médico de Família",
+    "peso": 2.8
+  },
+  {
+    "nome": "Médico do Esporte",
+    "peso": 3.5
+  },
+  {
+    "nome": "Médico do Trabalho",
+    "peso": 3.2
+  },
+  {
+    "nome": "Médico Hebiatra",
+    "peso": 3.0
+  },
+  {
+    "nome": "Médico Legista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Médico Nuclear",
+    "peso": 4.5
+  },
+  {
+    "nome": "Médico Paliativista",
+    "peso": 3.2
+  },
+  {
+    "nome": "Médico Perito Previdenciário",
+    "peso": 3.4
+  },
+  {
+    "nome": "Médico Sanitarista",
+    "peso": 3.0
+  },
+  {
+    "nome": "Médico Socorrista de Voo",
+    "peso": 3.8
+  },
+  {
+    "nome": "Médico Ultrassonografista",
+    "peso": 3.6
+  },
+  {
+    "nome": "Microbiologista",
+    "peso": 2.4
+  },
+  {
+    "nome": "Naturopata",
+    "peso": 1.5
+  },
+  {
+    "nome": "Neuroanatomista",
+    "peso": 3.0
+  },
+  {
+    "nome": "Neurofisiologista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Neuropsicólogo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Nutricionista Clínico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Nutricionista de Produção (UAN)",
+    "peso": 1.7
+  },
+  {
+    "nome": "Nutricionista Esportivo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Nutrólogo",
+    "peso": 3.8
+  },
+  {
+    "nome": "Oftalmologista Pediátrico",
+    "peso": 4.0
+  },
+  {
+    "nome": "Odontogeriatra",
+    "peso": 2.6
+  },
+  {
+    "nome": "Odontologista do Trabalho",
+    "peso": 2.4
+  },
+  {
+    "nome": "Odontologista Legal",
+    "peso": 2.8
+  },
+  {
+    "nome": "Ajudante de Caldeiraria",
+    "peso": 0.95
+  },
+  {
+    "nome": "Ajudante de Cozinha Industrial",
+    "peso": 0.8
+  },
+  {
+    "nome": "Ajudante de Funilaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Ajudante de Marcenaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Ajudante de Pintura",
+    "peso": 0.9
+  },
+  {
+    "nome": "Ajudante de Usinagem",
+    "peso": 1.0
+  },
+  {
+    "nome": "Alinhador de Chassi",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Manutenção Preventiva",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de PCP (Planejamento)",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Processos Industriais",
+    "peso": 2.2
+  },
+  {
+    "nome": "Aparelhador de Carga",
+    "peso": 1.2
+  },
+  {
+    "nome": "Apontador de Mão de Obra",
+    "peso": 1.1
+  },
+  {
+    "nome": "Armador de Ferragens Artísticas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Engenharia Civil",
+    "peso": 1.6
+  },
+  {
+    "nome": "Assistente de PCP",
+    "peso": 1.3
+  },
+  {
+    "nome": "Atendente de Manutenção",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Almoxarife Industrial",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Caldeireiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Carpintaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Elétrica",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Fundição",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Galvanoplastia",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Gesseiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Hidráulica",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Laboratório de Solos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Mecânico de Autos",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Mecânico de Máquinas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Metalurgia",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Montagem de Painéis",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Refrigeração",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Serralheria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Soldador",
+    "peso": 1.0
+  },
+  {
+    "nome": "Balanceador de Motores",
+    "peso": 1.3
+  },
+  {
+    "nome": "Banhista de Metais",
+    "peso": 1.1
+  },
+  {
+    "nome": "Blaster (Cabo de Fogo)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Bobinador Eletricista",
+    "peso": 1.3
+  },
+  {
+    "nome": "Brunidor de Cilindros",
+    "peso": 1.2
+  },
+  {
+    "nome": "Calceteiro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Caldeireiro de Manutenção",
+    "peso": 1.6
+  },
+  {
+    "nome": "Caldeireiro de Montagem",
+    "peso": 1.7
+  },
+  {
+    "nome": "Carpinteiro de Fôrmas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Carpinteiro de Telhados",
+    "peso": 1.4
+  },
+  {
+    "nome": "Chapeador de Veículos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Chefe de Manutenção Civil",
+    "peso": 2.2
+  },
+  {
+    "nome": "Chefe de Seção de Produção",
+    "peso": 2.0
+  },
+  {
+    "nome": "Cilindrista de Borracha",
+    "peso": 1.1
+  },
+  {
+    "nome": "Cilindrista de Papel",
+    "peso": 1.2
+  },
+  {
+    "nome": "Cobertor de Telhados",
+    "peso": 1.2
+  },
+  {
+    "nome": "Colocador de Vidros Automotivos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Colorista de Tintas Industriais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Comprador de Insumos Industriais",
+    "peso": 2.2
+  },
+  {
+    "nome": "Condutor de Maquinária Pesada",
+    "peso": 1.6
+  },
+  {
+    "nome": "Conferente de Carga e Descarga",
+    "peso": 1.1
+  },
+  {
+    "nome": "Conferente de Expedição",
+    "peso": 1.2
+  },
+  {
+    "nome": "Consultor de Manutenção Industrial",
+    "peso": 3.0
+  },
+  {
+    "nome": "Coordenador de Canteiro de Obras",
+    "peso": 2.5
+  },
+  {
+    "nome": "Coordenador de Manutenção Predial",
+    "peso": 2.2
+  },
+  {
+    "nome": "Coordenador de Produção Industrial",
+    "peso": 2.6
+  },
+  {
+    "nome": "Coordenador de Segurança do Trabalho",
+    "peso": 2.4
+  },
+  {
+    "nome": "Corte e Dobra de Aço Especialista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Cronometrista de Processos",
+    "peso": 1.7
+  },
+  {
+    "nome": "Desenhista de Tubulação",
+    "peso": 1.6
+  },
+  {
+    "nome": "Desenhista Mecânico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Diretor de Operações Industriais",
+    "peso": 5.5
+  },
+  {
+    "nome": "Eletricista de Bobinas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Eletricista de Guindaste",
+    "peso": 1.8
+  },
+  {
+    "nome": "Eletricista de Manutenção Industrial",
+    "peso": 1.9
+  },
+  {
+    "nome": "Eletricista de Navios",
+    "peso": 2.2
+  },
+  {
+    "nome": "Eletricista de Painéis",
+    "peso": 1.6
+  },
+  {
+    "nome": "Eletricista de Subestação",
+    "peso": 2.4
+  },
+  {
+    "nome": "Eletromecânico de Manutenção",
+    "peso": 1.9
+  },
+  {
+    "nome": "Encarregado de Carpintaria",
+    "peso": 1.8
+  },
+  {
+    "nome": "Encarregado de Elétrica",
+    "peso": 2.0
+  },
+  {
+    "nome": "Encarregado de Hidráulica",
+    "peso": 1.8
+  },
+  {
+    "nome": "Encarregado de Montagem Industrial",
+    "peso": 2.2
+  },
+  {
+    "nome": "Encarregado de Pintura Industrial",
+    "peso": 1.8
+  },
+  {
+    "nome": "Encarregado de Serralheria",
+    "peso": 1.8
+  },
+  {
+    "nome": "Encanador Industrial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Engenheiro de Corrosão",
+    "peso": 3.0
+  },
+  {
+    "nome": "Engenheiro de Planejamento",
+    "peso": 3.2
+  },
+  {
+    "nome": "Escavador de Túneis",
+    "peso": 1.8
+  },
+  {
+    "nome": "Estamparia Operador",
+    "peso": 1.1
+  },
+  {
+    "nome": "Estatístico de Qualidade",
+    "peso": 2.2
+  },
+  {
+    "nome": "Extrusor de Plásticos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Extrusor de Metais",
+    "peso": 1.3
+  },
+  {
+    "nome": "Ferramenteiro de Moldes",
+    "peso": 1.9
+  },
+  {
+    "nome": "Ferramenteiro de Repuxo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Forneiro de Fundição",
+    "peso": 1.3
+  },
+  {
+    "nome": "Forneiro de Tratamento Térmico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Fresador Universal",
+    "peso": 1.4
+  },
+  {
+    "nome": "Fundidor de Metais Não-Ferrosos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Funileiro de Brinquedos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Gerente de Planta Industrial",
+    "peso": 4.5
+  },
+  {
+    "nome": "Gerente de Projetos de Engenharia",
+    "peso": 4.0
+  },
+  {
+    "nome": "Gesseiro Acartonado",
+    "peso": 1.4
+  },
+  {
+    "nome": "Greidista",
+    "peso": 1.5
+  },
+  {
+    "nome": "Inspetor de Dutos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Inspetor de Ensaios Não-Destrutivos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Inspetor de Equipamentos",
+    "peso": 1.9
+  },
+  {
+    "nome": "Inspetor de Pintura",
+    "peso": 1.7
+  },
+  {
+    "nome": "Agile Coach",
+    "peso": 3.5
+  },
+  {
+    "nome": "Analista de Aplicativos",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Cloud Computing",
+    "peso": 3.0
+  },
+  {
+    "nome": "Analista de CRM",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Dados Mestre",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de E-mail Marketing",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Growth Hacking",
+    "peso": 2.6
+  },
+  {
+    "nome": "Analista de Help Desk Júnior",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Help Desk Sênior",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Midia Online",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Monitoramento de TI",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Negócios de TI",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de Performance Digital",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Redes Sociais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Segurança de Rede",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Sistemas ERP",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de SOC (Security Operations)",
+    "peso": 2.6
+  },
+  {
+    "nome": "Analista de Suporte de Vendas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Suporte em Nuvem",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Suporte Unix/Linux",
+    "peso": 2.3
+  },
+  {
+    "nome": "Analista de Testes de Software",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Tráfego Pago",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Vulnerabilidades",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Web Analytics",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista Desenvolvedor Delphi",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista Desenvolvedor Java",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista Desenvolvedor Mainframe",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista Desenvolvedor PHP",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista Desenvolvedor Python",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista Programador Android",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista Programador iOS",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista SAP",
+    "peso": 3.2
+  },
+  {
+    "nome": "Arquiteto de Dados",
+    "peso": 3.2
+  },
+  {
+    "nome": "Arquiteto de Redes",
+    "peso": 3.0
+  },
+  {
+    "nome": "Arquiteto de Segurança da Informação",
+    "peso": 3.5
+  },
+  {
+    "nome": "Arquiteto de Sistemas",
+    "peso": 3.4
+  },
+  {
+    "nome": "Arquiteto de TI",
+    "peso": 3.5
+  },
+  {
+    "nome": "Arquiteto de UX",
+    "peso": 2.8
+  },
+  {
+    "nome": "Arquiteto de Virtualização",
+    "peso": 3.0
+  },
+  {
+    "nome": "Assistente de Arte Digital",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Mídias Sociais",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Suporte de TI",
+    "peso": 1.1
+  },
+  {
+    "nome": "Audio Designer para Games",
+    "peso": 2.2
+  },
+  {
+    "nome": "BI Developer",
+    "peso": 2.6
+  },
+  {
+    "nome": "Blockchain Developer",
+    "peso": 3.8
+  },
+  {
+    "nome": "Business Relationship Manager",
+    "peso": 3.0
+  },
+  {
+    "nome": "Cientista de Machine Learning",
+    "peso": 3.5
+  },
+  {
+    "nome": "Cloud Architect",
+    "peso": 3.8
+  },
+  {
+    "nome": "Cloud Engineer",
+    "peso": 3.2
+  },
+  {
+    "nome": "Community Manager",
+    "peso": 1.8
+  },
+  {
+    "nome": "Consultor de BI",
+    "peso": 2.8
+  },
+  {
+    "nome": "Consultor de Segurança Digital",
+    "peso": 3.0
+  },
+  {
+    "nome": "Consultor de Tecnologia",
+    "peso": 2.8
+  },
+  {
+    "nome": "Consultor SAP Functional",
+    "peso": 3.5
+  },
+  {
+    "nome": "Copywriter de Performance",
+    "peso": 2.0
+  },
+  {
+    "nome": "Customer Success Manager",
+    "peso": 2.4
+  },
+  {
+    "nome": "Cyber Security Engineer",
+    "peso": 3.4
+  },
+  {
+    "nome": "Data Analyst",
+    "peso": 2.4
+  },
+  {
+    "nome": "Data Engineer",
+    "peso": 3.2
+  },
+  {
+    "nome": "Data Mining Specialist",
+    "peso": 3.0
+  },
+  {
+    "nome": "Database Administrator (DBA)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Desenvolvedor ABAP",
+    "peso": 2.6
+  },
+  {
+    "nome": "Desenvolvedor C# / .NET",
+    "peso": 2.4
+  },
+  {
+    "nome": "Desenvolvedor C/C++",
+    "peso": 2.5
+  },
+  {
+    "nome": "Desenvolvedor Flutter",
+    "peso": 2.4
+  },
+  {
+    "nome": "Desenvolvedor Front-end React",
+    "peso": 2.5
+  },
+  {
+    "nome": "Desenvolvedor Front-end Vue",
+    "peso": 2.3
+  },
+  {
+    "nome": "Desenvolvedor Golang",
+    "peso": 2.8
+  },
+  {
+    "nome": "Desenvolvedor Node.js",
+    "peso": 2.5
+  },
+  {
+    "nome": "Desenvolvedor React Native",
+    "peso": 2.6
+  },
+  {
+    "nome": "Desenvolvedor Ruby on Rails",
+    "peso": 2.5
+  },
+  {
+    "nome": "Desenvolvedor Salesforce",
+    "peso": 3.0
+  },
+  {
+    "nome": "DevOps Engineer",
+    "peso": 3.2
+  },
+  {
+    "nome": "Digital Strategist",
+    "peso": 2.5
+  },
+  {
+    "nome": "Diretor de Criação Digital",
+    "peso": 4.0
+  },
+  {
+    "nome": "Diretor de Tecnologia (CTO)",
+    "peso": 7.0
+  },
+  {
+    "nome": "E-commerce Manager",
+    "peso": 3.0
+  },
+  {
+    "nome": "Engenheiro de Inteligência Artificial",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Reliability (SRE)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Escritor Técnico (Technical Writer)",
+    "peso": 1.9
+  },
+  {
+    "nome": "Especialista em Cloud AWS",
+    "peso": 3.2
+  },
+  {
+    "nome": "Especialista em Cloud Azure",
+    "peso": 3.2
+  },
+  {
+    "nome": "Especialista em Cloud Google",
+    "peso": 3.2
+  },
+  {
+    "nome": "Especialista em Cyber Security",
+    "peso": 3.5
+  },
+  {
+    "nome": "Especialista em E-learning",
+    "peso": 2.0
+  },
+  {
+    "nome": "Especialista em Redes e Wi-fi",
+    "peso": 2.2
+  },
+  {
+    "nome": "Game Designer",
+    "peso": 2.4
+  },
+  {
+    "nome": "Game Developer C++",
+    "peso": 2.6
+  },
+  {
+    "nome": "Gerente de Projetos Agile",
+    "peso": 3.2
+  },
+  {
+    "nome": "Gerente de Projetos de TI",
+    "peso": 3.5
+  },
+  {
+    "nome": "Gerente de Segurança da Informação",
+    "peso": 4.0
+  },
+  {
+    "nome": "Gerente de Sistemas",
+    "peso": 3.8
+  },
+  {
+    "nome": "Gerente de Suporte Técnico",
+    "peso": 3.0
+  },
+  {
+    "nome": "Head de Digital",
+    "peso": 4.5
+  },
+  {
+    "nome": "Head de Inovação",
+    "peso": 4.8
+  },
+  {
+    "nome": "Head de Produto",
+    "peso": 4.5
+  },
+  {
+    "nome": "Information Architect",
+    "peso": 2.8
+  },
+  {
+    "nome": "Interaction Designer",
+    "peso": 2.4
+  },
+  {
+    "nome": "IT Auditor",
+    "peso": 3.0
+  },
+  {
+    "nome": "IT Business Partner",
+    "peso": 3.2
+  },
+  {
+    "nome": "Administrador de Condomínio",
+    "peso": 1.8
+  },
+  {
+    "nome": "Adestrador de Cães Guia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agenciador de Cargas",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agenciador de Propaganda",
+    "peso": 1.3
+  },
+  {
+    "nome": "Agente de Aeroporto Bilíngue",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agente de Câmbio",
+    "peso": 1.8
+  },
+  {
+    "nome": "Agente de Microcrédito",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente de Proteção de Aviação",
+    "peso": 1.3
+  },
+  {
+    "nome": "Agente de Reservas de Hotel",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Segurança de Shopping",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ajudante de Carga e Descarga de Navios",
+    "peso": 1.2
+  },
+  {
+    "nome": "Almoxarife de Hotel",
+    "peso": 1.1
+  },
+  {
+    "nome": "Amolador de Cutelaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Analista de Atendimento ao Cliente",
+    "peso": 1.3
+  },
+  {
+    "nome": "Analista de Cadastro",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Cobrança",
+    "peso": 1.4
+  },
+  {
+    "nome": "Analista de Contratos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Crédito",
+    "peso": 1.7
+  },
+  {
+    "nome": "Analista de Customer Experience",
+    "peso": 2.1
+  },
+  {
+    "nome": "Analista de Departamento Pessoal",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Faturamento",
+    "peso": 1.5
+  },
+  {
+    "nome": "Analista de Inteligência de Mercado",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de Licitação Sênior",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Logística Internacional",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Ouvidoria",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Planejamento Comercial",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Planejamento Financeiro",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Preços (Pricing)",
+    "peso": 2.1
+  },
+  {
+    "nome": "Analista de Relações com Investidores",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de RH de Recrutamento",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Trade Marketing",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Transportes",
+    "peso": 1.5
+  },
+  {
+    "nome": "Apanhador de Frutas",
+    "peso": 0.8
+  },
+  {
+    "nome": "Apicultor de Mel Orgânico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Apontador de Campo",
+    "peso": 1.0
+  },
+  {
+    "nome": "Armador de Feira",
+    "peso": 0.9
+  },
+  {
+    "nome": "Arrecadador de Pedágio",
+    "peso": 0.9
+  },
+  {
+    "nome": "Arrumador de Prateleiras",
+    "peso": 0.85
+  },
+  {
+    "nome": "Ascensorista de Elevador",
+    "peso": 0.8
+  },
+  {
+    "nome": "Assessor de Cerimonial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assessor de Comunicação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Assessor de Diretoria",
+    "peso": 2.2
+  },
+  {
+    "nome": "Assessor Jurídico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Assessor Parlamentar",
+    "peso": 2.5
+  },
+  {
+    "nome": "Assistente de Comércio Exterior Sênior",
+    "peso": 1.7
+  },
+  {
+    "nome": "Assistente de Contas a Pagar",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Contas a Receber",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Desembaraço Aduaneiro",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Departamento Jurídico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Documentação",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Escritório",
+    "peso": 1.0
+  },
+  {
+    "nome": "Assistente de Estúdio de Som",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Exportação",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Importação",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Inventário",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Marketing Promocional",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Merchandising",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Operações Logísticas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Assistente de Pesquisa de Mercado",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Tesouraria",
+    "peso": 1.3
+  },
+  {
+    "nome": "Assistente de Vendas Internas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Atendente de Agência de Correios",
+    "peso": 1.0
+  },
+  {
+    "nome": "Atendente de Balcão de Padaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Biblioteca",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Cafeteria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Cinema",
+    "peso": 0.85
+  },
+  {
+    "nome": "Atendente de Confeitaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Estacionamento",
+    "peso": 0.85
+  },
+  {
+    "nome": "Atendente de Hospedagem",
+    "peso": 1.0
+  },
+  {
+    "nome": "Atendente de Lavanderia",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Locadora de Carros",
+    "peso": 1.1
+  },
+  {
+    "nome": "Atendente de Loja de Shopping",
+    "peso": 1.0
+  },
+  {
+    "nome": "Atendente de Pet Shop",
+    "peso": 0.95
+  },
+  {
+    "nome": "Atendente de Pizzaria",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Posto de Combustíveis",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Restaurante",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atendente de Sacolão",
+    "peso": 0.85
+  },
+  {
+    "nome": "Atendente de Sorveteria",
+    "peso": 0.85
+  },
+  {
+    "nome": "Atendente de Turismo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Atendente de Vendas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Atendimento de E-commerce",
+    "peso": 1.2
+  },
+  {
+    "nome": "Atendimento em Praça de Alimentação",
+    "peso": 0.85
+  },
+  {
+    "nome": "Auditor Interno Júnior",
+    "peso": 1.8
+  },
+  {
+    "nome": "Auditor Interno Sênior",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auxiliar de Almoxarifado de Peças",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Arquivo de Escritório",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Atendimento Médico",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Auditoria",
+    "peso": 1.2
+  },
+  {
+    "nome": "Auxiliar de Barman",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Brinquedoteca",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Cabeleireiro",
+    "peso": 0.9
+  },
+  {
+    "nome": "Auxiliar de Cadastro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Cobrança",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Compras Comercial",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Concierge de Hotel",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Conferência de Notas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Cozinha de Restaurante",
+    "peso": 0.85
+  },
+  {
+    "nome": "Auxiliar de Crédito",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Departamento Pessoal",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Depósito",
+    "peso": 0.9
+  },
+  {
+    "nome": "Advogado Ambientalista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Advogado Civilista",
+    "peso": 2.0
+  },
+  {
+    "nome": "Advogado de Direito Digital",
+    "peso": 2.5
+  },
+  {
+    "nome": "Advogado de Família",
+    "peso": 2.0
+  },
+  {
+    "nome": "Advogado de Propriedade Intelectual",
+    "peso": 2.4
+  },
+  {
+    "nome": "Advogado Imobiliário",
+    "peso": 2.1
+  },
+  {
+    "nome": "Advogado Previdenciário",
+    "peso": 2.0
+  },
+  {
+    "nome": "Advogado Societário",
+    "peso": 2.6
+  },
+  {
+    "nome": "Agente Comunitário de Saúde de Campo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Combate a Endemias",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Fiscalização Ambiental",
+    "peso": 1.8
+  },
+  {
+    "nome": "Agente de Inspeção de Pesca",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agente de Polícia Federal",
+    "peso": 3.2
+  },
+  {
+    "nome": "Agente de Proteção à Criança",
+    "peso": 1.3
+  },
+  {
+    "nome": "Agente de Vigilância Sanitária",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agente de Viagens Executivas",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ajudante de Topógrafo",
+    "peso": 1.0
+  },
+  {
+    "nome": "Almoxarife de Peças Automotivas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Compliance Bancário",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Controladoria Júnior",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Controladoria Sênior",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Despacho Aduaneiro",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Estratégia Comercial",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de Fundos de Investimento",
+    "peso": 3.0
+  },
+  {
+    "nome": "Analista de Gestão de Riscos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Governança Corporativa",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Orçamento Público",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de Políticas Públicas",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Processos de Negócio",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Relações Institucionais",
+    "peso": 2.6
+  },
+  {
+    "nome": "Analista de Risco de Crédito",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista Judiciário do TRT",
+    "peso": 3.5
+  },
+  {
+    "nome": "Analista Judiciário do TRE",
+    "peso": 3.5
+  },
+  {
+    "nome": "Analista Judiciário Federal",
+    "peso": 3.8
+  },
+  {
+    "nome": "Antropólogo Social",
+    "peso": 1.8
+  },
+  {
+    "nome": "Arqueólogo de Campo",
+    "peso": 2.1
+  },
+  {
+    "nome": "Arqueólogo Subaquático",
+    "peso": 2.8
+  },
+  {
+    "nome": "Arquivista de Museu",
+    "peso": 1.5
+  },
+  {
+    "nome": "Assessor de Investimentos Financeiros",
+    "peso": 2.4
+  },
+  {
+    "nome": "Assistente de Auditoria Externa",
+    "peso": 1.5
+  },
+  {
+    "nome": "Assistente de Compliance",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Controladoria",
+    "peso": 1.5
+  },
+  {
+    "nome": "Assistente de Despachante",
+    "peso": 1.1
+  },
+  {
+    "nome": "Assistente de Pesquisa Científica",
+    "peso": 1.4
+  },
+  {
+    "nome": "Assistente de Procuradoria",
+    "peso": 1.8
+  },
+  {
+    "nome": "Assistente Social de CRAS",
+    "peso": 1.4
+  },
+  {
+    "nome": "Astrônomo Observador",
+    "peso": 2.8
+  },
+  {
+    "nome": "Atuário de Previdência",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auditor de Controle Interno Público",
+    "peso": 3.0
+  },
+  {
+    "nome": "Auditor de Sistemas de Gestão",
+    "peso": 2.6
+  },
+  {
+    "nome": "Auditor Externo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Auditor Independente",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auxiliar de Cartório",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Defensoria Pública",
+    "peso": 1.2
+  },
+  {
+    "nome": "Auxiliar de Escrita Judiciária",
+    "peso": 1.2
+  },
+  {
+    "nome": "Auxiliar de Investigador Particular",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Perícia",
+    "peso": 1.2
+  },
+  {
+    "nome": "Auxiliar de Procuradoria",
+    "peso": 1.2
+  },
+  {
+    "nome": "Auxiliar de Secretaria Escolar",
+    "peso": 1.0
+  },
+  {
+    "nome": "Avaliador de Bens e Direitos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Avaliador de Joias",
+    "peso": 1.6
+  },
+  {
+    "nome": "Bacteriologista Clínico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Bibliógrafo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Biólogo Marinho",
+    "peso": 1.9
+  },
+  {
+    "nome": "Biólogo Molecular",
+    "peso": 2.2
+  },
+  {
+    "nome": "Biomédico Citopatologista",
+    "peso": 1.9
+  },
+  {
+    "nome": "Bioquímico Industrial",
+    "peso": 2.4
+  },
+  {
+    "nome": "Botânico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Capitão da Polícia Militar",
+    "peso": 3.8
+  },
+  {
+    "nome": "Capitão de Mar e Guerra",
+    "peso": 4.5
+  },
+  {
+    "nome": "Cenógrafo de Cinema",
+    "peso": 2.2
+  },
+  {
+    "nome": "Cientista de Materiais",
+    "peso": 2.8
+  },
+  {
+    "nome": "Cientista de Pesquisa Farmacêutica",
+    "peso": 3.0
+  },
+  {
+    "nome": "Cineasta",
+    "peso": 2.5
+  },
+  {
+    "nome": "Colecionador de Obras de Arte",
+    "peso": 2.0
+  },
+  {
+    "nome": "Comandante de Aeronave",
+    "peso": 4.2
+  },
+  {
+    "nome": "Comandante de Navio",
+    "peso": 4.5
+  },
+  {
+    "nome": "Comissário de Polícia",
+    "peso": 2.8
+  },
+  {
+    "nome": "Comissário de Voo Internacional",
+    "peso": 2.2
+  },
+  {
+    "nome": "Conciliador Judicial",
+    "peso": 1.8
+  },
+  {
+    "nome": "Conservador de Documentos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Conselheiro de Reabilitação",
+    "peso": 1.4
+  },
+  {
+    "nome": "Conselheiro Diplomático",
+    "peso": 4.8
+  },
+  {
+    "nome": "Consultor de Gestão Pública",
+    "peso": 3.0
+  },
+  {
+    "nome": "Consultor de Relações Internacionais",
+    "peso": 2.8
+  },
+  {
+    "nome": "Consultor Político",
+    "peso": 3.5
+  },
+  {
+    "nome": "Controlador de Arrecadação",
+    "peso": 2.5
+  },
+  {
+    "nome": "Controlador Geral do Estado",
+    "peso": 6.0
+  },
+  {
+    "nome": "Coronel da PM",
+    "peso": 4.8
+  },
+  {
+    "nome": "Corretor de Ativos Digitais",
+    "peso": 2.0
+  },
+  {
+    "nome": "Corretor de Mercadorias",
+    "peso": 1.8
+  },
+  {
+    "nome": "Curador de Museu",
+    "peso": 2.0
+  },
+  {
+    "nome": "Delegado Federal",
+    "peso": 5.0
+  },
+  {
+    "nome": "Desembargador",
+    "peso": 8.5
+  },
+  {
+    "nome": "Diplomata",
+    "peso": 4.8
+  },
+  {
+    "nome": "Diretor de Escola Pública",
+    "peso": 2.5
+  },
+  {
+    "nome": "Diretor de Fotografia de Cinema",
+    "peso": 3.0
+  },
+  {
+    "nome": "Ecólogo Ambiental",
+    "peso": 1.8
+  },
+  {
+    "nome": "Editor de Manuscritos",
+    "peso": 1.6
+  },
+  {
+    "nome": "Embaixador de Carreira",
+    "peso": 6.5
+  },
+  {
+    "nome": "Engenheiro Aeronáutico",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro Agrimensor",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro Agrônomo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Engenheiro Ambiental",
+    "peso": 2.3
+  },
+  {
+    "nome": "Engenheiro Civil de Pontes",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro Civil de Portos",
+    "peso": 4.0
+  },
+  {
+    "nome": "Engenheiro Civil Hidráulico",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Alimentos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro de Aquicultura",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro de Automação Industrial",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Computação",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Custos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Energia",
+    "peso": 3.0
+  },
+  {
+    "nome": "Engenheiro de Estruturas Metálicas",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Fortificação e Construção",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Iluminação",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Manutenção Aeronáutica",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro de Minas",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Nanotecnologia",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Petróleo e Gás",
+    "peso": 5.0
+  },
+  {
+    "nome": "Engenheiro de Produção Mecânica",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Redes de Comunicação",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Segurança de Voo",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Telecomunicações",
+    "peso": 3.0
+  },
+  {
+    "nome": "Engenheiro de Tráfego",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro Eletrônico de Manutenção",
+    "peso": 2.9
+  },
+  {
+    "nome": "Engenheiro Ferroviário",
+    "peso": 3.4
+  },
+  {
+    "nome": "Engenheiro Florestal",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro Geólogo",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro Naval",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro Nuclear",
+    "peso": 6.0
+  },
+  {
+    "nome": "Engenheiro Químico de Processos",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Software Embarcado",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro Mecatrônico de Robótica",
+    "peso": 3.5
+  },
+  {
+    "nome": "Arquiteto de Interiores",
+    "peso": 2.4
+  },
+  {
+    "nome": "Arquiteto Urbanista Sênior",
+    "peso": 3.5
+  },
+  {
+    "nome": "Arquiteto de Patrimônio Histórico",
+    "peso": 2.6
+  },
+  {
+    "nome": "Urbanista Especialista em Mobilidade",
+    "peso": 3.0
+  },
+  {
+    "nome": "Cenógrafo de Eventos Corpotativos",
+    "peso": 2.5
+  },
+  {
+    "nome": "Projetista de Ar Condicionado Central",
+    "peso": 2.0
+  },
+  {
+    "nome": "Projetista de Cozinhas Industriais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Projetista de Iluminação Pública",
+    "peso": 2.1
+  },
+  {
+    "nome": "Calculista de Pontes",
+    "peso": 4.2
+  },
+  {
+    "nome": "Hidrólogo",
+    "peso": 2.6
+  },
+  {
+    "nome": "Meteorologista de Previsão de Tempo",
+    "peso": 2.4
+  },
+  {
+    "nome": "Oceanógrafo Químico",
+    "peso": 2.6
+  },
+  {
+    "nome": "Topógrafo Geodésico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Geógrafo Especialista em SIG",
+    "peso": 2.3
+  },
+  {
+    "nome": "Cartógrafo Digital",
+    "peso": 2.2
+  },
+  {
+    "nome": "Fotogrametrista",
+    "peso": 2.1
+  },
+  {
+    "nome": "Engenheiro de Som para Cinema",
+    "peso": 2.8
+  },
+  {
+    "nome": "Acústico Arquitetônico",
+    "peso": 3.0
+  },
+  {
+    "nome": "Especialista em Eficiência Energética",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auditor de Obras de Engenharia",
+    "peso": 3.5
+  },
+  {
+    "nome": "Inspetor de Soldagem Nivel 2",
+    "peso": 2.5
+  },
+  {
+    "nome": "Técnico em Edificações Pleno",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico em Agrimensura Sênior",
+    "peso": 2.0
+  },
+  {
+    "nome": "Técnico em Hidrologia",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Planejamento de Obras",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mestre de Obras de Arte Correntes",
+    "peso": 2.4
+  },
+  {
+    "nome": "Encarregado de Sondagem",
+    "peso": 1.6
+  },
+  {
+    "nome": "Perfurador de Poços Artesianos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Jatista de Concreto",
+    "peso": 1.3
+  },
+  {
+    "nome": "Operador de Bate-Estaca",
+    "peso": 1.5
+  },
+  {
+    "nome": "Operador de Bomba de Concreto",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Pavimentadora",
+    "peso": 1.5
+  },
+  {
+    "nome": "Operador de Rolo Compactador",
+    "peso": 1.3
+  },
+  {
+    "nome": "Sinaleiro de Grua",
+    "peso": 1.2
+  },
+  {
+    "nome": "Montador de Andaimes",
+    "peso": 1.1
+  },
+  {
+    "nome": "Pintor de Letreiros",
+    "peso": 1.1
+  },
+  {
+    "nome": "Restaurador de Fachadas Históricas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Telhadista de Grandes Estruturas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Impermeabilizador de Piscinas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Azulejista de Alto Padrão",
+    "peso": 1.5
+  },
+  {
+    "nome": "Carpinteiro Naval",
+    "peso": 1.8
+  },
+  {
+    "nome": "Calafatador de Navios",
+    "peso": 1.5
+  },
+  {
+    "nome": "Diver (Mergulhador Profissional)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Mergulhador de Inspeção",
+    "peso": 3.5
+  },
+  {
+    "nome": "Mergulhador de Solda Subaquática",
+    "peso": 4.5
+  },
+  {
+    "nome": "Eletricista de Manutenção Predial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Eletricista de Infraestrutura de Dados",
+    "peso": 1.6
+  },
+  {
+    "nome": "Encanador Predial de Luxo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Gesseiro Decorador",
+    "peso": 1.4
+  },
+  {
+    "nome": "Lustrador de Madeiras Finas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Pedreiro Especialista em Acabamento",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vidraceiro de Vidros Temperados",
+    "peso": 1.2
+  },
+  {
+    "nome": "Instalador de Papel de Parede",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Climatização",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mecânico de Ar Condicionado Automotivo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Mecânico de Empilhadeiras",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mecânico de Gruas e Guindastes",
+    "peso": 2.0
+  },
+  {
+    "nome": "Mecânico de Máquinas Gráficas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mecânico de Teares",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mecânico de Usina Hidrelétrica",
+    "peso": 2.4
+  },
+  {
+    "nome": "Lubrificador de Aeronaves",
+    "peso": 1.8
+  },
+  {
+    "nome": "Pintor de Aeronaves",
+    "peso": 1.9
+  },
+  {
+    "nome": "Pintor de Automóveis Personalizados",
+    "peso": 1.7
+  },
+  {
+    "nome": "Estofador Náutico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Velejador de Entrega",
+    "peso": 2.2
+  },
+  {
+    "nome": "Capitão de Iate",
+    "peso": 3.8
+  },
+  {
+    "nome": "Professor de Cálculo Diferencial",
+    "peso": 2.2
+  },
+  {
+    "nome": "Professor de Física Quântica",
+    "peso": 3.0
+  },
+  {
+    "nome": "Professor de Anatomia Humana",
+    "peso": 2.4
+  },
+  {
+    "nome": "Professor de Direito Constitucional",
+    "peso": 2.8
+  },
+  {
+    "nome": "Professor de Robótica Educacional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Professor de Libras",
+    "peso": 1.5
+  },
+  {
+    "nome": "Professor de Braille",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Educação Especial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Ensino à Distância",
+    "peso": 1.4
+  },
+  {
+    "nome": "Professor de Yoga para Crianças",
+    "peso": 1.3
+  },
+  {
+    "nome": "Professor de Xadrez",
+    "peso": 1.4
+  },
+  {
+    "nome": "Professor de Gastronomia",
+    "peso": 1.8
+  },
+  {
+    "nome": "Professor de Pilotagem de Aeronaves",
+    "peso": 3.0
+  },
+  {
+    "nome": "Instrutor de Voo em Simulador",
+    "peso": 2.2
+  },
+  {
+    "nome": "Instrutor de Mergulho Autônomo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Instrutor de Paraquedismo",
+    "peso": 2.0
+  },
+  {
+    "nome": "Instrutor de Artes Marciais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Treinador de Natação de Competição",
+    "peso": 1.7
+  },
+  {
+    "nome": "Psicopedagogo Clínico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Psicopedagogo Institucional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Orientador Educacional",
+    "peso": 1.6
+  },
+  {
+    "nome": "Coordenador Pedagógico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Diretor de Ensino",
+    "peso": 3.5
+  },
+  {
+    "nome": "Reitor de Universidade",
+    "peso": 6.5
+  },
+  {
+    "nome": "Pró-Reitor Acadêmico",
+    "peso": 5.0
+  },
+  {
+    "nome": "Bibliotecário de Obras Raras",
+    "peso": 2.2
+  },
+  {
+    "nome": "Bibliotecário Digital",
+    "peso": 2.0
+  },
+  {
+    "nome": "Documentalista Jurídico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Arquivista Industrial",
+    "peso": 1.7
+  },
+  {
+    "nome": "Museólogo Curador",
+    "peso": 2.4
+  },
+  {
+    "nome": "Restaurador de Livros Antigos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Paleógrafo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Epigrafista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Pesquisador de Opinião Pública",
+    "peso": 1.8
+  },
+  {
+    "nome": "Pesquisador de Mercado Sênior",
+    "peso": 2.6
+  },
+  {
+    "nome": "Pesquisador de História do Brasil",
+    "peso": 2.0
+  },
+  {
+    "nome": "Pesquisador de Biotecnologia",
+    "peso": 3.0
+  },
+  {
+    "nome": "Cientista de Alimentos Pesquisador",
+    "peso": 2.5
+  },
+  {
+    "nome": "Estatístico de Pesquisa Médica",
+    "peso": 3.0
+  },
+  {
+    "nome": "Bioestatístico de Campo",
+    "peso": 2.8
+  },
+  {
+    "nome": "Antropólogo de Pesquisa de Mercado",
+    "peso": 2.2
+  },
+  {
+    "nome": "Arqueólogo Consultor",
+    "peso": 2.5
+  },
+  {
+    "nome": "Tradutor de Intérprete Simultâneo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Tradutor de Braille Especializado",
+    "peso": 1.8
+  },
+  {
+    "nome": "Tradutor Juramentado de Alemão",
+    "peso": 2.8
+  },
+  {
+    "nome": "Tradutor Juramentado de Árabe",
+    "peso": 3.2
+  },
+  {
+    "nome": "Tradutor de Sinais (Libras)",
+    "peso": 1.7
+  },
+  {
+    "nome": "Especialista em Audiodescrição",
+    "peso": 1.9
+  },
+  {
+    "nome": "Redator de Livros Didáticos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Editor de Conteúdo E-learning",
+    "peso": 1.7
+  },
+  {
+    "nome": "Tutor de Educação Inclusiva",
+    "peso": 1.3
+  },
+  {
+    "nome": "Monitor de Alunos com Autismo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Auxiliar de Biblioteca Escolar",
+    "peso": 1.0
+  },
+  {
+    "nome": "Auxiliar de Laboratório de Ciências",
+    "peso": 1.1
+  },
+  {
+    "nome": "Preparador de Aulas Práticas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Secretário Escolar de Faculdade",
+    "peso": 1.5
+  },
+  {
+    "nome": "Inspetor de Disciplina",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente de Organização Escolar",
+    "peso": 1.2
+  },
+  {
+    "nome": "Contador de Histórias",
+    "peso": 1.2
+  },
+  {
+    "nome": "Brinquedista",
+    "peso": 1.2
+  },
+  {
+    "nome": "Monitor de Recreação de Colônia",
+    "peso": 1.1
+  },
+  {
+    "nome": "Treinador de E-sports",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Desempenho Esportivo",
+    "peso": 1.9
+  },
+  {
+    "nome": "Fisiologista do Exercício",
+    "peso": 2.2
+  },
+  {
+    "nome": "Nutricionista de Time de Futebol",
+    "peso": 2.5
+  },
+  {
+    "nome": "Psicólogo do Esporte",
+    "peso": 2.0
+  },
+  {
+    "nome": "Massagista de Atletas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Árbitro de Basquetebol",
+    "peso": 1.6
+  },
+  {
+    "nome": "Árbitro de Voleibol",
+    "peso": 1.6
+  },
+  {
+    "nome": "Bandeirinha de Futebol Profissional",
+    "peso": 1.5
+  },
+  {
+    "nome": "Cronometrista de Atletismo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Olheiro de Futebol",
+    "peso": 1.8
+  },
+  {
+    "nome": "Agente de Atletas Profissionais",
+    "peso": 3.0
+  },
+  {
+    "nome": "Diretor de Futebol",
+    "peso": 5.0
+  },
+  {
+    "nome": "Gerente de Clube Recreativo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Caddie de Golfe",
+    "peso": 1.2
+  },
+  {
+    "nome": "Instrutor de Pilatês",
+    "peso": 1.5
+  },
+  {
+    "nome": "Professor de Hidroginástica",
+    "peso": 1.3
+  },
+  {
+    "nome": "Professor de Musculação Sênior",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Beach Tennis",
+    "peso": 1.7
+  },
+  {
+    "nome": "Professor de Surf Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Treinador de Boxe Profissional",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico de Handebol",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Tênis de Mesa",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mestre de Capoeira",
+    "peso": 1.4
+  },
+  {
+    "nome": "Sensei de Judô",
+    "peso": 1.5
+  },
+  {
+    "nome": "Professor de Karatê",
+    "peso": 1.4
+  },
+  {
+    "nome": "Professor de Jiu-Jitsu",
+    "peso": 1.5
+  },
+  {
+    "nome": "Instrutor de Defesa Pessoal",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Ballet Clássico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Dança de Salão",
+    "peso": 1.4
+  },
+  {
+    "nome": "Coreógrafo de TV e Shows",
+    "peso": 2.5
+  },
+  {
+    "nome": "Dançarino de Sapateado",
+    "peso": 1.4
+  },
+  {
+    "nome": "Mestre de Cerimônias de Casamento",
+    "peso": 1.6
+  },
+  {
+    "nome": "Celebrante de Casamentos Sociais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Palestrante Motivacional",
+    "peso": 2.5
+  },
+  {
+    "nome": "Coach de Carreira",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mentor de Executivos",
+    "peso": 4.0
+  },
+  {
+    "nome": "Facilitador de Treinamentos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Consultor Acadêmico",
+    "peso": 1.9
+  },
+  {
+    "nome": "Engenheiro de Bioprocessos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Zootecnista de Aves",
+    "peso": 1.8
+  },
+  {
+    "nome": "Zootecnista de Bovinos",
+    "peso": 1.9
+  },
+  {
+    "nome": "Zootecnista de Suínos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Veterinário de Animais Exóticos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Veterinário de Animais Marinhos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Veterinário Patologista",
+    "peso": 2.6
+  },
+  {
+    "nome": "Veterinário Radiologista",
+    "peso": 2.5
+  },
+  {
+    "nome": "Anestesiologista Veterinário",
+    "peso": 2.8
+  },
+  {
+    "nome": "Cirurgião Veterinário",
+    "peso": 3.2
+  },
+  {
+    "nome": "Oftalmologista Veterinário",
+    "peso": 2.8
+  },
+  {
+    "nome": "Dermatologista Veterinário",
+    "peso": 2.6
+  },
+  {
+    "nome": "Odontologista Veterinário",
+    "peso": 2.5
+  },
+  {
+    "nome": "Inseminador de Gado de Elite",
+    "peso": 1.6
+  },
+  {
+    "nome": "Especialista em Transferência de Embrião",
+    "peso": 2.4
+  },
+  {
+    "nome": "Tratador de Zoológico",
+    "peso": 1.3
+  },
+  {
+    "nome": "Auxiliar de Veterinária",
+    "peso": 1.1
+  },
+  {
+    "nome": "Tosador de Exposição",
+    "peso": 1.4
+  },
+  {
+    "nome": "Adestrador de Cães de Polícia",
+    "peso": 1.8
+  },
+  {
+    "nome": "Adestrador de Cães de Busca e Resgate",
+    "peso": 2.0
+  },
+  {
+    "nome": "Passeador de Cães (Dog Walker)",
+    "peso": 1.0
+  },
+  {
+    "nome": "Cuidador de Gatos (Cat Sitter)",
+    "peso": 1.0
+  },
+  {
+    "nome": "Gestor de Fazenda",
+    "peso": 2.8
+  },
+  {
+    "nome": "Tratorista Agrícola Especializado",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Colheitadeira",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mecânico de Máquinas Agrícolas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico em Irrigação",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico em Piscicultura",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Apicultura",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Sericicultura",
+    "peso": 1.3
+  },
+  {
+    "nome": "Produtor de Cogumelos",
+    "peso": 1.5
+  },
+  {
+    "nome": "Floricultor de Orquídeas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Paisagista de Jardins Verticais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Jardineiro de Condomínio de Luxo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Poda de Árvores Urbanas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Viveirista de Mudas Nativas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Crédito Rural",
+    "peso": 1.9
+  },
+  {
+    "nome": "Classificador de Grãos (Soja/Milho)",
+    "peso": 1.5
+  },
+  {
+    "nome": "Avaliador de Carcaças Bovinas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Comprador de Gado",
+    "peso": 2.2
+  },
+  {
+    "nome": "Corretor de Café",
+    "peso": 2.5
+  },
+  {
+    "nome": "Sommelier de Café",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mestre Torrador de Café",
+    "peso": 1.7
+  },
+  {
+    "nome": "Engenheiro de Pesca de Água Doce",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro de Pesca Marítima",
+    "peso": 2.4
+  },
+  {
+    "nome": "Capitão de Pesqueiro",
+    "peso": 2.2
+  },
+  {
+    "nome": "Tratador de Peixes",
+    "peso": 1.1
+  },
+  {
+    "nome": "Engenheiro de Segurança do Trabalho Rural",
+    "peso": 2.2
+  },
+  {
+    "nome": "Consultor Ambiental de Desmatamento",
+    "peso": 2.5
+  },
+  {
+    "nome": "Geógrafo Analista de Sensoriamento Remoto",
+    "peso": 2.4
+  },
+  {
+    "nome": "Biólogo Especialista em Morcegos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Biólogo Especialista em Répteis",
+    "peso": 2.0
+  },
+  {
+    "nome": "Entomologista Agrícola",
+    "peso": 2.2
+  },
+  {
+    "nome": "Ornitólogo",
+    "peso": 2.1
+  },
+  {
+    "nome": "Primatólogo",
+    "peso": 2.4
+  },
+  {
+    "nome": "Especialista em Recuperação de Áreas Degradadas",
+    "peso": 2.8
+  },
+  {
+    "nome": "Auditor Ambiental",
+    "peso": 2.6
+  },
+  {
+    "nome": "Fiscal de Defesa Agropecuária",
+    "peso": 2.4
+  },
+  {
+    "nome": "Analista de Sustentabilidade Corporativa",
+    "peso": 2.2
+  },
+  {
+    "nome": "Gestor de Resíduos Industriais",
+    "peso": 2.0
+  },
+  {
+    "nome": "Operador de Estação de Tratamento de Efluentes",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Meteorologia",
+    "peso": 1.6
+  },
+  {
+    "nome": "Observador Meteorológico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Oceanógrafo Físico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Geólogo de Petróleo",
+    "peso": 4.5
+  },
+  {
+    "nome": "Geofísico de Exploração",
+    "peso": 4.2
+  },
+  {
+    "nome": "Palinologista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Mineralogista",
+    "peso": 2.6
+  },
+  {
+    "nome": "Petrógrafo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Vulcanólogo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Sismólogo",
+    "peso": 3.0
+  },
+  {
+    "nome": "Espeleólogo",
+    "peso": 2.4
+  },
+  {
+    "nome": "Arqueólogo Subaquático Consultor",
+    "peso": 3.0
+  },
+  {
+    "nome": "Guarda Florestal Especializado",
+    "peso": 1.6
+  },
+  {
+    "nome": "Brigadista de Incêndio Florestal",
+    "peso": 1.5
+  },
+  {
+    "nome": "Piloto Agrícola de Pulverização",
+    "peso": 3.5
+  },
+  {
+    "nome": "Mecânico de Aeronaves Agrícolas",
+    "peso": 2.4
+  },
+  {
+    "nome": "Insepctor de Qualidade de Frutas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico em Laticínios",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mestre Queijeiro",
+    "peso": 1.8
+  },
+  {
+    "nome": "Sommelier de Vinhos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Enólogo Consultor",
+    "peso": 2.8
+  },
+  {
+    "nome": "Sommelier de Cervejas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mestre Destilador",
+    "peso": 2.0
+  },
+  {
+    "nome": "Produtor de Cachaça Artesanal",
+    "peso": 1.6
+  },
+  {
+    "nome": "Analista de Logística de Grãos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Vendedor de Fertilizantes e Insumos",
+    "peso": 1.6
+  },
+  {
+    "nome": "Consultor de Agronegócio",
+    "peso": 3.0
+  },
+  {
+    "nome": "Perito de Seguro Rural",
+    "peso": 2.2
+  },
+  {
+    "nome": "Engenheiro de Biocombustíveis",
+    "peso": 2.8
+  },
+  {
+    "nome": "Especialista em Créditos de Carbono",
+    "peso": 3.2
+  },
+  {
+    "nome": "Auditor de ESG",
+    "peso": 3.0
+  },
+  {
+    "nome": "Analista de Mudanças Climáticas",
+    "peso": 2.8
+  },
+  {
+    "nome": "Cientista de Dados Agrícolas",
+    "peso": 3.0
+  },
+  {
+    "nome": "Operador de Drone de Mapeamento",
+    "peso": 1.8
+  },
+  {
+    "nome": "Agrônomo Especialista em Hidroponia",
+    "peso": 2.4
+  },
+  {
+    "nome": "Produtor de Plantas Medicinais",
+    "peso": 1.5
+  },
+  {
+    "nome": "Especialista em Permacultura",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Agroecologia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vaqueiro de Elite",
+    "peso": 1.3
+  },
+  {
+    "nome": "Relojoeiro de Alta Relojoaria",
+    "peso": 2.5
+  },
+  {
+    "nome": "Joalheiro Ourives Especialista",
+    "peso": 2.2
+  },
+  {
+    "nome": "Lapidador de Diamantes",
+    "peso": 2.8
+  },
+  {
+    "nome": "Gravador de Joias a Laser",
+    "peso": 1.6
+  },
+  {
+    "nome": "Restaurador de Relógios Antigos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Cutelaria Artesanal Especialista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Luthier de Violinos e Violoncelos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Afinador de Pianos",
+    "peso": 1.7
+  },
+  {
+    "nome": "Restaurador de Móveis de Época",
+    "peso": 1.8
+  },
+  {
+    "nome": "Entalhador de Esculturas em Madeira",
+    "peso": 1.6
+  },
+  {
+    "nome": "Marceneiro de Móveis Planejados",
+    "peso": 1.5
+  },
+  {
+    "nome": "Tapeceiro de Sofás de Luxo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vidraceiro de Vidro Soprado",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vitralista Artístico",
+    "peso": 1.8
+  },
+  {
+    "nome": "Artesão de Cerâmica",
+    "peso": 1.2
+  },
+  {
+    "nome": "Artesão de Renda de Bilros",
+    "peso": 1.1
+  },
+  {
+    "nome": "Artesão de Couro Nobre",
+    "peso": 1.3
+  },
+  {
+    "nome": "Sapataria de Calçados sob Medida",
+    "peso": 1.8
+  },
+  {
+    "nome": "Alfaiate de Ternos de Luxo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Modista de Alta Costura",
+    "peso": 2.2
+  },
+  {
+    "nome": "Bordadeira de Pedrarias",
+    "peso": 1.2
+  },
+  {
+    "nome": "Canteiro de Pedras Monumentais",
+    "peso": 1.5
+  },
+  {
+    "nome": "Moleiro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Mestre de Moinho",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mestre de Padaria Artesanal",
+    "peso": 1.5
+  },
+  {
+    "nome": "Confeiteiro de Bolos Artísticos",
+    "peso": 1.6
+  },
+  {
+    "nome": "Chocolatier Especialista",
+    "peso": 1.7
+  },
+  {
+    "nome": "Gelatier",
+    "peso": 1.5
+  },
+  {
+    "nome": "Degustador de Chás",
+    "peso": 1.8
+  },
+  {
+    "nome": "Sommelier de Águas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Degustador de Azeites",
+    "peso": 1.8
+  },
+  {
+    "nome": "Cozinheiro de Comida Molecular",
+    "peso": 2.2
+  },
+  {
+    "nome": "Sushiman de Omakase",
+    "peso": 2.5
+  },
+  {
+    "nome": "Churrasqueiro de Parrilla",
+    "peso": 1.6
+  },
+  {
+    "nome": "Pizzaiolo Napoletano",
+    "peso": 1.4
+  },
+  {
+    "nome": "Maître de Restaurante Michelin",
+    "peso": 2.5
+  },
+  {
+    "nome": "Sommelier de Charutos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Barista de Cafés Especiais",
+    "peso": 1.3
+  },
+  {
+    "nome": "Mixologista de Coquetelaria",
+    "peso": 1.8
+  },
+  {
+    "nome": "Atendente de Cave de Vinhos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Governanta Executiva de Hotelaria",
+    "peso": 2.0
+  },
+  {
+    "nome": "Mordomo de Residência Particular",
+    "peso": 2.5
+  },
+  {
+    "nome": "Concierge de Hotel de Luxo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Valet de Estacionamento de Eventos",
+    "peso": 1.0
+  },
+  {
+    "nome": "Manobrista de Carros de Luxo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Motorista de Limusine",
+    "peso": 1.3
+  },
+  {
+    "nome": "Motorista de Caminhão de Carga Perigosa",
+    "peso": 1.8
+  },
+  {
+    "nome": "Motorista de Cegonheira",
+    "peso": 1.6
+  },
+  {
+    "nome": "Motorista de Bitrem",
+    "peso": 1.7
+  },
+  {
+    "nome": "Motorista de Guindaste de Grande Porte",
+    "peso": 2.2
+  },
+  {
+    "nome": "Condutor de VLT",
+    "peso": 1.4
+  },
+  {
+    "nome": "Maquinista de Trem de Passageiros",
+    "peso": 1.8
+  },
+  {
+    "nome": "Maquinista de Trem de Carga Minério",
+    "peso": 2.0
+  },
+  {
+    "nome": "Operador de Ponte Rolante",
+    "peso": 1.3
+  },
+  {
+    "nome": "Operador de Empilhadeira Retrátil",
+    "peso": 1.2
+  },
+  {
+    "nome": "Conferente de Contêineres",
+    "peso": 1.4
+  },
+  {
+    "nome": "Despachante Marítimo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Vistoriador de Navios",
+    "peso": 2.2
+  },
+  {
+    "nome": "Guarda-Fios de Telecomunicações",
+    "peso": 1.3
+  },
+  {
+    "nome": "Instalador de Antenas Parabólicas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Técnico de Manutenção de Elevadores",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Manutenção de Escadas Rolantes",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Balanças Industriais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico de Bombas de Combustível",
+    "peso": 1.4
+  },
+  {
+    "nome": "Mecânico de Armas de Fogo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Ferreiro Artístico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Armeiro de Forças de Segurança",
+    "peso": 2.0
+  },
+  {
+    "nome": "Sapateiro Ortopédico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Lavador de Tapetes Persas",
+    "peso": 1.5
+  },
+  {
+    "nome": "Tingidor de Couro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Chaveiro de Cofres",
+    "peso": 1.6
+  },
+  {
+    "nome": "Instalador de Alarmes e Cerca Elétrica",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico de Monitoramento de CFTV",
+    "peso": 1.2
+  },
+  {
+    "nome": "Segurança Pessoal de Executivos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Escolta Armada de Carga de Alto Valor",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vigilante de Transporte de Valores",
+    "peso": 1.5
+  },
+  {
+    "nome": "Porteiro de Prédio Comercial",
+    "peso": 1.0
+  },
+  {
+    "nome": "Controlador de Estacionamento Público",
+    "peso": 0.9
+  },
+  {
+    "nome": "Gari de Varrição Mecanizada",
+    "peso": 1.0
+  },
+  {
+    "nome": "Operador de Caminhão de Lixo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Separador de Material Reciclável",
+    "peso": 0.9
+  },
+  {
+    "nome": "Coveiro de Cemitério Particular",
+    "peso": 1.1
+  },
+  {
+    "nome": "Agente Funerário Especialista",
+    "peso": 1.4
+  },
+  {
+    "nome": "Tanatopraxista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Maquiador Funerário",
+    "peso": 1.5
+  },
+  {
+    "nome": "Cremação Operador",
+    "peso": 1.3
+  },
+  {
+    "nome": "Florista de Arranjos Funerários",
+    "peso": 1.2
+  },
+  {
+    "nome": "Florista de Eventos de Luxo",
+    "peso": 1.5
+  },
+  {
+    "nome": "Arrumadeira de Cruzeiro Marítimo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Garçom Bilíngue de Navio",
+    "peso": 1.6
+  },
+  {
+    "nome": "Croupier de Cassino (Internacional)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Dealer de Poker Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Hostess de Restaurante de Alto Padrão",
+    "peso": 1.3
+  },
+  {
+    "nome": "Camareira de Hotel 5 Estrelas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Piscineiro de Clubes",
+    "peso": 1.1
+  },
+  {
+    "nome": "Limpador de Chaminés",
+    "peso": 1.2
+  },
+  {
+    "nome": "Desentupidor de Tubulações Pesadas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Dedetizador Especialista em Cupins",
+    "peso": 1.2
+  },
+  {
+    "nome": "Apanhador de Algodão Manual",
+    "peso": 0.8
+  },
+  {
+    "nome": "Costureira de Amostras",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Fusões e Aquisições (M&A)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Controller Financeiro Sênior",
+    "peso": 4.0
+  },
+  {
+    "nome": "Tesoureiro de Multinacional",
+    "peso": 3.8
+  },
+  {
+    "nome": "Analista de Relações com Órgãos Reguladores",
+    "peso": 3.2
+  },
+  {
+    "nome": "Especialista em Preços de Transferência",
+    "peso": 3.5
+  },
+  {
+    "nome": "Auditor Fiscal da Receita Federal",
+    "peso": 5.5
+  },
+  {
+    "nome": "Auditor Fiscal do Trabalho",
+    "peso": 5.0
+  },
+  {
+    "nome": "Secretário de Fazenda Municipal",
+    "peso": 4.5
+  },
+  {
+    "nome": "Gestor de Portfólio de Investimentos",
+    "peso": 4.2
+  },
+  {
+    "nome": "Analista de Risco de Mercado",
+    "peso": 3.2
+  },
+  {
+    "nome": "Consultor de Planejamento Sucessório",
+    "peso": 3.5
+  },
+  {
+    "nome": "Advogado Tributarista Sênior",
+    "peso": 3.8
+  },
+  {
+    "nome": "Advogado Criminalista de White-Collar",
+    "peso": 4.5
+  },
+  {
+    "nome": "Lobbyista Registrado",
+    "peso": 4.0
+  },
+  {
+    "nome": "Relações Governamentais Especialista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Diretor de RH (CHRO)",
+    "peso": 6.5
+  },
+  {
+    "nome": "Headhunter de C-Level",
+    "peso": 4.0
+  },
+  {
+    "nome": "Gerente de Remuneração e Benefícios",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de People Analytics",
+    "peso": 2.5
+  },
+  {
+    "nome": "Consultor de Diversidade e Inclusão",
+    "peso": 2.4
+  },
+  {
+    "nome": "Diretor de Marketing (CMO)",
+    "peso": 6.5
+  },
+  {
+    "nome": "Brand Manager Internacional",
+    "peso": 3.5
+  },
+  {
+    "nome": "Diretor de Arte Publicitário Sênior",
+    "peso": 3.0
+  },
+  {
+    "nome": "Copiwriter de Resposta Direta",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de Inteligência Competitiva",
+    "peso": 2.8
+  },
+  {
+    "nome": "Diretor de Vendas (VP of Sales)",
+    "peso": 6.0
+  },
+  {
+    "nome": "Key Account Manager (KAM) Global",
+    "peso": 3.5
+  },
+  {
+    "nome": "Gerente de Trade Marketing Regional",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Exportação Sênior",
+    "peso": 2.4
+  },
+  {
+    "nome": "Despachante Aduaneiro de Cargas Aéreas",
+    "peso": 2.0
+  },
+  {
+    "nome": "Diretor de Logística (Supply Chain)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Gerente de Compras Indiretas",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Planejamento de Demanda",
+    "peso": 2.2
+  },
+  {
+    "nome": "Especialista em Lean Manufacturing",
+    "peso": 3.0
+  },
+  {
+    "nome": "Six Sigma Black Belt Especialista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Diretor de Operações (COO)",
+    "peso": 7.5
+  },
+  {
+    "nome": "Gerente de Facilities Regional",
+    "peso": 2.6
+  },
+  {
+    "nome": "Analista de Gestão de Ativos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Corretor de Imóveis Corporativos",
+    "peso": 2.5
+  },
+  {
+    "nome": "Avaliador de Planta Industrial",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Avaliações",
+    "peso": 3.0
+  },
+  {
+    "nome": "Perito de Engenharia Legal",
+    "peso": 3.5
+  },
+  {
+    "nome": "Arquiteto de Soluções Cloud Sênior",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Machine Learning Sênior",
+    "peso": 4.8
+  },
+  {
+    "nome": "Cientista de Dados de Visão Computacional",
+    "peso": 4.2
+  },
+  {
+    "nome": "Analista de Processamento de Linguagem Natural",
+    "peso": 4.0
+  },
+  {
+    "nome": "Engenheiro de DevOps e Site Reliability",
+    "peso": 3.8
+  },
+  {
+    "nome": "Arquiteto de Microserviços",
+    "peso": 4.0
+  },
+  {
+    "nome": "Líder Técnico (Tech Lead)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Software Full Stack Sênior",
+    "peso": 3.5
+  },
+  {
+    "nome": "Desenvolvedor de Contratos Inteligentes (Solidity)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Especialista em Segurança de Criptoativos",
+    "peso": 4.0
+  },
+  {
+    "nome": "Analista de Forense em Blockchain",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Realidade Aumentada (AR)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Desenvolvedor de Engine de Games (C++)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Artista Técnico de Efeitos Visuais (VFX)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Modelador 3D de Personagens",
+    "peso": 2.4
+  },
+  {
+    "nome": "Rigger de Animação 3D",
+    "peso": 2.5
+  },
+  {
+    "nome": "Animador de Captura de Movimento",
+    "peso": 2.2
+  },
+  {
+    "nome": "Produtor Executivo de Games",
+    "peso": 3.5
+  },
+  {
+    "nome": "Gerente de Comunidade de Jogos",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Monetização de Apps",
+    "peso": 2.4
+  },
+  {
+    "nome": "Especialista em ASO (App Store Optimization)",
+    "peso": 2.0
+  },
+  {
+    "nome": "Head de Growth Digital",
+    "peso": 4.0
+  },
+  {
+    "nome": "Analista de CRM e Automação de Marketing",
+    "peso": 2.2
+  },
+  {
+    "nome": "Especialista em CRO (Conversion Rate)",
+    "peso": 2.5
+  },
+  {
+    "nome": "UI Designer Sênior",
+    "peso": 2.6
+  },
+  {
+    "nome": "UX Researcher Especialista",
+    "peso": 2.8
+  },
+  {
+    "nome": "Product Designer de SaaS",
+    "peso": 3.0
+  },
+  {
+    "nome": "Especialista em Acessibilidade Digital",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de QA de Automação de Testes",
+    "peso": 2.2
+  },
+  {
+    "nome": "Scrum Master de Escala (SAFe)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Agile Coach de Transformação Digital",
+    "peso": 4.0
+  },
+  {
+    "nome": "Gerente de Produto de IA",
+    "peso": 4.2
+  },
+  {
+    "nome": "Diretor de Produto (CPO)",
+    "peso": 6.8
+  },
+  {
+    "nome": "Analista de Mídia Programática",
+    "peso": 2.2
+  },
+  {
+    "nome": "Especialista em Google Ads e Facebook Ads",
+    "peso": 2.0
+  },
+  {
+    "nome": "Analista de Influencer Marketing",
+    "peso": 1.8
+  },
+  {
+    "nome": "Social Media Manager Bilíngue",
+    "peso": 1.9
+  },
+  {
+    "nome": "Editor de Vídeo para Redes Sociais",
+    "peso": 1.6
+  },
+  {
+    "nome": "Podcast Producer Especialista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Roteirista de Vídeos Institucionais",
+    "peso": 2.0
+  },
+  {
+    "nome": "Locutor Publicitário Sênior",
+    "peso": 2.2
+  },
+  {
+    "nome": "Dublador de Desenhos Animados",
+    "peso": 1.8
+  },
+  {
+    "nome": "Voz Original para Games",
+    "peso": 2.0
+  },
+  {
+    "nome": "Engenheiro de Som de Mixagem",
+    "peso": 2.4
+  },
+  {
+    "nome": "Mestre de Masterização de Áudio",
+    "peso": 2.6
+  },
+  {
+    "nome": "Designer de Fonte (Type Designer)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Ilustrador Médico e Científico",
+    "peso": 2.4
+  },
+  {
+    "nome": "Infografista Especialista",
+    "peso": 2.0
+  },
+  {
+    "nome": "Designer de Embalagens",
+    "peso": 2.1
+  },
+  {
+    "nome": "Visual Merchandiser de Varejo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fotógrafo de Gastronomia Profissional",
+    "peso": 1.9
+  },
+  {
+    "nome": "Fotógrafo de Arquitetura",
+    "peso": 2.0
+  },
+  {
+    "nome": "Retocador Digital de Fotos de Moda",
+    "peso": 1.7
+  },
+  {
+    "nome": "Curador de Conteúdo Digital",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista de Tendências (Cool Hunter)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de Ética em IA",
+    "peso": 3.2
+  },
+  {
+    "nome": "Especialista em Governança de Dados",
+    "peso": 3.5
+  },
+  {
+    "nome": "DPO (Data Protection Officer)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Piloto de Linha Aérea Internacional",
+    "peso": 6.5
+  },
+  {
+    "nome": "Piloto de Jato Executivo",
+    "peso": 5.0
+  },
+  {
+    "nome": "Piloto de Helicóptero (Offshore)",
+    "peso": 4.8
+  },
+  {
+    "nome": "Piloto de Caça (Militar)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Copiloto de Aeronave Comercial",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Voos de Teste",
+    "peso": 4.5
+  },
+  {
+    "nome": "Controlador de Tráfego Aéreo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Despachante Operacional de Voo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Agente de Carga Aérea Internacional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Inspetor de Aviação Civil",
+    "peso": 3.2
+  },
+  {
+    "nome": "Mecânico de Turbinas de Avião",
+    "peso": 2.8
+  },
+  {
+    "nome": "Mecânico de Aviônicos",
+    "peso": 2.6
+  },
+  {
+    "nome": "Prático de Navios (Portuário)",
+    "peso": 9.0
+  },
+  {
+    "nome": "Imediato de Navio Mercante",
+    "peso": 4.2
+  },
+  {
+    "nome": "Chefe de Máquinas Naval",
+    "peso": 4.5
+  },
+  {
+    "nome": "Oficial de Náutica",
+    "peso": 3.0
+  },
+  {
+    "nome": "Mestre de Cabotagem",
+    "peso": 2.4
+  },
+  {
+    "nome": "Marinheiro de Convés",
+    "peso": 1.6
+  },
+  {
+    "nome": "Moço de Máquinas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Terminal Portuário",
+    "peso": 1.8
+  },
+  {
+    "nome": "Estivador de Cargas Pesadas",
+    "peso": 1.5
+  },
+  {
+    "nome": "Vistoriador de Contêineres",
+    "peso": 1.6
+  },
+  {
+    "nome": "Operador de Ship-to-Shore (Guindaste)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Trabalhador Portuário Avulso",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agente de Navegação Marítima",
+    "peso": 2.0
+  },
+  {
+    "nome": "Conferente de Porto",
+    "peso": 1.6
+  },
+  {
+    "nome": "Amarrador de Navios",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Logística Portuária",
+    "peso": 1.8
+  },
+  {
+    "nome": "Motorista de Veículo de Emergência",
+    "peso": 1.6
+  },
+  {
+    "nome": "Motorista de Transporte Escolar",
+    "peso": 1.3
+  },
+  {
+    "nome": "Motorista de Carro Forte",
+    "peso": 1.8
+  },
+  {
+    "nome": "Instrutor de Autoescola",
+    "peso": 1.4
+  },
+  {
+    "nome": "Examinador de Trânsito (DETRAN)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Vigilante de Escolta Armada",
+    "peso": 1.7
+  },
+  {
+    "nome": "Agente de Segurança Ferroviária",
+    "peso": 1.6
+  },
+  {
+    "nome": "Maquinista de Metrô",
+    "peso": 1.8
+  },
+  {
+    "nome": "Condutor de Bonde Turístico",
+    "peso": 1.2
+  },
+  {
+    "nome": "Operador de Teleférico",
+    "peso": 1.1
+  },
+  {
+    "nome": "Inspetor de Tráfego Rodoviário",
+    "peso": 1.4
+  },
+  {
+    "nome": "Auxiliar de Operações de Carga",
+    "peso": 1.0
+  },
+  {
+    "nome": "Arrumador de Carga de Caminhão",
+    "peso": 1.1
+  },
+  {
+    "nome": "Encarregado de Expedição",
+    "peso": 1.6
+  },
+  {
+    "nome": "Gerente de Frota de Veículos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Roteirização",
+    "peso": 1.9
+  },
+  {
+    "nome": "Técnico em Manutenção de Semáforos",
+    "peso": 1.5
+  },
+  {
+    "nome": "Engenheiro de Logística de Transportes",
+    "peso": 3.2
+  },
+  {
+    "nome": "Coordenador de Supply Chain Júnior",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Comércio Exterior Pleno",
+    "peso": 2.5
+  },
+  {
+    "nome": "Trader de Commodities Agrícolas",
+    "peso": 4.0
+  },
+  {
+    "nome": "Broker de Fretes Marítimos",
+    "peso": 3.5
+  },
+  {
+    "nome": "Consultor de Logística Internacional",
+    "peso": 3.2
+  },
+  {
+    "nome": "Despachante de Trânsito",
+    "peso": 1.4
+  },
+  {
+    "nome": "Auxiliar de Despachante Aduaneiro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente de Aeroporto (Check-in)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Operador de Rampa de Aeroporto",
+    "peso": 1.1
+  },
+  {
+    "nome": "Abastecedor de Aeronaves",
+    "peso": 1.4
+  },
+  {
+    "nome": "Comissário de Voo (Nacional)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Chefe de Cabine de Avião",
+    "peso": 2.4
+  },
+  {
+    "nome": "Agente de Proteção (Segurança Aeroportuária)",
+    "peso": 1.3
+  },
+  {
+    "nome": "Limpador de Aeronaves",
+    "peso": 1.0
+  },
+  {
+    "nome": "Comissário de Despacho",
+    "peso": 1.6
+  },
+  {
+    "nome": "Supervisor de Carga Aérea",
+    "peso": 2.2
+  },
+  {
+    "nome": "Diretor de Logística Internacional",
+    "peso": 5.5
+  },
+  {
+    "nome": "Gerente de Centro de Distribuição",
+    "peso": 3.0
+  },
+  {
+    "nome": "Encarregado de Armazém",
+    "peso": 1.8
+  },
+  {
+    "nome": "Operador de Transpaleteira Elétrica",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Reach Stacker",
+    "peso": 2.0
+  },
+  {
+    "nome": "Guindasteiro de Offshore",
+    "peso": 3.2
+  },
+  {
+    "nome": "Operador de Draga Marítima",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mecânico de Motores Diesel Marítimos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Técnico em Eletroeletrônica Naval",
+    "peso": 2.2
+  },
+  {
+    "nome": "Carpinteiro de Estaleiro",
+    "peso": 1.6
+  },
+  {
+    "nome": "Soldador Naval Especializado",
+    "peso": 2.2
+  },
+  {
+    "nome": "Pintor Naval de Cascos",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mergulhador de Resgate",
+    "peso": 3.5
+  },
+  {
+    "nome": "Salva-Vidas de Mar Aberto",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agente de Defesa Civil",
+    "peso": 1.8
+  },
+  {
+    "nome": "Bombeiro de Aeródromo",
+    "peso": 2.0
+  },
+  {
+    "nome": "Bombeiro Civil de Shopping",
+    "peso": 1.3
+  },
+  {
+    "nome": "Socorrista do SAMU",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico em Radiocomunicação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Operador de Radar de Tráfego",
+    "peso": 1.5
+  },
+  {
+    "nome": "Engenheiro de Manutenção de Ferrovias",
+    "peso": 3.4
+  },
+  {
+    "nome": "Trabalhador de Via Permanente (Trilhos)",
+    "peso": 1.3
+  },
+  {
+    "nome": "Sinaleiro Ferroviário",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente de Estação de Metrô",
+    "peso": 1.3
+  },
+  {
+    "nome": "Operador de Sala de Controle",
+    "peso": 2.2
+  },
+  {
+    "nome": "Analista de Planejamento de Tráfego",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Segurança Viária",
+    "peso": 3.2
+  },
+  {
+    "nome": "Consultor de Mobilidade Urbana",
+    "peso": 3.0
+  },
+  {
+    "nome": "Arquiteto de Terminais de Carga",
+    "peso": 3.5
+  },
+  {
+    "nome": "Geógrafo de Transportes",
+    "peso": 2.4
+  },
+  {
+    "nome": "Fiscal de Linhas de Ônibus",
+    "peso": 1.2
+  },
+  {
+    "nome": "Despachante de Ônibus Urbano",
+    "peso": 1.2
+  },
+  {
+    "nome": "Cobrador de Ônibus",
+    "peso": 0.85
+  },
+  {
+    "nome": "Motorista de Ônibus Articulado",
+    "peso": 1.6
+  },
+  {
+    "nome": "Motorista de Caminhão Pipa",
+    "peso": 1.4
+  },
+  {
+    "nome": "Motorista de Munck",
+    "peso": 1.5
+  },
+  {
+    "nome": "Operador de Perfuratriz de Solo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mecânico de Máquinas Rodoviárias",
+    "peso": 1.9
+  },
+  {
+    "nome": "Ator de Teatro Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Ator de Dublagem",
+    "peso": 2.2
+  },
+  {
+    "nome": "Atriz de Cinema e TV",
+    "peso": 3.5
+  },
+  {
+    "nome": "Cinegrafista de Jornalismo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Diretor de Cinema Sênior",
+    "peso": 5.0
+  },
+  {
+    "nome": "Produtor de Elenco",
+    "peso": 2.2
+  },
+  {
+    "nome": "Roteirista de Séries",
+    "peso": 3.0
+  },
+  {
+    "nome": "Editor de Cinema e Documentários",
+    "peso": 2.8
+  },
+  {
+    "nome": "Colorista de Pós-produção",
+    "peso": 2.5
+  },
+  {
+    "nome": "Iluminador de Palco",
+    "peso": 1.6
+  },
+  {
+    "nome": "Sonoplasta de Rádio",
+    "peso": 1.4
+  },
+  {
+    "nome": "DJ de Eventos Corporativos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Músico de Orquestra Sinfônica",
+    "peso": 2.4
+  },
+  {
+    "nome": "Regente de Orquestra",
+    "peso": 5.5
+  },
+  {
+    "nome": "Compositor de Trilhas Sonoras",
+    "peso": 3.2
+  },
+  {
+    "nome": "Cantor Lírico de Ópera",
+    "peso": 3.0
+  },
+  {
+    "nome": "Pianista de Concertos",
+    "peso": 3.5
+  },
+  {
+    "nome": "Bailarino de Companhia Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Coreógrafo de Dança Moderna",
+    "peso": 2.4
+  },
+  {
+    "nome": "Artista de Circo (Acrobata)",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mágico e Ilusionista Profissional",
+    "peso": 2.0
+  },
+  {
+    "nome": "Palhaço de Hospital",
+    "peso": 1.2
+  },
+  {
+    "nome": "Pintor Artístico (Quadros)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Escultor de Monumentos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Gravador de Metal e Madeira",
+    "peso": 1.6
+  },
+  {
+    "nome": "Restaurador de Obras de Arte",
+    "peso": 2.5
+  },
+  {
+    "nome": "Curador de Exposições de Arte",
+    "peso": 2.8
+  },
+  {
+    "nome": "Crítico de Arte e Literatura",
+    "peso": 2.2
+  },
+  {
+    "nome": "Escritor de Ficção Literária",
+    "peso": 1.8
+  },
+  {
+    "nome": "Poeta e Ensaísta",
+    "peso": 1.6
+  },
+  {
+    "nome": "Ghostwriter de Biografias",
+    "peso": 2.5
+  },
+  {
+    "nome": "Agente Literário",
+    "peso": 2.2
+  },
+  {
+    "nome": "Editor de Livros de Ficção",
+    "peso": 2.0
+  },
+  {
+    "nome": "Revisor de Textos Literários",
+    "peso": 1.5
+  },
+  {
+    "nome": "Tradutor Literário",
+    "peso": 2.2
+  },
+  {
+    "nome": "Ilustrador de Quadrinhos (HQ)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Colorista de Histórias em Quadrinhos",
+    "peso": 1.6
+  },
+  {
+    "nome": "Cartunista de Jornal",
+    "peso": 1.8
+  },
+  {
+    "nome": "Caricaturista de Eventos",
+    "peso": 1.4
+  },
+  {
+    "nome": "Designer de Joias Autorais",
+    "peso": 2.2
+  },
+  {
+    "nome": "Estilista de Moda Conceptual",
+    "peso": 3.5
+  },
+  {
+    "nome": "Modelista de Roupas de Festa",
+    "peso": 1.9
+  },
+  {
+    "nome": "Figurinista de Teatro e TV",
+    "peso": 2.2
+  },
+  {
+    "nome": "Maquiador de Efeitos Especiais",
+    "peso": 2.5
+  },
+  {
+    "nome": "Cabeleireiro Visagista",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fotógrafo de Moda",
+    "peso": 2.8
+  },
+  {
+    "nome": "Fotógrafo Subaquático",
+    "peso": 3.2
+  },
+  {
+    "nome": "Fotojornalista de Guerra",
+    "peso": 4.5
+  },
+  {
+    "nome": "Curador de Fotografia",
+    "peso": 2.4
+  },
+  {
+    "nome": "Chef de Cozinha (Executive Chef)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Sous-Chef de Restaurante",
+    "peso": 2.8
+  },
+  {
+    "nome": "Chef Garde Manger",
+    "peso": 2.0
+  },
+  {
+    "nome": "Chef Pâtissier (Doces Finos)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Chef de Cozinha Japonesa",
+    "peso": 3.0
+  },
+  {
+    "nome": "Pizzaiolo de Forno a Lenha",
+    "peso": 1.3
+  },
+  {
+    "nome": "Cozinheiro de Navio de Luxo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Ecônomo de Hotelaria",
+    "peso": 2.4
+  },
+  {
+    "nome": "Sommelier de Chás e Infusões",
+    "peso": 1.6
+  },
+  {
+    "nome": "Barista Especialista em Latte Art",
+    "peso": 1.4
+  },
+  {
+    "nome": "Mixologista de Alta Coquetelaria",
+    "peso": 2.0
+  },
+  {
+    "nome": "Maître D'hôtel",
+    "peso": 2.2
+  },
+  {
+    "nome": "Garçom de Buffet de Luxo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Sommelier Sênior de Vinhos",
+    "peso": 3.0
+  },
+  {
+    "nome": "Churrasqueiro Profissional de Eventos",
+    "peso": 1.5
+  },
+  {
+    "nome": "Ajudante de Cozinha Pleno",
+    "peso": 1.1
+  },
+  {
+    "nome": "Padeiro de Fermentação Natural",
+    "peso": 1.6
+  },
+  {
+    "nome": "Confeiteiro Artístico de Casamentos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Chocolatier Gourmet",
+    "peso": 1.8
+  },
+  {
+    "nome": "Glaciê (Fabricante de Sorvetes)",
+    "peso": 1.5
+  },
+  {
+    "nome": "Degustador de Alimentos Profissional",
+    "peso": 2.2
+  },
+  {
+    "nome": "Consultor Gastronômico",
+    "peso": 3.2
+  },
+  {
+    "nome": "Food Stylist (Fotografia de Comida)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Crítico Gastronômico",
+    "peso": 2.8
+  },
+  {
+    "nome": "Personal Chef Particular",
+    "peso": 2.4
+  },
+  {
+    "nome": "Produtor de Eventos Enogastronômicos",
+    "peso": 2.5
+  },
+  {
+    "nome": "Gestor de Restaurante Corporativo",
+    "peso": 2.6
+  },
+  {
+    "nome": "Comprador de Insumos Gourmet",
+    "peso": 2.2
+  },
+  {
+    "nome": "Fiscal de Vigilância Sanitária de Alimentos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Alimentos de Fábrica",
+    "peso": 2.8
+  },
+  {
+    "nome": "Técnico em Nutrição Escolar",
+    "peso": 1.4
+  },
+  {
+    "nome": "Merendeira de Escola Pública",
+    "peso": 1.0
+  },
+  {
+    "nome": "Cozinheiro Industrial de Usina",
+    "peso": 1.5
+  },
+  {
+    "nome": "Auxiliar de Almoxarifado de Frios",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Máquinas de Embalagem",
+    "peso": 1.2
+  },
+  {
+    "nome": "Conferente de Carga Perecível",
+    "peso": 1.3
+  },
+  {
+    "nome": "Promotor de Vendas de Bebidas Finas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vendedor de Equipamentos Industriais Gastronômicos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Especialista em Cozinha de Vanguarda",
+    "peso": 3.5
+  },
+  {
+    "nome": "Mestre de Torra de Cafés Especiais",
+    "peso": 1.9
+  },
+  {
+    "nome": "Barman de Navio Cruzeiro",
+    "peso": 1.8
+  },
+  {
+    "nome": "Garçom de Sala VIP de Aeroporto",
+    "peso": 1.3
+  },
+  {
+    "nome": "Hostess de Eventos de Gala",
+    "peso": 1.4
+  },
+  {
+    "nome": "Atendente de Degustação em Supermercado",
+    "peso": 0.9
+  },
+  {
+    "nome": "Pizzaiolo Pizzaria Delivery",
+    "peso": 1.2
+  },
+  {
+    "nome": "Cozinheiro de Comida por Quilo",
+    "peso": 1.2
+  },
+  {
+    "nome": "Salgadeiro de Padaria",
+    "peso": 1.1
+  },
+  {
+    "nome": "Forneiro de Pizzaria",
+    "peso": 1.1
+  },
+  {
+    "nome": "Ajudante de Churrasqueiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Montador de Pratos (Plating)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Limpador de Cozinha Industrial",
+    "peso": 0.9
+  },
+  {
+    "nome": "Atleta de Futebol Profissional (Série A)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Atleta de Basquete Profissional",
+    "peso": 5.0
+  },
+  {
+    "nome": "Atleta Olímpico de Natação",
+    "peso": 3.0
+  },
+  {
+    "nome": "Jogador de Vôlei de Quadra",
+    "peso": 3.5
+  },
+  {
+    "nome": "Piloto de Stock Car",
+    "peso": 8.0
+  },
+  {
+    "nome": "Piloto de Kart Profissional",
+    "peso": 2.5
+  },
+  {
+    "nome": "Surfista da WSL (Circuito Mundial)",
+    "peso": 10.0
+  },
+  {
+    "nome": "Lutador de MMA Profissional (UFC)",
+    "peso": 12.0
+  },
+  {
+    "nome": "Tenista do Circuito ATP/WTA",
+    "peso": 8.0
+  },
+  {
+    "nome": "Ginete de Hipismo de Salto",
+    "peso": 4.0
+  },
+  {
+    "nome": "Treinador de Futebol (Série A)",
+    "peso": 20.0
+  },
+  {
+    "nome": "Preparador Físico de Alto Rendimento",
+    "peso": 3.5
+  },
+  {
+    "nome": "Fisioterapeuta de Clube Esportivo",
+    "peso": 2.8
+  },
+  {
+    "nome": "Médico Ortopedista de Seleção",
+    "peso": 6.0
+  },
+  {
+    "nome": "Psicólogo Esportivo de Elite",
+    "peso": 3.2
+  },
+  {
+    "nome": "Analista de Desempenho (Scout)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Diretor de Esportes de Clube",
+    "peso": 5.0
+  },
+  {
+    "nome": "Gerente de Marketing Esportivo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Agente de Carreira de Atletas",
+    "peso": 6.0
+  },
+  {
+    "nome": "Árbitro de Futebol (FIFA)",
+    "peso": 5.0
+  },
+  {
+    "nome": "Árbitro de Basquete NBB",
+    "peso": 2.2
+  },
+  {
+    "nome": "Juiz de Linha de Tênis",
+    "peso": 1.5
+  },
+  {
+    "nome": "Cronometrista de Corridas",
+    "peso": 1.3
+  },
+  {
+    "nome": "Instrutor de Yoga Avançado",
+    "peso": 1.8
+  },
+  {
+    "nome": "Instrutor de Pilates Clínico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Professor de Musculação Personal Trainer",
+    "peso": 1.8
+  },
+  {
+    "nome": "Professor de Crossfit (Level 3)",
+    "peso": 1.9
+  },
+  {
+    "nome": "Treinador de Triathlon",
+    "peso": 2.2
+  },
+  {
+    "nome": "Instrutor de Canoagem e Remo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Professor de Squash",
+    "peso": 1.5
+  },
+  {
+    "nome": "Monitor de Tênis de Campo",
+    "peso": 1.3
+  },
+  {
+    "nome": "Treinador de Ginástica Artística",
+    "peso": 1.8
+  },
+  {
+    "nome": "Professor de Judô Faixa Preta",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mestre de Kung Fu",
+    "peso": 1.6
+  },
+  {
+    "nome": "Professor de Muay Thai",
+    "peso": 1.5
+  },
+  {
+    "nome": "Instrutor de Krav Maga",
+    "peso": 1.8
+  },
+  {
+    "nome": "Treinador de Boxe de Academia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Professor de Dança Contemporânea",
+    "peso": 1.6
+  },
+  {
+    "nome": "Instrutor de Zumba e Ritmos",
+    "peso": 1.3
+  },
+  {
+    "nome": "Professor de Natação Infantil",
+    "peso": 1.4
+  },
+  {
+    "nome": "Salva-Vidas de Piscina de Clube",
+    "peso": 1.2
+  },
+  {
+    "nome": "Massoterapeuta Desportivo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Terapeuta Ocupacional de Reabilitação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Quiropraxista Especializado",
+    "peso": 2.5
+  },
+  {
+    "nome": "Osteopata Clínico",
+    "peso": 2.8
+  },
+  {
+    "nome": "Acupunturista com Formação em Medicina",
+    "peso": 2.6
+  },
+  {
+    "nome": "Homeopata de Clínica Particular",
+    "peso": 2.8
+  },
+  {
+    "nome": "Psicanalista Clínico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Psicólogo Cognitivo-Comportamental",
+    "peso": 2.2
+  },
+  {
+    "nome": "Terapeuta Holístico de Reiki",
+    "peso": 1.3
+  },
+  {
+    "nome": "Instrutor de Meditação Mindfulness",
+    "peso": 1.6
+  },
+  {
+    "nome": "Coach de Saúde e Bem-Estar",
+    "peso": 2.0
+  },
+  {
+    "nome": "Nutricionista Ortomolecular",
+    "peso": 2.2
+  },
+  {
+    "nome": "Dermatologista Estético com Laser",
+    "peso": 4.5
+  },
+  {
+    "nome": "Esteticista de Procedimentos Invasivos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Podólogo de Clínica Médica",
+    "peso": 1.5
+  },
+  {
+    "nome": "Manicure e Pedicure de Spa",
+    "peso": 1.1
+  },
+  {
+    "nome": "Maquiadora Profissional de Noivas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Designer de Sobrancelhas e Micro",
+    "peso": 1.5
+  },
+  {
+    "nome": "Tatuador Artista de Realismo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Body Piercer Profissional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Barbeiro de Barbearia Retrô",
+    "peso": 1.4
+  },
+  {
+    "nome": "Cabeleireiro Colorista Sênior",
+    "peso": 2.0
+  },
+  {
+    "nome": "Terapeuta Capilar (Tricologista)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Consultor de Imagem e Estilo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Personal Shopper de Luxo",
+    "peso": 2.8
+  },
+  {
+    "nome": "Organizador de Ambientes (Personal Organizer)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Cuidador de Idosos Particular",
+    "peso": 1.4
+  },
+  {
+    "nome": "Enfermeiro de Home Care",
+    "peso": 1.9
+  },
+  {
+    "nome": "Acompanhante Terapêutico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Terapeuta de ABA (Autismo)",
+    "peso": 2.0
+  },
+  {
+    "nome": "Fonoaudiólogo de Voz Cantada",
+    "peso": 2.2
+  },
+  {
+    "nome": "Musicoterapeuta de Reabilitação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Arteterapeuta de Clínicas",
+    "peso": 1.7
+  },
+  {
+    "nome": "Equoterapeuta (Terapia com Cavalos)",
+    "peso": 1.9
+  },
+  {
+    "nome": "Cinoterapeuta (Terapia com Cães)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Veterinário de Animais de Zoológico",
+    "peso": 2.8
+  },
+  {
+    "nome": "Tratador de Animais de Santuário",
+    "peso": 1.4
+  },
+  {
+    "nome": "Biólogo de Aquário Público",
+    "peso": 1.9
+  },
+  {
+    "nome": "Adestrador de Cães de Cinema",
+    "peso": 2.2
+  },
+  {
+    "nome": "Monitor de Ecobrinquedoteca",
+    "peso": 1.1
+  },
+  {
+    "nome": "Guia de Ecoturismo de Aventura",
+    "peso": 1.5
+  },
+  {
+    "nome": "Instrutor de Rapel e Escalada",
+    "peso": 1.6
+  },
+  {
+    "nome": "Condutor de Rafting Profissional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Guia de Pesca Esportiva Marítima",
+    "peso": 1.8
+  },
+  {
+    "nome": "Piloto de Balão Turístico",
+    "peso": 2.5
+  },
+  {
+    "nome": "Skydiver Profissional (Paraquedista)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Piloto de Drone de Eventos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fotógrafo de Natureza e Vida Selvagem",
+    "peso": 2.2
+  },
+  {
+    "nome": "Documentarista Ambiental",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de Sustentabilidade de ONG",
+    "peso": 2.4
+  },
+  {
+    "nome": "Captador de Recursos para Projetos Sociais",
+    "peso": 2.6
+  },
+  {
+    "nome": "Diretor de Fundação Filantrópica",
+    "peso": 4.5
+  },
+  {
+    "nome": "Gestor de Responsabilidade Social",
+    "peso": 3.0
+  },
+  {
+    "nome": "Assistente Social de Abrigo Infantil",
+    "peso": 1.4
+  },
+  {
+    "nome": "Educador Social de Rua",
+    "peso": 1.3
+  },
+  {
+    "nome": "Conselheiro Tutelar",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agente de Reintegração Social",
+    "peso": 1.6
+  },
+  {
+    "nome": "Psicólogo Jurídico de Varas de Família",
+    "peso": 2.4
+  },
+  {
+    "nome": "Mediador de Conflitos Comunitários",
+    "peso": 1.8
+  },
+  {
+    "nome": "Eletricista de Linha de Transmissão (Alta Tensão)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Eletricista de Redes de Distribuição",
+    "peso": 1.9
+  },
+  {
+    "nome": "Montador de Linhas de Transmissão",
+    "peso": 2.0
+  },
+  {
+    "nome": "Operador de Subestação Elétrica",
+    "peso": 2.2
+  },
+  {
+    "nome": "Operador de Usina Hidrelétrica",
+    "peso": 2.5
+  },
+  {
+    "nome": "Técnico em Manutenção de Turbinas Eólicas",
+    "peso": 3.2
+  },
+  {
+    "nome": "Instalador de Painéis Solares Fotovoltaicos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico em Sistemas Fototérmicos",
+    "peso": 1.7
+  },
+  {
+    "nome": "Operador de Usina Termelétrica",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro Nuclear de Reator",
+    "peso": 7.0
+  },
+  {
+    "nome": "Técnico em Radioproteção",
+    "peso": 2.5
+  },
+  {
+    "nome": "Inspetor de Qualidade de Energia",
+    "peso": 2.4
+  },
+  {
+    "nome": "Eletricista de Iluminação Pública",
+    "peso": 1.5
+  },
+  {
+    "nome": "Montador de Estruturas Metálicas de Grande Porte",
+    "peso": 1.9
+  },
+  {
+    "nome": "Serralheiro Industrial de Precisão",
+    "peso": 1.8
+  },
+  {
+    "nome": "Soldador de Tubulação de Gás (TIG/MIG)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Soldador de Alta Pressão",
+    "peso": 2.8
+  },
+  {
+    "nome": "Maçarico de Corte Industrial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Caldeireiro de Manutenção de Refinaria",
+    "peso": 2.2
+  },
+  {
+    "nome": "Isolador Térmico Industrial",
+    "peso": 1.5
+  },
+  {
+    "nome": "Pintor Industrial de Estruturas Offshore",
+    "peso": 2.0
+  },
+  {
+    "nome": "Jatista de Areia e Granalha",
+    "peso": 1.6
+  },
+  {
+    "nome": "Escalador Industrial (Acesso por Cordas)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Inspetor de END (Ensaios Não Destrutivos)",
+    "peso": 3.0
+  },
+  {
+    "nome": "Técnico de Manutenção de Oleodutos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Operador de Sonda de Perfuração de Petróleo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Torrista de Sonda Offshore",
+    "peso": 2.8
+  },
+  {
+    "nome": "Sondador de Petróleo e Gás",
+    "peso": 4.0
+  },
+  {
+    "nome": "Plataformista de Petróleo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mecânico de Sonda de Perfuração",
+    "peso": 2.6
+  },
+  {
+    "nome": "Eletricista de Sonda Offshore",
+    "peso": 2.8
+  },
+  {
+    "nome": "Radiooperador de Plataforma",
+    "peso": 2.0
+  },
+  {
+    "nome": "Geólogo de Campo de Mineração",
+    "peso": 3.5
+  },
+  {
+    "nome": "Técnico em Mineração de Subsolo",
+    "peso": 2.4
+  },
+  {
+    "nome": "Operador de Escavadeira Hidráulica (Mina)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Motorista de Caminhão Fora de Estrada",
+    "peso": 3.0
+  },
+  {
+    "nome": "Blaster de Rocha (Detonador Profissional)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Encarregado de Frente de Lavra",
+    "peso": 2.8
+  },
+  {
+    "nome": "Operador de Britador de Minério",
+    "peso": 1.6
+  },
+  {
+    "nome": "Amostrador de Minérios de Laboratório",
+    "peso": 1.4
+  },
+  {
+    "nome": "Químico de Processamento Mineral",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Barragens de Rejeito",
+    "peso": 4.5
+  },
+  {
+    "nome": "Fiscal de Segurança de Minas",
+    "peso": 2.4
+  },
+  {
+    "nome": "Topógrafo de Minas de Subsolo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Técnico de Manutenção de Correias Transportadoras",
+    "peso": 1.8
+  },
+  {
+    "nome": "Vulcanizador de Correias Industriais",
+    "peso": 1.6
+  },
+  {
+    "nome": "Prensista de Borracha Industrial",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Extrusora de Alumínio",
+    "peso": 1.5
+  },
+  {
+    "nome": "Fundidor de Metais de Grande Porte",
+    "peso": 1.8
+  },
+  {
+    "nome": "Forneiro de Aciaria",
+    "peso": 2.0
+  },
+  {
+    "nome": "Linguetador de Lingotes de Aço",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Ponte Rolante de Siderurgia",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico em Metalurgia de Precisão",
+    "peso": 1.9
+  },
+  {
+    "nome": "Analista de Laboratório Metalográfico",
+    "peso": 2.2
+  },
+  {
+    "nome": "Inspetor de Qualidade de Fundição",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mecânico de Manutenção de Empilhadeiras Pesadas",
+    "peso": 1.9
+  },
+  {
+    "nome": "Mecânico de Motores Estacionários",
+    "peso": 1.8
+  },
+  {
+    "nome": "Técnico de Refrigeração Industrial (Amônia)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Mecânico de Refrigeração de Containers (Reefer)",
+    "peso": 2.0
+  },
+  {
+    "nome": "Técnico de Manutenção de Máquinas Gráficas Off-set",
+    "peso": 2.2
+  },
+  {
+    "nome": "Operador de Impressora Rotativa Industrial",
+    "peso": 1.8
+  },
+  {
+    "nome": "Encarregado de Acabamento Gráfico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Colorista Gráfico de Precisão",
+    "peso": 1.7
+  },
+  {
+    "nome": "Técnico de Manutenção de Equipamentos Médicos (Eng. Clínica)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Instalador de Aparelhos de Raio-X e Tomografia",
+    "peso": 2.4
+  },
+  {
+    "nome": "Técnico de Calibração de Instrumentos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Metrologista Industrial Sênior",
+    "peso": 2.5
+  },
+  {
+    "nome": "Técnico em Óptica de Precisão",
+    "peso": 1.8
+  },
+  {
+    "nome": "Relojoeiro de Bancada de Assistência",
+    "peso": 1.6
+  },
+  {
+    "nome": "Lapidador de Lentes Oftálmicas",
+    "peso": 1.4
+  },
+  {
+    "nome": "Montador de Óculos de Ótica",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico em Prótese Dentária (Ceramista)",
+    "peso": 2.0
+  },
+  {
+    "nome": "Ourives de Alianças e Joias Finas",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fundidor de Ouro e Prata Artístico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Gravador de Placas e Troféus",
+    "peso": 1.3
+  },
+  {
+    "nome": "Letrista de Pintura Manual",
+    "peso": 1.2
+  },
+  {
+    "nome": "Restaurador de Automóveis Antigos",
+    "peso": 2.2
+  },
+  {
+    "nome": "Preparador de Motores de Competição",
+    "peso": 2.5
+  },
+  {
+    "nome": "Mecânico de Suspensão de Alto Desempenho",
+    "peso": 1.8
+  },
+  {
+    "nome": "Alinhador e Balanceador de Precisão",
+    "peso": 1.4
+  },
+  {
+    "nome": "Funileiro de Carros de Luxo",
+    "peso": 1.8
+  },
+  {
+    "nome": "Pintor Automotivo de Cabine",
+    "peso": 1.6
+  },
+  {
+    "nome": "Esteticista Automotivo (Detailer)",
+    "peso": 1.5
+  },
+  {
+    "nome": "Instalador de Película Solar (Insulfilm)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Capoteiro de Interiores de Carros",
+    "peso": 1.4
+  },
+  {
+    "nome": "Técnico de Injeção Eletrônica Automotiva",
+    "peso": 1.9
+  },
+  {
+    "nome": "Eletricista de Auto e Som Profissional",
+    "peso": 1.5
+  },
+  {
+    "nome": "Chaveiro Automotivo de Chaves Codificadas",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mecânico de Transmissão Automática",
+    "peso": 2.2
+  },
+  {
+    "nome": "Reparador de Módulos Eletrônicos (ECU)",
+    "peso": 2.4
+  },
+  {
+    "nome": "Consultor Técnico de Concessionária",
+    "peso": 1.8
+  },
+  {
+    "nome": "Avaliador de Veículos Usados",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vendedor de Peças de Reposição",
+    "peso": 1.4
+  },
+  {
+    "nome": "Estoquista de Autopeças",
+    "peso": 1.1
+  },
+  {
+    "nome": "Auxiliar de Mecânico de Linha Leve",
+    "peso": 1.0
+  },
+  {
+    "nome": "Lavador de Carros de Concessionária",
+    "peso": 0.95
+  },
+  {
+    "nome": "Manobrista de Pátio de Fábrica",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Guincho de Resgate Rodoviário",
+    "peso": 1.4
+  },
+  {
+    "nome": "Patrulheiro de Rodovia Privatizada",
+    "peso": 1.5
+  },
+  {
+    "nome": "Arrecadador de Pedágio de Rodovias",
+    "peso": 1.0
+  },
+  {
+    "nome": "Diretor Presidente (CEO)",
+    "peso": 25.0
+  },
+  {
+    "nome": "Diretor de Operações (COO)",
+    "peso": 18.0
+  },
+  {
+    "nome": "Diretor Financeiro (CFO)",
+    "peso": 20.0
+  },
+  {
+    "nome": "Diretor de Tecnologia (CTO)",
+    "peso": 18.0
+  },
+  {
+    "nome": "Diretor de Marketing (CMO)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Recursos Humanos (CHRO)",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor Jurídico (CLO)",
+    "peso": 16.0
+  },
+  {
+    "nome": "Diretor de Vendas (VP of Sales)",
+    "peso": 17.0
+  },
+  {
+    "nome": "Diretor de Estratégia (CSO)",
+    "peso": 18.0
+  },
+  {
+    "nome": "Diretor de Produto (CPO)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Inovação",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor de Sustentabilidade (CSO-ESG)",
+    "peso": 13.0
+  },
+  {
+    "nome": "Diretor de Segurança da Informação (CISO)",
+    "peso": 16.0
+  },
+  {
+    "nome": "Diretor de Dados (CDO)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Logística Global",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor de Compliance e Ética",
+    "peso": 13.5
+  },
+  {
+    "nome": "Diretor de Relações com Investidores",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Relações Governamentais",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor de Comunicação Corporativa",
+    "peso": 12.0
+  },
+  {
+    "nome": "Gerente Geral de Multinacional",
+    "peso": 12.0
+  },
+  {
+    "nome": "Sócio Diretor de Auditoria (Big Four)",
+    "peso": 18.0
+  },
+  {
+    "nome": "Sócio de Escritório de Advocacia Full-Service",
+    "peso": 20.0
+  },
+  {
+    "nome": "Diretor de Planta Industrial de Grande Porte",
+    "peso": 12.0
+  },
+  {
+    "nome": "Diretor de Unidade de Negócio",
+    "peso": 10.0
+  },
+  {
+    "nome": "General Manager de Hotel de Luxo",
+    "peso": 8.0
+  },
+  {
+    "nome": "Diretor de Hospital de Alta Complexidade",
+    "peso": 15.0
+  },
+  {
+    "nome": "Reitor de Grupo Educacional",
+    "peso": 12.0
+  },
+  {
+    "nome": "Diretor Criativo de Agência Global",
+    "peso": 10.0
+  },
+  {
+    "nome": "Diretor de Planejamento de Grande Varejista",
+    "peso": 9.0
+  },
+  {
+    "nome": "Superintendente Regional de Banco",
+    "peso": 11.0
+  },
+  {
+    "nome": "Secretário Executivo de Ministério",
+    "peso": 12.0
+  },
+  {
+    "nome": "Governador de Estado",
+    "peso": 14.0
+  },
+  {
+    "nome": "Senador da República",
+    "peso": 13.0
+  },
+  {
+    "nome": "Deputado Federal",
+    "peso": 12.5
+  },
+  {
+    "nome": "Ministro de Estado",
+    "peso": 14.0
+  },
+  {
+    "nome": "Juiz de Tribunal Superior (STJ/STF)",
+    "peso": 22.0
+  },
+  {
+    "nome": "Procurador-Geral da República",
+    "peso": 20.0
+  },
+  {
+    "nome": "Defensor Público Geral",
+    "peso": 18.0
+  },
+  {
+    "nome": "Comandante Geral das Forças Armadas",
+    "peso": 18.0
+  },
+  {
+    "nome": "Almirante de Esquadra",
+    "peso": 17.0
+  },
+  {
+    "nome": "General de Exército",
+    "peso": 17.0
+  },
+  {
+    "nome": "Tenente-Brigadeiro do Ar",
+    "peso": 17.0
+  },
+  {
+    "nome": "Diplomata de Primeira Classe (Embaixador)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Conselheiro de Tribunal de Contas",
+    "peso": 18.0
+  },
+  {
+    "nome": "Presidente de Autarquia Federal",
+    "peso": 13.0
+  },
+  {
+    "nome": "Diretor de Agência Reguladora (ANATEL/ANVISA)",
+    "peso": 14.0
+  },
+  {
+    "nome": "Presidente de Empresa Estatal",
+    "peso": 18.0
+  },
+  {
+    "nome": "Diretor de Fundação de Pesquisa",
+    "peso": 8.0
+  },
+  {
+    "nome": "Consultor Estratégico Sênior (MBB)",
+    "peso": 12.0
+  },
+  {
+    "nome": "Senior Partner de Private Equity",
+    "peso": 25.0
+  },
+  {
+    "nome": "Portfolio Manager de Hedge Fund",
+    "peso": 22.0
+  },
+  {
+    "nome": "Investment Banker Managing Director",
+    "peso": 25.0
+  },
+  {
+    "nome": "Head de M&A (Fusões e Aquisições)",
+    "peso": 18.0
+  },
+  {
+    "nome": "Chief Risk Officer (CRO)",
+    "peso": 16.0
+  },
+  {
+    "nome": "Chief Audit Executive (CAE)",
+    "peso": 14.0
+  },
+  {
+    "nome": "Chief Diversity Officer (CDO)",
+    "peso": 11.0
+  },
+  {
+    "nome": "Head de Transformação Digital",
+    "peso": 13.0
+  },
+  {
+    "nome": "Gerente de Projetos Estratégicos Sênior",
+    "peso": 8.0
+  },
+  {
+    "nome": "Especialista em Reestruturação de Empresas (Turnaround)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Conselheiro de Administração Independente",
+    "peso": 12.0
+  },
+  {
+    "nome": "Secretário de Governo Estadual",
+    "peso": 10.0
+  },
+  {
+    "nome": "Prefeito de Grande Metrópole",
+    "peso": 11.0
+  },
+  {
+    "nome": "Diretor de Organização Internacional (ONU/OIT)",
+    "peso": 16.0
+  },
+  {
+    "nome": "Presidente de Federação de Indústrias (FIESP/CNI)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Sindicato Patronal",
+    "peso": 9.0
+  },
+  {
+    "nome": "Presidente de Confederação Esportiva (CBF/COB)",
+    "peso": 14.0
+  },
+  {
+    "nome": "Bispo ou Autoridade Eclesiástica Senior",
+    "peso": 6.0
+  },
+  {
+    "nome": "Diretor Executivo de ONG Internacional",
+    "peso": 10.0
+  },
+  {
+    "nome": "Fundador de Startup (Unicórnio)",
+    "peso": 30.0
+  },
+  {
+    "nome": "Venture Capital Partner",
+    "peso": 20.0
+  },
+  {
+    "nome": "Angel Investor Profissional",
+    "peso": 15.0
+  },
+  {
+    "nome": "Estrategista Político de Campanhas Nacionais",
+    "peso": 18.0
+  },
+  {
+    "nome": "Neurocirurgião Chefe de Hospital",
+    "peso": 12.0
+  },
+  {
+    "nome": "Cientista Chefe de Laboratório Farmacêutico",
+    "peso": 14.0
+  },
+  {
+    "nome": "Arquiteto de Soluções Enterprise Sênior",
+    "peso": 9.0
+  },
+  {
+    "nome": "Engenheiro de Software Principal (Staff Engineer)",
+    "peso": 12.0
+  },
+  {
+    "nome": "Chief Scientist de IA Corporativa",
+    "peso": 15.0
+  },
+  {
+    "nome": "Diretor de Exploração de Petróleo",
+    "peso": 16.0
+  },
+  {
+    "nome": "Diretor de Operações de Mineração Global",
+    "peso": 18.0
+  },
+  {
+    "nome": "Chief Supply Chain Officer",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor de E-commerce de Varejo Global",
+    "peso": 13.0
+  },
+  {
+    "nome": "Head de Experiência do Cliente (CX)",
+    "peso": 10.0
+  },
+  {
+    "nome": "Chief Wellness Officer",
+    "peso": 9.0
+  },
+  {
+    "nome": "Diretor de Relações com a Imprensa Global",
+    "peso": 11.0
+  },
+  {
+    "nome": "Consultor Jurídico de Reorganização Societária",
+    "peso": 14.0
+  },
+  {
+    "nome": "Economista Chefe de Instituição Financeira",
+    "peso": 16.0
+  },
+  {
+    "nome": "Analista Político de Consultoria Internacional",
+    "peso": 10.0
+  },
+  {
+    "nome": "Diretor de Assuntos Médicos (Medical Affairs)",
+    "peso": 13.0
+  },
+  {
+    "nome": "Gerente de Assuntos Regulatórios Sênior",
+    "peso": 8.0
+  },
+  {
+    "nome": "Head de Segurança Patrimonial Global",
+    "peso": 9.0
+  },
+  {
+    "nome": "Diretor de Expansão de Franquias",
+    "peso": 10.0
+  },
+  {
+    "nome": "Diretor de Compras Globais (CPO-Procurement)",
+    "peso": 14.0
+  },
+  {
+    "nome": "Diretor de Serviços Compartilhados (SSC)",
+    "peso": 11.0
+  },
+  {
+    "nome": "Chief Information Officer (CIO)",
+    "peso": 17.0
+  },
+  {
+    "nome": "Diretor de Governança Corporativa",
+    "peso": 12.0
+  },
+  {
+    "nome": "Secretário Geral de Câmara de Comércio",
+    "peso": 9.0
+  },
+  {
+    "nome": "Diretor de Desenvolvimento Urbano Municipal",
+    "peso": 7.5
+  },
+  {
+    "nome": "Presidente de Ordem Profissional (OAB/CRM)",
+    "peso": 12.0
+  },
+  {
+    "nome": "Conselheiro Fiscal de Multinacional",
+    "peso": 10.0
+  },
+  {
+    "nome": "Diretor de Ética e Privacidade",
+    "peso": 11.0
+  },
+  {
+    "nome": "Tecelão de Jato de Ar",
+    "peso": 1.4
+  },
+  {
+    "nome": "Operador de Tear Circular",
+    "peso": 1.3
+  },
+  {
+    "nome": "Tintureiro de Fios Industriais",
+    "peso": 1.5
+  },
+  {
+    "nome": "Mecânico de Máquinas de Costura Industrial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Cortador de Tecidos a Laser",
+    "peso": 1.4
+  },
+  {
+    "nome": "Enfestador de Roupas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Costureira de Alfaiataria",
+    "peso": 1.5
+  },
+  {
+    "nome": "Acabador de Calçados",
+    "peso": 1.1
+  },
+  {
+    "nome": "Modelista de Calçados 3D",
+    "peso": 2.2
+  },
+  {
+    "nome": "Estilista de Acessórios",
+    "peso": 2.5
+  },
+  {
+    "nome": "Cronoanalista têxtil",
+    "peso": 1.8
+  },
+  {
+    "nome": "Revisor de Malhas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Cardas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Fiandeiro Industrial",
+    "peso": 1.2
+  },
+  {
+    "nome": "Bordador Computadorizado",
+    "peso": 1.3
+  },
+  {
+    "nome": "Designer de Estamparia Digital",
+    "peso": 2.0
+  },
+  {
+    "nome": "Técnico em Lavanderia Industrial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Santeiro (Escultor Sacro)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Artesão em Couro de Peixe",
+    "peso": 1.4
+  },
+  {
+    "nome": "Gerente de Produção de Confecção",
+    "peso": 3.0
+  },
+  {
+    "nome": "Controlador de Qualidade Têxtil",
+    "peso": 1.5
+  },
+  {
+    "nome": "Comprador de Tecidos e Aviamentos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Zelador de Fábrica Têxtil",
+    "peso": 1.0
+  },
+  {
+    "nome": "Passador de Roupas Industrial",
+    "peso": 1.1
+  },
+  {
+    "nome": "Montador de Bijuterias em Série",
+    "peso": 1.0
+  },
+  {
+    "nome": "Lapidador de Pedras Preciosas",
+    "peso": 2.5
+  },
+  {
+    "nome": "Classificador de Couros",
+    "peso": 1.4
+  },
+  {
+    "nome": "Chanfrador de Couro",
+    "peso": 1.2
+  },
+  {
+    "nome": "Vazador de Calçados",
+    "peso": 1.1
+  },
+  {
+    "nome": "Pespontador de Calçados",
+    "peso": 1.3
+  },
+  {
+    "nome": "Artesão de Cerâmica Figurativa",
+    "peso": 1.2
+  },
+  {
+    "nome": "Tecelão Manual de Tapeçaria",
+    "peso": 1.3
+  },
+  {
+    "nome": "Cesteiro",
+    "peso": 1.0
+  },
+  {
+    "nome": "Bonequeiro (Fabricante de Bonecas)",
+    "peso": 1.4
+  },
+  {
+    "nome": "Maquetista de Arquitetura",
+    "peso": 1.8
+  },
+  {
+    "nome": "Projetista de Móveis Sob Medida",
+    "peso": 1.9
+  },
+  {
+    "nome": "Marceneiro de Esquadrias",
+    "peso": 1.5
+  },
+  {
+    "nome": "Lixador de Móveis",
+    "peso": 1.1
+  },
+  {
+    "nome": "Lustrador de Instrumentos Musicais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mecânico de Manutenção de Teares",
+    "peso": 1.7
+  },
+  {
+    "nome": "Engenheiro Têxtil Sênior",
+    "peso": 3.5
+  },
+  {
+    "nome": "Químico Têxtil de Laboratório",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de PCD (Criação de Produto)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Promotor de Moda em Varejo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Vitrinista de Shopping",
+    "peso": 1.6
+  },
+  {
+    "nome": "Caixa de Loja de Grife",
+    "peso": 1.2
+  },
+  {
+    "nome": "Estoquista de Loja de Luxo",
+    "peso": 1.1
+  },
+  {
+    "nome": "Gerente de Franquia de Moda",
+    "peso": 2.8
+  },
+  {
+    "nome": "Vendedor de Tecidos no Atacado",
+    "peso": 1.5
+  },
+  {
+    "nome": "Representante Comercial de Calçados",
+    "peso": 2.2
+  },
+  {
+    "nome": "Auxiliar de Expedição Têxtil",
+    "peso": 1.1
+  },
+  {
+    "nome": "Embalador Manual",
+    "peso": 0.95
+  },
+  {
+    "nome": "Prensista de Botões",
+    "peso": 1.1
+  },
+  {
+    "nome": "Etiquetador de Roupas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Dobrador de Peças",
+    "peso": 0.95
+  },
+  {
+    "nome": "Caseador de Roupas",
+    "peso": 1.1
+  },
+  {
+    "nome": "Alfaiate Industrial",
+    "peso": 1.6
+  },
+  {
+    "nome": "Mecânico de Máquinas de Bordar",
+    "peso": 1.6
+  },
+  {
+    "nome": "Consultor de Estilo de Marca",
+    "peso": 2.8
+  },
+  {
+    "nome": "Coolhunter (Pesquisador de Tendências)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Personal Stylist",
+    "peso": 2.0
+  },
+  {
+    "nome": "Maquiador de Passarela",
+    "peso": 2.2
+  },
+  {
+    "nome": "Cabeleireiro de Editorial",
+    "peso": 2.0
+  },
+  {
+    "nome": "Produtor de Moda (Stylist)",
+    "peso": 2.4
+  },
+  {
+    "nome": "Casting Manager",
+    "peso": 2.2
+  },
+  {
+    "nome": "Diretor Criativo de Moda",
+    "peso": 4.5
+  },
+  {
+    "nome": "Gerente de E-commerce de Moda",
+    "peso": 3.2
+  },
+  {
+    "nome": "Fotógrafo de Lookbook",
+    "peso": 1.8
+  },
+  {
+    "nome": "Retocador de Imagem de Moda",
+    "peso": 1.7
+  },
+  {
+    "nome": "Ilustrador de Moda",
+    "peso": 1.8
+  },
+  {
+    "nome": "Relações Públicas de Moda",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de Importação Têxtil",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Processos de Confecção",
+    "peso": 2.8
+  },
+  {
+    "nome": "Técnico em Segurança do Trabalho Têxtil",
+    "peso": 1.8
+  },
+  {
+    "nome": "Gerente de Loja de Departamentos",
+    "peso": 2.6
+  },
+  {
+    "nome": "Operador de Máquina de Dublagem de Tecido",
+    "peso": 1.2
+  },
+  {
+    "nome": "Mestre de Tecelagem",
+    "peso": 2.0
+  },
+  {
+    "nome": "Contra-mestre de Produção",
+    "peso": 1.8
+  },
+  {
+    "nome": "Operador de Calandra",
+    "peso": 1.3
+  },
+  {
+    "nome": "Engomador de Fios",
+    "peso": 1.2
+  },
+  {
+    "nome": "Urdidor",
+    "peso": 1.2
+  },
+  {
+    "nome": "Passador de Fios",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Rama",
+    "peso": 1.3
+  },
+  {
+    "nome": "Técnico de Estamparia Rotativa",
+    "peso": 1.7
+  },
+  {
+    "nome": "Gravador de Cilindros Têxteis",
+    "peso": 1.8
+  },
+  {
+    "nome": "Designer de Padronagem",
+    "peso": 2.0
+  },
+  {
+    "nome": "Auxiliar de Modelagem",
+    "peso": 1.2
+  },
+  {
+    "nome": "Pilotista de Costura",
+    "peso": 1.5
+  },
+  {
+    "nome": "Técnico de Desenvolvimento de Produto",
+    "peso": 2.2
+  },
+  {
+    "nome": "Gerente de Planejamento de Coleção",
+    "peso": 3.5
+  },
+  {
+    "nome": "Auditor de Qualidade de Fábrica",
+    "peso": 2.4
+  },
+  {
+    "nome": "Classificador de Algodão",
+    "peso": 1.6
+  },
+  {
+    "nome": "Comprador de Lã e Fibras",
+    "peso": 2.0
+  },
+  {
+    "nome": "Operador de Máquina de Fraldas",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico de Celulose e Papel",
+    "peso": 1.8
+  },
+  {
+    "nome": "Operador de Máquina de Papel",
+    "peso": 1.4
+  },
+  {
+    "nome": "Impressor Flexográfico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Operador de Extrusora de Plástico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Soprador de Plástico Industrial",
+    "peso": 1.3
+  },
+  {
+    "nome": "Mecânico de Injetoras de Plástico",
+    "peso": 1.7
+  },
+  {
+    "nome": "Delegado de Polícia Federal",
+    "peso": 6.5
+  },
+  {
+    "nome": "Delegado de Polícia Civil",
+    "peso": 5.5
+  },
+  {
+    "nome": "Agente de Polícia Federal",
+    "peso": 3.5
+  },
+  {
+    "nome": "Escrivão de Polícia Federal",
+    "peso": 3.5
+  },
+  {
+    "nome": "Perito Criminal Federal",
+    "peso": 6.0
+  },
+  {
+    "nome": "Agente de Inteligência (ABIN)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Papiloscopista Policial",
+    "peso": 3.0
+  },
+  {
+    "nome": "Investigador de Polícia Civil",
+    "peso": 2.8
+  },
+  {
+    "nome": "Policial Militar (Soldado)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Policial Militar (Cabo)",
+    "peso": 2.0
+  },
+  {
+    "nome": "Policial Militar (Sargento)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Tenente da Polícia Militar",
+    "peso": 3.5
+  },
+  {
+    "nome": "Capitão da Polícia Militar",
+    "peso": 4.5
+  },
+  {
+    "nome": "Coronel da Polícia Militar",
+    "peso": 7.0
+  },
+  {
+    "nome": "Guarda Municipal",
+    "peso": 1.5
+  },
+  {
+    "nome": "Agente Penitenciário / Policial Penal",
+    "peso": 2.2
+  },
+  {
+    "nome": "Bombeiro Militar (Soldado)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Oficial do Exército (Tenente)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Sargento do Exército",
+    "peso": 2.2
+  },
+  {
+    "nome": "Oficial da Marinha (Capitão de Corveta)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Oficial da Aeronáutica (Major)",
+    "peso": 4.8
+  },
+  {
+    "nome": "Juiz de Direito Estadual",
+    "peso": 9.0
+  },
+  {
+    "nome": "Juiz Federal",
+    "peso": 9.5
+  },
+  {
+    "nome": "Promotor de Justiça (Ministério Público)",
+    "peso": 9.0
+  },
+  {
+    "nome": "Procurador da República",
+    "peso": 9.5
+  },
+  {
+    "nome": "Procurador do Estado",
+    "peso": 7.5
+  },
+  {
+    "nome": "Defensor Público Estadual",
+    "peso": 7.0
+  },
+  {
+    "nome": "Auditor Fiscal da Receita Estadual",
+    "peso": 5.5
+  },
+  {
+    "nome": "Auditor do Tribunal de Contas (TCU)",
+    "peso": 6.5
+  },
+  {
+    "nome": "Analista Judiciário (Tribunais)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Técnico Judiciário (Tribunais)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Oficial de Justiça",
+    "peso": 3.5
+  },
+  {
+    "nome": "Diplomata (Terceiro-Secretário)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Consultor Legislativo (Senado/Câmara)",
+    "peso": 8.0
+  },
+  {
+    "nome": "Procurador Legislativo",
+    "peso": 7.5
+  },
+  {
+    "nome": "Agente de Trânsito Municipal",
+    "peso": 1.6
+  },
+  {
+    "nome": "Fiscal de Posturas Municipais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fiscal de Rendas Municipal",
+    "peso": 4.5
+  },
+  {
+    "nome": "Analista de Políticas Públicas",
+    "peso": 3.2
+  },
+  {
+    "nome": "Gestor Público Estadual",
+    "peso": 3.5
+  },
+  {
+    "nome": "Analista de Finanças e Controle",
+    "peso": 4.8
+  },
+  {
+    "nome": "Agente de Vigilância Sanitária",
+    "peso": 1.8
+  },
+  {
+    "nome": "Agente de Combate a Endemias",
+    "peso": 1.2
+  },
+  {
+    "nome": "Agente Comunitário de Saúde",
+    "peso": 1.1
+  },
+  {
+    "nome": "Professor de Rede Estadual (Educação Básica)",
+    "peso": 1.5
+  },
+  {
+    "nome": "Professor de Universidade Federal (Doutor)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Pesquisador da EMBRAPA",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro da PETROBRAS",
+    "peso": 5.5
+  },
+  {
+    "nome": "Técnico de Operação da PETROBRAS",
+    "peso": 2.8
+  },
+  {
+    "nome": "Carteiro (Correios)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Atendente Comercial (Correios)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Bancário (Banco do Brasil/Caixa)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Gerente de Agência (Banco do Brasil/Caixa)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro da Eletrobras",
+    "peso": 4.5
+  },
+  {
+    "nome": "Piloto da Força Aérea",
+    "peso": 5.0
+  },
+  {
+    "nome": "Astronauta (Agência Espacial)",
+    "peso": 12.0
+  },
+  {
+    "nome": "Guarda-Vidas de Corpo de Bombeiros",
+    "peso": 1.6
+  },
+  {
+    "nome": "Agente de Proteção da Aviação Civil",
+    "peso": 1.4
+  },
+  {
+    "nome": "Controlador de Voo Militar",
+    "peso": 2.8
+  },
+  {
+    "nome": "Técnico em Meteorologia do INMET",
+    "peso": 1.9
+  },
+  {
+    "nome": "Engenheiro Florestal do IBAMA",
+    "peso": 3.5
+  },
+  {
+    "nome": "Fiscal do Trabalho (MTE)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Advogado da União (AGU)",
+    "peso": 7.5
+  },
+  {
+    "nome": "Procurador do Banco Central",
+    "peso": 8.0
+  },
+  {
+    "nome": "Analista do Banco Central",
+    "peso": 5.5
+  },
+  {
+    "nome": "Técnico do Seguro Social (INSS)",
+    "peso": 1.9
+  },
+  {
+    "nome": "Perito Médico Previdenciário",
+    "peso": 4.8
+  },
+  {
+    "nome": "Censor Federal",
+    "peso": 3.2
+  },
+  {
+    "nome": "Agente da Defesa Civil Estadual",
+    "peso": 1.8
+  },
+  {
+    "nome": "Capitão de Longo Curso (Marinha Mercante)",
+    "peso": 8.0
+  },
+  {
+    "nome": "Prático de Rio",
+    "peso": 7.0
+  },
+  {
+    "nome": "Engenheiro de Saneamento da SABESP/CASAN",
+    "peso": 3.8
+  },
+  {
+    "nome": "Leiturista de Hidrômetro",
+    "peso": 1.1
+  },
+  {
+    "nome": "Operador de Estação de Tratamento de Água",
+    "peso": 1.4
+  },
+  {
+    "nome": "Coveiro Municipal",
+    "peso": 1.1
+  },
+  {
+    "nome": "Gari de Varrição Pública",
+    "peso": 1.0
+  },
+  {
+    "nome": "Coletor de Lixo Domiciliar",
+    "peso": 1.1
+  },
+  {
+    "nome": "Motorista de Caminhão de Lixo",
+    "peso": 1.4
+  },
+  {
+    "nome": "Jardineiro de Praças Públicas",
+    "peso": 1.0
+  },
+  {
+    "nome": "Fiscal de Meio Ambiente Municipal",
+    "peso": 1.8
+  },
+  {
+    "nome": "Guarda Florestal (Parques Nacionais)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Arqueólogo do IPHAN",
+    "peso": 3.2
+  },
+  {
+    "nome": "Museólogo de Museu Nacional",
+    "peso": 2.4
+  },
+  {
+    "nome": "Bibliotecário de Biblioteca Pública",
+    "peso": 1.8
+  },
+  {
+    "nome": "Maestro de Banda Sinfônica Municipal",
+    "peso": 3.5
+  },
+  {
+    "nome": "Ator de Teatro Municipal",
+    "peso": 2.0
+  },
+  {
+    "nome": "Dançarino de Balé Municipal",
+    "peso": 2.0
+  },
+  {
+    "nome": "Músico de Orquestra de Teatro Municipal",
+    "peso": 2.5
+  },
+  {
+    "nome": "Diretor de Escola Pública",
+    "peso": 2.8
+  },
+  {
+    "nome": "Supervisor de Ensino Municipal",
+    "peso": 2.6
+  },
+  {
+    "nome": "Inspetor de Alunos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Secretário de Escola Pública",
+    "peso": 1.3
+  },
+  {
+    "nome": "Merendeira Municipal",
+    "peso": 1.0
+  },
+  {
+    "nome": "Monitor de Ônibus Escolar",
+    "peso": 0.95
+  },
+  {
+    "nome": "Tradutor e Intérprete de Libras Judiciário",
+    "peso": 2.4
+  },
+  {
+    "nome": "Capelão Militar",
+    "peso": 3.0
+  },
+  {
+    "nome": "Padre / Pastor (Instituições)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Médico Legista (IML)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Auxiliar de Necropsia",
+    "peso": 1.6
+  },
+  {
+    "nome": "Técnico de Laboratório de DNA Forense",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Geotecnia Sênior",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Túneis",
+    "peso": 5.0
+  },
+  {
+    "nome": "Engenheiro de Barragens",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Estruturas Offshore",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Instalações Submarinas",
+    "peso": 5.2
+  },
+  {
+    "nome": "Engenheiro de Corrosão e Proteção Catódica",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Confiabilidade Industrial",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro de Manutenção Preditiva",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Lubrificação",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Ventilação de Minas",
+    "peso": 4.0
+  },
+  {
+    "nome": "Engenheiro de Lavra de Minas",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Processamento Mineral",
+    "peso": 4.2
+  },
+  {
+    "nome": "Cientista de Materiais (Polímeros)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Cientista de Materiais (Metais e Ligas)",
+    "peso": 4.0
+  },
+  {
+    "nome": "Cientista de Materiais (Cerâmicas Avançadas)",
+    "peso": 4.2
+  },
+  {
+    "nome": "Pesquisador de Nanotecnologia Aplicada",
+    "peso": 5.0
+  },
+  {
+    "nome": "Pesquisador de Semicondutores",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Microeletrônica",
+    "peso": 4.8
+  },
+  {
+    "nome": "Designer de Circuitos Integrados",
+    "peso": 5.2
+  },
+  {
+    "nome": "Técnico de Sala Limpa (Semicondutores)",
+    "peso": 2.5
+  },
+  {
+    "nome": "Engenheiro de Sistemas Espaciais",
+    "peso": 6.0
+  },
+  {
+    "nome": "Engenheiro de Satélites",
+    "peso": 5.8
+  },
+  {
+    "nome": "Engenheiro de Propulsão de Foguetes",
+    "peso": 6.5
+  },
+  {
+    "nome": "Analista de Órbita e Missão",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Telemetria",
+    "peso": 4.2
+  },
+  {
+    "nome": "Especialista em Robótica de Exploração",
+    "peso": 5.0
+  },
+  {
+    "nome": "Engenheiro de Visão Computacional de Robôs",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Controle e Servomecanismos",
+    "peso": 4.5
+  },
+  {
+    "nome": "Técnico de Manutenção de Braços Robóticos",
+    "peso": 2.8
+  },
+  {
+    "nome": "Operador de Manipulador Remoto (Hot Cell)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Físico Médico de Radioterapia",
+    "peso": 4.5
+  },
+  {
+    "nome": "Físico Nuclear de Reatores",
+    "peso": 6.0
+  },
+  {
+    "nome": "Químico de Radiofármacos",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro de Blindagem Radiológica",
+    "peso": 4.8
+  },
+  {
+    "nome": "Auditor de Segurança Nuclear",
+    "peso": 5.5
+  },
+  {
+    "nome": "Geofísico de Processamento de Dados",
+    "peso": 4.0
+  },
+  {
+    "nome": "Geofísico de Aquisição Sísmica",
+    "peso": 3.8
+  },
+  {
+    "nome": "Geólogo de Reservatório de Petróleo",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Perfuração (Drilling Engineer)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Completação de Poços",
+    "peso": 5.2
+  },
+  {
+    "nome": "Engenheiro de Elevação e Escoamento",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Processamento de Gás",
+    "peso": 4.5
+  },
+  {
+    "nome": "Técnico de Operação de Refinaria Sênior",
+    "peso": 3.2
+  },
+  {
+    "nome": "Painelista de Unidade de Processo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Oleodutos e Gasodutos",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro de GNL (Gás Natural Liquefeito)",
+    "peso": 4.8
+  },
+  {
+    "nome": "Especialista em Hidrogênio Verde",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Energias Renováveis Sênior",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Biomassa e Biocombustíveis",
+    "peso": 4.0
+  },
+  {
+    "nome": "Engenheiro de Eficiência Energética Industrial",
+    "peso": 3.8
+  },
+  {
+    "nome": "Auditor de Carbono e ESG",
+    "peso": 4.2
+  },
+  {
+    "nome": "Analista de Mercado de Energia",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Planejamento Elétrico (ONS)",
+    "peso": 5.0
+  },
+  {
+    "nome": "Engenheiro de Proteção e Seletividade Elétrica",
+    "peso": 4.5
+  },
+  {
+    "nome": "Eletricista de Linha Viva (Alta Tensão)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Técnico de Manutenção de Grandes Transformadores",
+    "peso": 2.5
+  },
+  {
+    "nome": "Engenheiro de Subestações Digitalizadas",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro de Smart Grids",
+    "peso": 4.5
+  },
+  {
+    "nome": "Especialista em Mobilidade Elétrica (Carros)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Baterias de Lítio",
+    "peso": 4.2
+  },
+  {
+    "nome": "Químico de Células de Combustível",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro Mecânico de Turbinas a Gás",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Refrigeração Industrial (HVAC)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Acústica e Vibrações",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Fluidos e Hidráulica",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro de Automação de Prédios (BMS)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Instrumentação e Controle",
+    "peso": 3.8
+  },
+  {
+    "nome": "Técnico em Metrologia de Vazão",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Qualidade Six Sigma Black Belt",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Produção Lean Manufacturing",
+    "peso": 3.8
+  },
+  {
+    "nome": "Analista de Tempos e Métodos Industrial",
+    "peso": 2.4
+  },
+  {
+    "nome": "Engenheiro de Custos de Engenharia (CAPEX)",
+    "peso": 4.2
+  },
+  {
+    "nome": "Gerente de Projetos de Engenharia (PMI)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Suprimentos Técnicos",
+    "peso": 3.5
+  },
+  {
+    "nome": "Comprador Técnico de Equipamentos Pesados",
+    "peso": 3.2
+  },
+  {
+    "nome": "Engenheiro de Riscos Industriais",
+    "peso": 4.0
+  },
+  {
+    "nome": "Especialista em Segurança de Processos",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro Ambiental de Licenciamento",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro Químico de Efluentes Industriais",
+    "peso": 3.2
+  },
+  {
+    "nome": "Analista de Resíduos Perigosos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Especialista em Descomissionamento de Ativos",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Patologia das Construções",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Estruturas Metálicas de Pontes",
+    "peso": 4.2
+  },
+  {
+    "nome": "Projetista de Estruturas de Concreto Protendido",
+    "peso": 4.0
+  },
+  {
+    "nome": "Cálculo Estrutural de Edifícios Altos",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Tráfego e Logística Urbana",
+    "peso": 3.5
+  },
+  {
+    "nome": "Engenheiro Ferroviário de Via Permanente",
+    "peso": 3.8
+  },
+  {
+    "nome": "Engenheiro de Manutenção de Material Rodante",
+    "peso": 4.0
+  },
+  {
+    "nome": "Engenheiro de Sinalização Ferroviária",
+    "peso": 4.2
+  },
+  {
+    "nome": "Engenheiro Naval de Construção de Cascos",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Sistemas Navais e Propulsão",
+    "peso": 4.8
+  },
+  {
+    "nome": "Arquiteto Naval de Estabilidade",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro Aeronáutico de Estruturas",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Aerodinâmica e CFD",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Motores Aeronáuticos",
+    "peso": 5.2
+  },
+  {
+    "nome": "Engenheiro de Aviônicos e Controle de Voo",
+    "peso": 5.0
+  },
+  {
+    "nome": "Engenheiro de Manutenção de Aeronaves (MRO)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Técnico em Ensaios em Túnel de Vento",
+    "peso": 2.8
+  },
+  {
+    "nome": "Engenheiro de Segurança de Voo e Investigação",
+    "peso": 5.5
+  },
+  {
+    "nome": "Especialista em Certificação Aeronáutica",
+    "peso": 5.8
+  },
+  {
+    "nome": "Arquiteto Urbanista Sênior",
+    "peso": 4.5
+  },
+  {
+    "nome": "Arquiteto Paisagista",
+    "peso": 3.2
+  },
+  {
+    "nome": "Arquiteto de Interiores de Luxo",
+    "peso": 3.8
+  },
+  {
+    "nome": "BIM Manager (Building Information Modeling)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Projetista de Instalações Elétricas Prediais",
+    "peso": 2.4
+  },
+  {
+    "nome": "Projetista de Hidráulica e Incêndio",
+    "peso": 2.4
+  },
+  {
+    "nome": "Designer de Produto Industrial",
+    "peso": 3.5
+  },
+  {
+    "nome": "Designer de Móveis de Design",
+    "peso": 3.0
+  },
+  {
+    "nome": "Designer de Embalagens Sênior",
+    "peso": 3.2
+  },
+  {
+    "nome": "Designer Gráfico Editorial",
+    "peso": 2.5
+  },
+  {
+    "nome": "Designer de Fontes (Type Designer)",
+    "peso": 2.8
+  },
+  {
+    "nome": "Designer de Identidade Visual",
+    "peso": 3.0
+  },
+  {
+    "nome": "Ilustrador Médico Digital",
+    "peso": 3.5
+  },
+  {
+    "nome": "Animador 2D de Motion Graphics",
+    "peso": 2.8
+  },
+  {
+    "nome": "Animador 3D de Personagens",
+    "peso": 3.5
+  },
+  {
+    "nome": "Artista de Texturização e Shading",
+    "peso": 3.2
+  },
+  {
+    "nome": "Modelador 3D de Cenários",
+    "peso": 3.0
+  },
+  {
+    "nome": "Rigger de Modelos 3D",
+    "peso": 3.5
+  },
+  {
+    "nome": "Artista de VFX (Efeitos Visuais)",
+    "peso": 4.0
+  },
+  {
+    "nome": "Compositor de Vídeo Digital",
+    "peso": 3.2
+  },
+  {
+    "nome": "Editor de Vídeo Publicitário",
+    "peso": 2.8
+  },
+  {
+    "nome": "Colorista de Vídeo Digital",
+    "peso": 3.5
+  },
+  {
+    "nome": "Designer de Experiência do Usuário (UX)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Designer de Interface (UI)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Product Designer (Digital)",
+    "peso": 4.2
+  },
+  {
+    "nome": "UX Researcher (Pesquisador)",
+    "peso": 3.8
+  },
+  {
+    "nome": "UX Writer (Redator de Interface)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Service Designer (Design de Serviço)",
+    "peso": 4.0
+  },
+  {
+    "nome": "Desenvolvedor de Software Front-end Sênior",
+    "peso": 4.5
+  },
+  {
+    "nome": "Desenvolvedor de Software Back-end Sênior",
+    "peso": 4.8
+  },
+  {
+    "nome": "Desenvolvedor de Software Full-stack Sênior",
+    "peso": 5.0
+  },
+  {
+    "nome": "Desenvolvedor Mobile (iOS/Android) Sênior",
+    "peso": 4.8
+  },
+  {
+    "nome": "Desenvolvedor de Games (Unity/Unreal)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Arquiteto de Software Cloud",
+    "peso": 5.5
+  },
+  {
+    "nome": "Engenheiro de Dados Sênior",
+    "peso": 5.2
+  },
+  {
+    "nome": "Cientista de Dados Pleno",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Machine Learning",
+    "peso": 5.5
+  },
+  {
+    "nome": "Especialista em Inteligência Artificial",
+    "peso": 6.0
+  },
+  {
+    "nome": "Engenheiro de DevOps",
+    "peso": 4.8
+  },
+  {
+    "nome": "Analista de Segurança Cibernética (SOC)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Pentester (Hacker Ético)",
+    "peso": 5.0
+  },
+  {
+    "nome": "Arquiteto de Segurança da Informação",
+    "peso": 5.5
+  },
+  {
+    "nome": "Analista de Forense Digital",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de QA (Automação de Testes)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Analista de Sistemas de ERP (SAP/Oracle)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Consultor de Implementação de Software",
+    "peso": 3.8
+  },
+  {
+    "nome": "Administrador de Banco de Dados (DBA)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Redes e Infraestrutura",
+    "peso": 4.0
+  },
+  {
+    "nome": "Analista de Suporte Técnico Nível 3",
+    "peso": 2.8
+  },
+  {
+    "nome": "Scrum Master",
+    "peso": 4.0
+  },
+  {
+    "nome": "Product Owner (PO)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Agile Coach",
+    "peso": 5.5
+  },
+  {
+    "nome": "Gerente de Produto (Product Manager)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Estrategista de Marketing Digital",
+    "peso": 3.5
+  },
+  {
+    "nome": "Analista de SEO e SEM",
+    "peso": 2.8
+  },
+  {
+    "nome": "Gestor de Tráfego Pago",
+    "peso": 3.2
+  },
+  {
+    "nome": "Social Media Manager Sênior",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de CRM e Automação",
+    "peso": 3.2
+  },
+  {
+    "nome": "Copywriter Publicitário Sênior",
+    "peso": 3.8
+  },
+  {
+    "nome": "Redator de Conteúdo Digital",
+    "peso": 2.2
+  },
+  {
+    "nome": "Diretor de Arte Publicitário",
+    "peso": 3.5
+  },
+  {
+    "nome": "Produtor de RTVC (Rádio e TV)",
+    "peso": 3.2
+  },
+  {
+    "nome": "Analista de Business Intelligence (BI)",
+    "peso": 4.2
+  },
+  {
+    "nome": "Analista de Growth Hacking",
+    "peso": 4.0
+  },
+  {
+    "nome": "Community Manager",
+    "peso": 2.4
+  },
+  {
+    "nome": "Influencer Manager",
+    "peso": 2.8
+  },
+  {
+    "nome": "Analista de E-commerce Pleno",
+    "peso": 2.8
+  },
+  {
+    "nome": "Fotógrafo de E-commerce",
+    "peso": 1.8
+  },
+  {
+    "nome": "Tradutor Técnico de Inglês",
+    "peso": 3.0
+  },
+  {
+    "nome": "Intérprete de Conferência",
+    "peso": 5.0
+  },
+  {
+    "nome": "Revisor de Textos Técnicos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Bibliotecário de Dados",
+    "peso": 2.8
+  },
+  {
+    "nome": "Curador de Conteúdo Digital",
+    "peso": 2.5
+  },
+  {
+    "nome": "Analista de Ética em IA",
+    "peso": 4.5
+  },
+  {
+    "nome": "Engenheiro de Prompt",
+    "peso": 3.5
+  },
+  {
+    "nome": "Especialista em Blockchain e Cripto",
+    "peso": 5.5
+  },
+  {
+    "nome": "Desenvolvedor de Smart Contracts",
+    "peso": 6.0
+  },
+  {
+    "nome": "Analista de Realidade Aumentada (AR)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Analista de Metaverso e Espaços Virtuais",
+    "peso": 4.2
+  },
+  {
+    "nome": "Arquiteto de Soluções de TI",
+    "peso": 5.5
+  },
+  {
+    "nome": "Diretor de TI (CIO)",
+    "peso": 15.0
+  },
+  {
+    "nome": "Gerente de Engenharia de Software",
+    "peso": 8.5
+  },
+  {
+    "nome": "Tech Lead (Líder Técnico)",
+    "peso": 7.5
+  },
+  {
+    "nome": "Staff Engineer",
+    "peso": 12.0
+  },
+  {
+    "nome": "Consultor de Transformação Digital",
+    "peso": 6.0
+  },
+  {
+    "nome": "Analista de Governança de TI",
+    "peso": 4.2
+  },
+  {
+    "nome": "Especialista em LGPD (Privacidade)",
+    "peso": 5.0
+  },
+  {
+    "nome": "DPO (Data Protection Officer)",
+    "peso": 7.0
+  },
+  {
+    "nome": "Analista de Risco de TI",
+    "peso": 4.5
+  },
+  {
+    "nome": "Auditor de Sistemas de TI",
+    "peso": 4.8
+  },
+  {
+    "nome": "Engenheiro de Sucesso do Cliente (CSE)",
+    "peso": 3.8
+  },
+  {
+    "nome": "Gerente de Conta Sênior (SaaS)",
+    "peso": 4.5
+  },
+  {
+    "nome": "Executivo de Vendas Enterprise",
+    "peso": 6.0
+  },
+  {
+    "nome": "Analista de Pré-vendas Técnico",
+    "peso": 4.2
+  },
+  {
+    "nome": "Solution Architect (Pré-vendas)",
+    "peso": 5.5
+  },
+  {
+    "nome": "Analista de Operações de Vendas (SalesOps)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Gerente de Customer Success (CSM)",
+    "peso": 4.2
+  },
+  {
+    "nome": "Especialista em Retenção e Churn",
+    "peso": 3.8
+  },
+  {
+    "nome": "Analista de Inteligência de Mercado",
+    "peso": 3.5
+  },
+  {
+    "nome": "Consultor de Estratégia Corporativa",
+    "peso": 6.5
+  },
+  {
+    "nome": "Perito em Obras de Arte",
+    "peso": 4.5
+  },
+  {
+    "nome": "Avaliador de Imóveis de Luxo",
+    "peso": 3.5
+  },
+  {
+    "nome": "Avaliador de Joias e Antiguidades",
+    "peso": 3.2
+  },
+  {
+    "nome": "Leiloeiro Público",
+    "peso": 6.0
+  },
+  {
+    "nome": "Despachante de Documentos Consulares",
+    "peso": 2.2
+  },
+  {
+    "nome": "Agente de Intercâmbio Cultural",
+    "peso": 1.9
+  },
+  {
+    "nome": "Organizador de Casamentos de Luxo",
+    "peso": 4.0
+  },
+  {
+    "nome": "Mestre de Cerimônias de Protocolo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Celebrante Social",
+    "peso": 1.8
+  },
+  {
+    "nome": "Fotógrafo de Eventos Sociais",
+    "peso": 1.6
+  },
+  {
+    "nome": "Vídeo Maker de Casamentos",
+    "peso": 1.6
+  },
+  {
+    "nome": "Decorador de Festas e Eventos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Florista Artístico",
+    "peso": 1.5
+  },
+  {
+    "nome": "Buffet Manager",
+    "peso": 2.4
+  },
+  {
+    "nome": "Sommelier de Cervejas Artesanais",
+    "peso": 1.8
+  },
+  {
+    "nome": "Mestre Cervejeiro",
+    "peso": 3.5
+  },
+  {
+    "nome": "Técnico de Malteação",
+    "peso": 1.8
+  },
+  {
+    "nome": "Analista Sensorial de Bebidas",
+    "peso": 2.5
+  },
+  {
+    "nome": "Barista de Cafés Especiais",
+    "peso": 1.4
+  },
+  {
+    "nome": "Torrador de Café Gourmet",
+    "peso": 1.9
+  },
+  {
+    "nome": "Provador de Café (Q-Grader)",
+    "peso": 3.5
+  },
+  {
+    "nome": "Classificador de Chás",
+    "peso": 2.2
+  },
+  {
+    "nome": "Degustador de Azeites",
+    "peso": 2.5
+  },
+  {
+    "nome": "Chocolatier de Doces Finos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Confeiteiro de Bolos Artísticos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Padeiro de Fermentação Natural",
+    "peso": 1.6
+  },
+  {
+    "nome": "Cozinheiro de Comida Vegana",
+    "peso": 1.5
+  },
+  {
+    "nome": "Especialista em Nutrição Funcional",
+    "peso": 2.4
+  },
+  {
+    "nome": "Personal Trainer de Idosos",
+    "peso": 1.8
+  },
+  {
+    "nome": "Instrutor de Yoga para Gestantes",
+    "peso": 1.6
+  },
+  {
+    "nome": "Terapeuta de Florais e Aromaterapia",
+    "peso": 1.4
+  },
+  {
+    "nome": "Massoterapeuta de Spas de Luxo",
+    "peso": 1.6
+  },
+  {
+    "nome": "Esteticista de Rejuvenescimento",
+    "peso": 2.2
+  },
+  {
+    "nome": "Técnico em Micropigmentação",
+    "peso": 2.5
+  },
+  {
+    "nome": "Designer de Sobrancelhas Profissional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Barbeiro de Barbearia Premium",
+    "peso": 1.5
+  },
+  {
+    "nome": "Cabeleireiro de Visagismo",
+    "peso": 2.2
+  },
+  {
+    "nome": "Técnico em Prótese Capilar",
+    "peso": 2.0
+  },
+  {
+    "nome": "Podólogo Clínico",
+    "peso": 1.6
+  },
+  {
+    "nome": "Tatuador de Estilo Realista",
+    "peso": 3.5
+  },
+  {
+    "nome": "Body Piercer de Estúdio Profissional",
+    "peso": 1.4
+  },
+  {
+    "nome": "Agenciador de Modelos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Booker de Agência",
+    "peso": 2.0
+  },
+  {
+    "nome": "Scouter (Olheiro de Modelos)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Ator de Comerciais de TV",
+    "peso": 2.5
+  },
+  {
+    "nome": "Dublador de Filmes e Séries",
+    "peso": 3.0
+  },
+  {
+    "nome": "Locutor Publicitário",
+    "peso": 2.8
+  },
+  {
+    "nome": "Roteirista de Vídeos para YouTube",
+    "peso": 1.8
+  },
+  {
+    "nome": "Editor de Vídeo de Redes Sociais",
+    "peso": 1.5
+  },
+  {
+    "nome": "Gestor de Canais de Streaming",
+    "peso": 2.4
+  },
+  {
+    "nome": "Narrador de E-sports",
+    "peso": 2.5
+  },
+  {
+    "nome": "Jogador Profissional de E-sports",
+    "peso": 4.5
+  },
+  {
+    "nome": "Coach de Equipe de Jogos Digitais",
+    "peso": 3.0
+  },
+  {
+    "nome": "Analista de Jogos (Reviewer)",
+    "peso": 1.6
+  },
+  {
+    "nome": "Testador de Games (Beta Tester)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Criador de Mapas de Jogos",
+    "peso": 2.4
+  },
+  {
+    "nome": "Modelador 3D de Assets de Games",
+    "peso": 3.2
+  },
+  {
+    "nome": "Tradutor de Jogos Eletrônicos",
+    "peso": 2.5
+  },
+  {
+    "nome": "Moderador de Comunidade Online",
+    "peso": 1.2
+  },
+  {
+    "nome": "Analista de Trust and Safety (Internet)",
+    "peso": 2.2
+  },
+  {
+    "nome": "Verificador de Fatos (Fact-checker)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Digitador de Laudos Médicos",
+    "peso": 1.1
+  },
+  {
+    "nome": "Transcritor de Áudio Jurídico",
+    "peso": 1.4
+  },
+  {
+    "nome": "Especialista em Acessibilidade Digital",
+    "peso": 3.2
+  },
+  {
+    "nome": "Audiodescritor de Filmes",
+    "peso": 2.4
+  },
+  {
+    "nome": "Tradutor de Intérprete de Libras Escolar",
+    "peso": 1.8
+  },
+  {
+    "nome": "Cuidador de Animais em Pet Shop",
+    "peso": 1.0
+  },
+  {
+    "nome": "Passeador de Cães (Dog Walker)",
+    "peso": 1.1
+  },
+  {
+    "nome": "Treinador de Cães de Assistência",
+    "peso": 2.2
+  },
+  {
+    "nome": "Hospedeiro de Animais (Pet Sitter)",
+    "peso": 1.0
+  },
+  {
+    "nome": "Tosador de Raças de Exposição",
+    "peso": 1.6
+  },
+  {
+    "nome": "Aquarista Profissional",
+    "peso": 1.8
+  },
+  {
+    "nome": "Tratador de Animais Silvestres",
+    "peso": 1.5
+  },
+  {
+    "nome": "Falcoeiro (Treinador de Falcões)",
+    "peso": 2.4
+  },
+  {
+    "nome": "Montador de Estruturas para Shows",
+    "peso": 1.3
+  },
+  {
+    "nome": "Carregador de Equipamentos (Roadie)",
+    "peso": 1.2
+  },
+  {
+    "nome": "Técnico de Som de Monitor",
+    "peso": 1.9
+  },
+  {
+    "nome": "Técnico de PA (Frente de Palco)",
+    "peso": 2.4
+  },
+  {
+    "nome": "Iluminador de Espetáculos",
+    "peso": 2.0
+  },
+  {
+    "nome": "Operador de Canhão Seguidor",
+    "peso": 1.1
+  },
+  {
+    "nome": "Maquinista de Teatro",
+    "peso": 1.4
+  },
+  {
+    "nome": "Figurinista de Ópera",
+    "peso": 2.8
+  },
+  {
+    "nome": "Cenotécnico de Estúdio de TV",
+    "peso": 2.2
+  },
+  {
+    "nome": "Contrarregra de Cinema",
+    "peso": 1.6
+  },
+  {
+    "nome": "Dublê de Ação de Risco",
+    "peso": 4.5
+  },
+  {
+    "nome": "Coordenador de Lutas para Filmes",
+    "peso": 3.5
+  },
+  {
+    "nome": "Adestrador de Animais para TV",
+    "peso": 2.5
+  },
+  {
+    "nome": "Locatário de Objetos para Cena",
+    "peso": 1.8
+  },
+  {
+    "nome": "Caça-locação (Location Scout)",
+    "peso": 2.4
+  },
+  {
+    "nome": "Produtor de Set",
+    "peso": 1.8
+  },
+  {
+    "nome": "Assistente de Direção de Cinema",
+    "peso": 2.2
+  },
+  {
+    "nome": "Secretária de Produção Executiva",
+    "peso": 1.6
+  },
+  {
+    "nome": "Agente de Viagens de Luxo",
+    "peso": 2.5
+  },
+  {
+    "nome": "Guia de Turismo Bilíngue Especializado",
+    "peso": 1.8
+  },
+  {
+    "nome": "Condutor de Turismo de Aventura",
+    "peso": 1.5
+  },
+  {
+    "nome": "Instrutor de Mergulho de Caverna",
+    "peso": 3.5
+  },
+  {
+    "nome": "Piloto de Submarino de Turismo",
+    "peso": 4.5
+  },
+  {
+    "nome": "Monitor de Cruzeiros Marítimos",
+    "peso": 1.2
+  },
+  {
+    "nome": "Limpador de Vidros em Altura (Rappel)",
+    "peso": 1.8
+  },
+  {
+    "nome": "Operador de Plataforma Elevatória",
+    "peso": 1.3
+  }
+]

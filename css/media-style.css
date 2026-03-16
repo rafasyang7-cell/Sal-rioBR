@@ -1,0 +1,163 @@
+/* Importação da fonte Inter para um ar mais executivo */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9;
+    color: #2c3e50;
+    line-height: 1.6;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+
+    flex: 1 0 auto;
+}
+
+.title {
+    text-align: center;
+    color: #002147;
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Campos preparados para textos longos */
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    font-size: 1rem;
+}
+
+/* Evita overflow em listas grandes */
+input[list] {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* --- TEXTO INFORMATIVO --- */
+.texto-informativo {
+    margin: 80px auto 40px;
+    max-width: 800px;
+    text-align: center;
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.8;
+    border-top: 1px solid #d1d9e0;
+    padding-top: 30px;
+    font-style: italic;
+}
+
+/* --- RODAPÉ PROFISSIONAL --- */
+.main-footer {
+    background-color: #002147;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.redes-sociais a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.redes-sociais a:hover {
+    color: #00d4ff;
+    transform: translateY(-3px);
+}
+
+.copyright {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .redes-sociais {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .texto-informativo {
+        margin-top: 40px;
+        padding: 20px;
+    }
+
+    input,
+    select {
+        font-size: 0.95rem;
+    }
+}
+
+.autocomplete-wrapper {
+    position: relative;
+}
+
+.lista-sugestoes {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 250px;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid #ccc;
+    z-index: 9999;
+    display: none;
+}
+
+.lista-sugestoes div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.lista-sugestoes div:hover {
+    background: #f1f5f9;
+}

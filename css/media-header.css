@@ -1,0 +1,63 @@
+/* --- ESTILO DO TOPO (HEADER) --- */
+.main-header {
+    background-color: #002147;
+    /* Azul Marinho Profissional */
+    color: #ffffff;
+    padding: 20px 15px;
+    /* Reduzido drasticamente para não ocupar muito espaço */
+    text-align: center;
+    border-bottom: 4px solid #0056b3;
+    /* Linha de destaque levemente mais fina */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.main-header h1 {
+    font-size: 1.6rem;
+    /* Tamanho reduzido para um ar mais discreto */
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+    line-height: 1.2;
+}
+
+.main-header h1 i {
+    color: #00d4ff;
+    /* Cor de destaque para o ícone */
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.main-header span {
+    display: block;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+/* --- RESPONSIVIDADE PARA CELULAR --- */
+@media (max-width: 600px) {
+    .main-header {
+        padding: 15px 10px;
+    }
+
+    .main-header h1 {
+        font-size: 1.3rem;
+        gap: 8px;
+    }
+
+    .main-header h1 i {
+        font-size: 1.1rem;
+    }
+
+    .main-header span {
+        font-size: 0.65rem;
+        letter-spacing: 0.5px;
+    }
+}

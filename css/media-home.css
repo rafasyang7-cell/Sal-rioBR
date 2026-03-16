@@ -1,0 +1,196 @@
+/* --- FILTROS E INPUTS --- */
+.filtros {
+    display: flex;
+    gap: 15px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+}
+
+.campo-busca {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 250px;
+}
+
+.campo-busca label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #002147;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Estilo para Inputs e Selects */
+.campo-busca input,
+.filtros select {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    outline: none;
+    background-color: #fff;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+/* Efeito ao focar no campo */
+.campo-busca input:focus,
+.filtros select:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 86, 179, 0.2);
+}
+
+/* Placeholder */
+.campo-busca input::placeholder {
+    color: #999;
+}
+
+/* Campo desabilitado */
+.campo-busca input:disabled {
+    background-color: #f1f3f5;
+    cursor: not-allowed;
+}
+
+/* --- GRID DE CARDS (RESULTADOS) --- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 5px solid #bdc3c7;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-destaque {
+    border-top-color: #002147;
+    transform: scale(1.05);
+    z-index: 1;
+}
+
+.card h3 {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.card .valor {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #002147;
+    margin: 10px 0;
+    word-break: break-word;
+}
+
+.card .info {
+    font-size: 0.8rem;
+    color: #95a5a6;
+    min-height: 1.2rem;
+}
+
+/* --- TEXTO INFORMATIVO --- */
+.texto-informativo {
+    margin: 100px auto 20px;
+    max-width: 850px;
+    text-align: center;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    border-top: 1px solid #eee;
+    padding-top: 40px;
+    font-style: italic;
+}
+
+/* --- RODAPÉ --- */
+.main-footer {
+    background-color: #002147;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.redes-sociais a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.redes-sociais a:hover {
+    color: #00d4ff;
+    transform: translateY(-3px);
+}
+
+.copyright {
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: 15px;
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 850px) {
+    .filtros {
+        flex-direction: column;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card-destaque {
+        transform: none;
+    }
+
+    .texto-informativo {
+        margin-top: 50px;
+        padding: 20px;
+    }
+
+    .redes-sociais {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .campo-busca {
+        min-width: 100%;
+    }
+}
